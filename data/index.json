@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 20,
+   "slug": "020",
+   "publishedAt": "2026-11-29T12:04:44.331Z",
+   "theme": "1 Corinthians 11:17-34 · Dunning-Kruger effect · Gregorian chant",
+   "failed": [],
+   "cover": "data/img/020/cover.jpg"
+  },
+  {
    "n": 19,
    "slug": "019",
    "publishedAt": "2026-11-27T12:27:41.882Z",
