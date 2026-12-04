@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 22,
+   "slug": "022",
+   "publishedAt": "2026-12-04T04:23:32.783Z",
+   "theme": "2 Corinthians 4:7-18 · Active listening · Equalization",
+   "failed": [],
+   "cover": "data/img/022/cover.jpg"
+  },
+  {
    "n": 21,
    "slug": "021",
    "publishedAt": "2026-12-01T21:07:05.478Z",
