@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 23,
+   "slug": "023",
+   "publishedAt": "2026-12-06T12:04:33.067Z",
+   "theme": "2 Corinthians 12:1-10 · Working memory · Reverb",
+   "failed": [],
+   "cover": "data/img/023/cover.jpg"
+  },
+  {
    "n": 22,
    "slug": "022",
    "publishedAt": "2026-12-04T04:23:32.783Z",
