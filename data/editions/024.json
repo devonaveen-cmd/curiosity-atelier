@@ -1,0 +1,1048 @@
+{
+ "n": 24,
+ "slug": "024",
+ "publishedAt": "2026-12-08T14:28:18.746Z",
+ "theme": "Galatians 2:11-21 · Confirmation bias · Chord progressions",
+ "generator": {
+  "providers": [
+   "gemini/gemini-3.6-flash"
+  ],
+  "failed": []
+ },
+ "cover": {
+  "src": "data/img/024/cover.jpg",
+  "alt": "Cover illustration",
+  "prompt": "Smooth stones, a jade massage tool and a polished spiral shell resting on dark blue handmade paper in near darkness. Style: dark moody still-life photograph, soft directional light, deep black shadows, rich cobalt blue paper texture, film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+  "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+  "aiGenerated": true
+ },
+ "capsule": {
+  "word": {
+   "word": "judicious",
+   "phonetic": "",
+   "pos": "",
+   "definition": "Having or showing good judgment and sensible restraint when making decisions.",
+   "example": "A judicious use of caching prevented the server from crashing during the sudden traffic spike.",
+   "exercise": "Write a sentence using 'judicious' to describe how a developer chooses third-party software dependencies.",
+   "dictionary": false,
+   "aiGenerated": true
+  },
+  "colour": {
+   "name": "Subtle Obsidian",
+   "hexes": [
+    "#121824",
+    "#38BDF8",
+    "#94A3B8"
+   ],
+   "note": "The deep background navy provides strong contrast without the harshness of pure black, while crisp sky blue acts as an energetic focal point. Muted slate bridges the visual gap for secondary text, maintaining legibility and reducing screen fatigue.",
+   "application": "Developer documentation, code editor interfaces, or system monitoring dashboards.",
+   "accessibility": "Strongest pair: #121824 with #38BDF8, contrast 8.29:1 (AAA). Computed by code.",
+   "aiGenerated": true
+  },
+  "type": {
+   "font": "Fira Code",
+   "character": "Technical, precise, and highly intentional. Its built-in programming ligatures render multi-character operators smoothly, giving code a cohesive and clean rhythm.",
+   "bestUses": "Works brilliantly in code blocks, terminal prompts, and technical tables. Avoid it for body prose or editorial essays, where monospace spacing disrupts reading flow.",
+   "url": "https://fonts.google.com/specimen/Fira+Code",
+   "note": "Google Fonts families are open-licensed; confirm on the specimen page.",
+   "aiGenerated": true
+  },
+  "interfaceStudy": {
+   "pattern": "Command Palette",
+   "reasoning": "Designers use command palettes to give power users fast, keyboard-driven navigation across complex tools without cluttering the primary screen layout. By offering a single searchable overlay for actions, it reduces deep menu nesting, speeds up routine tasks, and creates a predictable shortcut for discovering hidden features.",
+   "tryIt": "Open VS Code or Figma, trigger the command palette (Cmd/Ctrl + Shift + P or Cmd/Ctrl + K), and note down three multi-click menu actions you can replace with a search query today.",
+   "aiGenerated": true
+  },
+  "challenge": "Draft a short list of 4 commands for a text editor's command palette, ensuring a judicious balance between essential daily tasks and clean interface design.",
+  "aiSignal": {
+   "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+   "url": "https://arxiv.org/abs/2612.11691v1",
+   "date": "2026-12-07T18:54:29Z",
+   "feed": "arXiv cs.LG (newest)",
+   "kind": "research",
+   "whatHappened": "Researchers tracked how smaller student AI models inherit flaws from larger teacher models across three different post-training techniques. Based on the short summary, they used the teacher's specific mistakes as diagnostic markers to measure whether a student is copying external errors or entrenching its own.",
+   "whyItMatters": "This research provides insight into the hidden dynamics of model distillation, showing that observing correct answers alone cannot reveal how a model actually learns. It warns developers that training smaller models on AI-generated data can inadvertently spread or lock in specific reasoning failures.",
+   "takeaway": "When analyzing how data flows between systems, tracking where mistakes originate is often more revealing than looking at successful outputs."
+  },
+  "openTab": {
+   "url": "https://fonts.google.com",
+   "name": "https://fonts.google.com",
+   "what": "This is the main web page located at fonts.google.com.",
+   "whyBookmark": "Bookmark this link for direct and quick access whenever you need to visit fonts.google.com.",
+   "verified": true,
+   "checkedAt": "2026-12-08"
+  }
+ },
+ "houses": {
+  "theology": {
+   "house": "theology",
+   "houseName": "Scripture in its real world",
+   "topic": "Galatians 2:11-21",
+   "title": "Conflict at Antioch: Paul, Peter, and Galatians 2",
+   "hook": "A public clash between early leaders revealed a fundamental debate over community identity and boundaries.",
+   "core": "In his letter written in **Koine Greek** [S2], Paul recounts a tense confrontation in the ancient city of **Antioch** [S1]. Peter had been eating freely with Gentile believers until representatives sent from James arrived [S1]. Fearing the circumcision faction, Peter withdrew from shared meals, leading other Jewish Christians—and even Barnabas—to follow his lead [S1]. Paul confronted Peter publicly, arguing that such segregation undermined the core message of the Gospel [S1].\n\nPaul uses this incident to introduce his concept of **justification**, asserting that a person is made right with God through faith in Jesus Christ rather than through observing Jewish law [S1]. Paul argues that if compliance with traditional religious law could achieve righteousness, then the death of Christ was pointless [S1]. He describes himself as having been crucified with Christ, living now by faith in the Son of God [S1].\n\nThis passage highlights an early conflict over community boundaries: whether non-Jewish converts needed to adopt Jewish customs to belong to the movement [S1]. Paul’s letter addressed churches across **Galatia**, setting a precedent for open table fellowship between diverse social groups [S2].",
+   "context": "Before reading Paul's letters, it helps to understand their historical setting. The recipient region of Galatia was an area in central Anatolia, named after Gauls from Thrace who settled there in the 3rd century BC [S3]. By Paul's era, Galatia was also a Roman province encompassing a broader geographic territory in southern Anatolia [S2]. Paul wrote his epistles to communicate directly with early Christian assemblies struggling with identity and practice [S2]. The incident in Antioch reflects a key historical transition as a movement rooted in Jewish tradition expanded into non-Jewish Greco-Roman cities [S1].",
+   "evidence": [
+    {
+     "claim": "Paul publicly confronted Peter at Antioch when Peter withdrew from table fellowship with Gentiles.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Galatia was named after Gauls from Thrace who settled in central Anatolia in the 3rd century BC.",
+     "label": "established",
+     "source": "S3"
+    },
+    {
+     "claim": "scholars debate whether Galatians was addressed to the Roman province or the ethnic Celtic region.",
+     "label": "debate",
+     "source": "S2"
+    },
+    {
+     "claim": "Paul argued that justification comes through faith in Christ rather than works of the law.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "Antioch Meal Conflict:\n[ Gentile & Jewish Believers Eating Together ]\n               |\n               v (Arrival of group from James)\n[ Peter & Barnabas Withdraw ] ---> [ Paul Confronts Peter Publicly ]",
+   "realWorld": "This dispute over inclusion parallels modern organizational debates about standards versus integration. In software development, teams navigate similar tensions when deciding whether legacy protocol compliance should be strictly enforced or decoupled to allow seamless interoperability across diverse subsystems.",
+   "exercise": {
+    "prompt": "Compare Galatians 2:16 in two public domain English translations using a free web tool to note how 'works of the law' and 'justified' are rendered.",
+    "answerHint": "Look for slight variations in phrasing around faith and law to see how translators interpret Paul's technical vocabulary."
+   },
+   "quiz": [
+    {
+     "q": "Why did Paul publicly confront Peter at Antioch according to Galatians 2?",
+     "options": [
+      "Peter separated himself from eating with Gentile believers after representatives from James arrived.",
+      "Peter refused to preach the gospel outside of Jerusalem.",
+      "Peter insisted on writing letters exclusively in Hebrew.",
+      "Peter demanded financial contributions from the local congregation."
+     ],
+     "answer": 0,
+     "explanation": "Galatians 2:12-14 states that Peter drew back and separated himself from eating with Gentiles out of fear of the circumcision faction, prompting Paul's public rebuke."
+    },
+    {
+     "q": "Which historical group gave their name to the region of Galatia in central Anatolia?",
+     "options": [
+      "Gauls from Thrace who settled there in the 3rd century BC.",
+      "Roman veterans under Emperor Augustus.",
+      "Phoenician traders from the coast of Antioch.",
+      "Greek scholars from Athens."
+     ],
+     "answer": 0,
+     "explanation": "Galatia was named after the Gauls from Thrace who settled in the Anatolian highlands following the invasion of 279 BC."
+    }
+   ],
+   "checklist": [
+    "Identify the geographic recipient (Roman province vs ethnic region)",
+    "Note key historical figures involved (Paul, Peter, Barnabas, James)",
+    "Distinguish literal narrative events from Paul's theological argument"
+   ],
+   "furtherQuestions": [
+    "How did the Jerusalem council interact with the events described at Antioch?",
+    "What specific ceremonial practices were included under the phrase 'works of the law'?"
+   ],
+   "imagePrompt": "An open ancient parchment manuscript lying on a rustic wooden table beside an unlit ceramic oil lamp, set against a weathered stone wall background.",
+   "keyIdea": "Paul challenged Peter in Antioch, asserting that community membership rests on faith in Christ rather than adherence to traditional Jewish ceremonial law.",
+   "glossary": [
+    {
+     "term": "Koine Greek",
+     "definition": "The common dialect of Greek spoken and written across the Mediterranean during the Hellenistic and Roman periods."
+    },
+    {
+     "term": "Antioch",
+     "definition": "An ancient city where Paul confronted Peter regarding shared meal practices between Jewish and Gentile believers."
+    },
+    {
+     "term": "justification",
+     "definition": "The status of being declared righteous or acceptable before God, which Paul argues comes through faith rather than law."
+    },
+    {
+     "term": "Galatia",
+     "definition": "An ancient region and Roman province in central Anatolia where the recipient Christian communities of Paul's letter resided."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/theology.jpg",
+    "alt": "Illustration for: Conflict at Antioch: Paul, Peter, and Galatians 2",
+    "prompt": "An open ancient parchment manuscript lying on a rustic wooden table beside an unlit ceramic oil lamp, set against a weathered stone wall background.. Style: macro still-life photograph, aged paper, dried botanicals and clay, deep oxblood red and warm ochre backdrop, soft side light, shallow depth of field, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Galatians 2:11-21 (World English Bible)",
+     "url": "https://bible-api.com/Galatians%202%3A11-21",
+     "kind": "scripture",
+     "retrievedAt": "2026-12-08"
+    },
+    {
+     "id": "S2",
+     "title": "Wikipedia: Epistle to the Galatians",
+     "url": "https://en.wikipedia.org/wiki/Epistle_to_the_Galatians",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    },
+    {
+     "id": "S3",
+     "title": "Wikipedia: Galatia",
+     "url": "https://en.wikipedia.org/wiki/Galatia",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    }
+   ]
+  },
+  "mindcraft": {
+   "house": "mindcraft",
+   "houseName": "IQ, EQ and the art of living well",
+   "topic": "Confirmation bias",
+   "title": "Understanding Confirmation Bias",
+   "hook": "We often believe we form opinions by weighing evidence, but our minds naturally hunt for proof that we were already right. Recognizing this cognitive shortcut is the first step toward clearer thinking.",
+   "core": "When we encounter new information, our minds rarely act like neutral judges. Instead, we frequently fall prey to **confirmation bias**, which is the tendency to search for, interpret, favor, and recall information in a way that supports our prior beliefs, values, or decisions. This cognitive tilt is strongest when we deal with emotionally charged issues, desired outcomes, or deeply entrenched beliefs.\n\nRather than evaluating an idea by actively looking for flaws, people rely on **automatic mental habits** that lead them to test hypotheses in a one-sided manner. In practice, this means mainly searching for evidence that reinforces existing assumptions, while treating ambiguous evidence as further proof of what was already believed.\n\nThis pattern is closely tied to **selective exposure**, where individuals differ in how strongly they defend their attitudes, with some showing higher resistance to counter-information. Overcoming this cognitive tendency requires deliberate effort to seek out alternative explanations rather than relying on automatic agreement with our initial assumptions.",
+   "context": "In daily life and software development, jumping to conclusions based on partial logs or initial assumptions often leads to persistent bugs or flawed architecture. Understanding how the human mind searches for evidence serves as a critical prerequisite for effective debugging and scientific inquiry. Historically, psychology research has repeatedly demonstrated that people test ideas by looking for confirming instances rather than trying to falsify their hypotheses.",
+   "evidence": [
+    {
+     "claim": "People tend to search for, interpret, favor, and recall information that supports prior beliefs.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Confirmation bias is strongest for emotionally charged issues and deeply entrenched beliefs.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Studies show that people routinely test ideas in a one-sided way.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Individuals differ in how strongly they resist information that contradicts their views.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "Prior Belief --> Search for Supporting Data --> Ignore Counter-Evidence --> Reinforced Belief",
+   "realWorld": "When debugging code, a developer might assume a specific database query is failing. They spend hours inspecting database logs while ignoring network errors occurring in plain sight. In news consumption, readers click articles confirming their political stance while ignoring opposing reporting. In both settings, selective search blinds us to alternative solutions.",
+   "exercise": {
+    "prompt": "Pick a strong opinion you hold about a software tool or daily habit. Spend five minutes using a search engine to search exclusively for arguments or data that contradict your opinion.",
+    "answerHint": "Check if you found at least one plausible counter-argument that you had not considered before."
+   },
+   "quiz": [
+    {
+     "q": "When is confirmation bias typically strongest?",
+     "options": [
+      "When dealing with emotionally charged issues or deeply entrenched beliefs.",
+      "When reviewing objective mathematical equations.",
+      "When making minor choices with no personal emotional investment.",
+      "When following an explicit step-by-step written instruction manual."
+     ],
+     "answer": 0,
+     "explanation": "According to research, the effect of confirmation bias is strongest for desired outcomes, emotionally charged issues, and deeply entrenched beliefs."
+    },
+    {
+     "q": "How do people typically test their ideas according to research on confirmation bias?",
+     "options": [
+      "By rigorously seeking out data that falsifies their initial assumptions.",
+      "By testing ideas in a one-sided way, mainly searching for supporting evidence.",
+      "By assigning equal weight to contradictory and supporting evidence.",
+      "By randomly generating test cases without relying on prior beliefs."
+     ],
+     "answer": 1,
+     "explanation": "Studies repeatedly find that people tend to test ideas in a one-sided way, primarily searching for evidence that supports what they already assume."
+    }
+   ],
+   "checklist": [
+    "Identify your baseline assumption before researching.",
+    "Search specifically for counter-examples or disconfirming data.",
+    "Notice if ambiguity is being interpreted as deliberate support."
+   ],
+   "furtherQuestions": [
+    "How can software teams structure code reviews to minimize confirmation bias during debugging?",
+    "What strategies help distinguish ambiguous evidence from genuine disconfirming evidence?"
+   ],
+   "imagePrompt": "An open wooden desk featuring two contrasting balance scale pans holding small smooth river stones, illuminated by soft natural window light across textured wood grain.",
+   "keyIdea": "Confirmation bias leads us to search for and favor evidence that supports our existing beliefs while ignoring contradictory data.",
+   "glossary": [
+    {
+     "term": "confirmation bias",
+     "definition": "The tendency to search for, interpret, favor, and recall information that supports one's prior beliefs or decisions."
+    },
+    {
+     "term": "automatic mental habits",
+     "definition": "Unconscious cognitive patterns that cause people to process incoming information in predictable, routine ways."
+    },
+    {
+     "term": "selective exposure",
+     "definition": "The tendency of individuals to seek out information agreeing with their views while resisting counter-information."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/mindcraft.jpg",
+    "alt": "Illustration for: Understanding Confirmation Bias",
+    "prompt": "An open wooden desk featuring two contrasting balance scale pans holding small smooth river stones, illuminated by soft natural window light across textured wood grain.. Style: calm editorial still-life photograph, muted dusty blue backdrop, soft diffuse light, one natural object, minimal composition, subtle film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Confirmation bias",
+     "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    }
+   ]
+  },
+  "soundroom": {
+   "house": "soundroom",
+   "houseName": "Music from the inside",
+   "topic": "Chord progressions",
+   "title": "Decoding Chord Progressions",
+   "hook": "A single note gives you a pitch, but a moving sequence of stacked notes creates the emotional map of an entire song.",
+   "core": "A **chord progression** is a sequence of musical chords played one after another. In Western music, chords are built by stacking multiple notes together to create **harmony**. When you line these chords up in a specific order, you create a narrative arc that gives a piece of music its sense of tension, release, movement, and direction. Producers use chord progressions as the structural backbone of a track because they dictate which notes a melody can comfortably use and how the listener feels as time passes.\n\nWithout a chord progression, a track often sounds like a single isolated melody or a repetitive rhythmic beat lingering in place without moving forward. Once a chord progression is added beneath that melody, the sound transforms into a rich landscape: a static note suddenly feels triumphant, melancholic, or suspended depending on the **chord** sitting underneath it.\n\nTo hear this in action, imagine a single held vocal note. Played over a bright, stable tonic chord, it sounds resolved and grounded. When the underlying chord shifts to a tense, unresolved minor chord, that exact same vocal note instantly sounds anxious or mournful.",
+   "context": "Chord progressions serve as the foundational building blocks of Western musical tradition, extending from the common practice era of classical music straight into modern pop, jazz, traditional styles, and the blues. In these popular genres, the progression acts as the core framework upon which artists build both melody and rhythm. Before digital audio workstations existed, composers mapped these movements using Roman numerals to analyze how harmony moves relative to a home key.",
+   "evidence": [
+    {
+     "claim": "Chord progressions are the foundation of harmony in Western musical tradition from classical music to the 21st century.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "In popular music, blues, and jazz, chord progressions are the defining feature on which melody and rhythm are built.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Roman numerals are traditionally used in music theory to represent chords relative to a key center.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Changing the underlying chord beneath a static melody note alters its perceived emotional context.",
+     "label": "inference",
+     "source": null
+    }
+   ],
+   "visual": "[ Chord C ] ---> [ Chord G ] ---> [ Chord Am ] ---> [ Chord F ]\n( Grounded )     ( Moving )       ( Reflective )     ( Pulls back )",
+   "realWorld": "In modern digital audio workstations, producers often start tracks by laying down a four-chord loop using software instruments. Pop hits frequently share identical underlying progressions, allowing DJs to seamlessly mash up vocals from two entirely different songs over the exact same harmonic bed.",
+   "exercise": {
+    "prompt": "Open a free virtual piano tool. Hold down the single key C continuously while switching the three-note background chords from C major (C-E-G) to A minor (A-C-E).",
+    "answerHint": "Notice how the held C note feels bright and resolved during C major, but turns introspective when the chord shifts to A minor."
+   },
+   "quiz": [
+    {
+     "q": "What role does a chord progression play in genres like pop, jazz, and the blues?",
+     "options": [
+      "It provides the foundational framework upon which melody and rhythm are built.",
+      "It determines the final export volume of the master audio file.",
+      "It replaces the need for any tempo or rhythmic grid in a song.",
+      "It is used exclusively to apply digital reverb effects to vocals."
+     ],
+     "answer": 0,
+     "explanation": "According to source S1, chord progressions are the defining feature on which melody and rhythm are built in these genres."
+    },
+    {
+     "q": "How does adding a chord progression beneath a static vocal note change the listener's experience?",
+     "options": [
+      "It speeds up the tempo of the vocal track automatically.",
+      "It alters the perceived emotional context and dynamic movement of the note.",
+      "It removes all harmonic content from the surrounding instrument tracks.",
+      "It turns the digital audio signal into an analog voltage wave."
+     ],
+     "answer": 1,
+     "explanation": "Shifting the underlying chords changes how a static pitch feels, giving it tension, resolution, or emotional direction."
+    }
+   ],
+   "checklist": [
+    "Identify the primary key center of your track before choosing chords.",
+    "Test your lead melody over different chords to evaluate emotional shifts.",
+    "Start with a simple four-chord loop when drafting a pop arrangement."
+   ],
+   "furtherQuestions": [
+    "How do Roman numerals help musicians transpose chord progressions between different keys?",
+    "What creates the sensation of harmonic resolution when moving back to the home chord?"
+   ],
+   "imagePrompt": "A warm wooden piano keyboard viewed from above with a brass tuning fork resting on polished ivory keys beside a handwritten sheet of musical notation.",
+   "keyIdea": "A chord progression is a sequence of chords that provides the emotional and structural foundation for a song's melody and rhythm.",
+   "glossary": [
+    {
+     "term": "chord progression",
+     "definition": "A succession of musical chords played in a specific sequence over time."
+    },
+    {
+     "term": "harmony",
+     "definition": "The sound of multiple musical notes played simultaneously to create depth and context."
+    },
+    {
+     "term": "chord",
+     "definition": "A group of notes sounded together to form a single harmonic unit."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/soundroom.jpg",
+    "alt": "Illustration for: Decoding Chord Progressions",
+    "prompt": "A warm wooden piano keyboard viewed from above with a brass tuning fork resting on polished ivory keys beside a handwritten sheet of musical notation.. Style: motion-blurred analogue 35mm film photograph, warm marigold and deep green, orange light-leak edge, heavy grain, atmospheric. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Chord progression",
+     "url": "https://en.wikipedia.org/wiki/Chord_progression",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    }
+   ]
+  },
+  "aiml": {
+   "house": "aiml",
+   "houseName": "AI/ML Fieldnotes",
+   "topic": "Linear regression",
+   "title": "Linear Regression in Engineering Practice",
+   "hook": "Before building complex neural networks, software engineers use straight lines to baseline predictions. Linear regression provides the foundational mathematics for estimating numeric outcomes from raw data.",
+   "core": "In basic data science, **linear regression** is a statistical approach used to estimate the relationship between a **scalar response** (the single numeric target outcome you want to predict) and one or more **explanatory variables** (the input factors expected to influence that outcome) using a straight-line formula, or linear combination [S1].\n\nIf your model relies on just one input factor to make its prediction, it is called a **simple linear regression** [S1]. For instance, predicting house prices based solely on square footage fits this pattern. However, real engineering problems often involve multiple inputs, such as square footage, age of the building, and distance to city center. When your model combines two or more inputs, it is known as a **multiple linear regression** [S1].\n\nIn Python workflows, data scientists frequently use libraries like *scikit-learn* or *statsmodels* to calculate the best-fitting line. The code fits a line that minimizes the gap between predicted values and actual observed outcomes. Understanding this foundational model gives you a direct bridge into more complex machine learning algorithms taught across computing degrees.",
+   "context": "Before diving into machine learning, introductory computing coursework requires a solid understanding of basic algebra and coordinate geometry, specifically straight-line equations like y = mx + c. In modern data engineering environments, linear models serve as baseline standards. Engineers usually write small Python scripts using pandas and scikit-learn inside Jupyter Notebooks to inspect datasets before deploying heavier neural architectures.",
+   "evidence": [
+    {
+     "claim": "Linear regression estimates the relationship between a scalar response and explanatory variables via linear combinations.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "A linear regression model with one explanatory variable is a simple linear regression.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "A linear regression model with two or more explanatory variables is a multiple linear regression.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Python libraries like scikit-learn are standard practical tools for fitting linear regression models in industry.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Input Features (X)  --->  [ Line of Best Fit ]  --->  Predicted Target (Y)\n(e.g. Size, Location)      y = w1*x1 + w2*x2 + b        (e.g. House Price)",
+   "realWorld": "In production software engineering, linear regression is frequently deployed as a fast, highly interpretable baseline model. E-commerce platforms use it to estimate delivery times based on distance and order size, while server monitoring scripts use it to forecast CPU memory usage over time. Because it computes quickly and requires minimal computing resources, engineers use it to validate pipelines before attempting complex deep learning setups.",
+   "exercise": {
+    "prompt": "Open a free Google Colab notebook or local Python environment. Create a synthetic dataset of 5 data points for study hours (X) and test scores (Y), then fit a LinearRegression model using sklearn.linear_model.",
+    "answerHint": "Verify that your fitted model yields a positive slope coefficient, confirming that higher study hours correspond to higher predicted test scores."
+   },
+   "quiz": [
+    {
+     "q": "What distinguishes simple linear regression from multiple linear regression?",
+     "options": [
+      "Simple linear regression uses exactly one explanatory variable, while multiple linear regression uses two or more.",
+      "Simple linear regression predicts categorical targets, while multiple linear regression predicts scalar targets.",
+      "Simple linear regression uses quadratic equations, while multiple linear regression uses straight lines.",
+      "Simple linear regression requires deep neural networks, while multiple linear regression relies on basic arithmetic."
+     ],
+     "answer": 0,
+     "explanation": "By definition, a linear model with exactly one explanatory variable is simple linear regression, whereas one with two or more is multiple linear regression [S1]."
+    },
+    {
+     "q": "In a linear regression model, what is the single numeric target outcome being estimated?",
+     "options": [
+      "The explanatory variable",
+      "The scalar response",
+      "The matrix inverse",
+      "The gradient step"
+     ],
+     "answer": 1,
+     "explanation": "Linear regression estimates the relationship between one or more explanatory variables and a scalar response target [S1]."
+    }
+   ],
+   "checklist": [
+    "Verify input data features are numerical",
+    "Determine whether your task uses simple or multiple explanatory variables",
+    "Establish a linear regression baseline before testing complex models"
+   ],
+   "furtherQuestions": [
+    "How do numerical outliers distort the line of best fit in ordinary linear regression?",
+    "When should an engineer transition from linear regression to a non-linear or polynomial regression model?"
+   ],
+   "imagePrompt": "A wooden workbench with a brass ruler, graph paper pinned to a cork board, a graphite pencil, and a vintage glass prism catching morning sunlight.",
+   "keyIdea": "Linear regression models the relationship between input variables and a scalar response using a straight-line equation to make baseline predictions.",
+   "glossary": [
+    {
+     "term": "linear regression",
+     "definition": "A statistical model estimating the relationship between a scalar response and explanatory variables via linear combinations."
+    },
+    {
+     "term": "scalar response",
+     "definition": "A single numerical outcome value that a statistical model estimates or predicts."
+    },
+    {
+     "term": "explanatory variables",
+     "definition": "Input factors or features used in a model to predict or explain changes in the outcome."
+    },
+    {
+     "term": "simple linear regression",
+     "definition": "A linear model that estimates a scalar response using exactly one explanatory variable."
+    },
+    {
+     "term": "multiple linear regression",
+     "definition": "A linear model that estimates a scalar response using two or more explanatory variables."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/aiml.jpg",
+    "alt": "Illustration for: Linear Regression in Engineering Practice",
+    "prompt": "A wooden workbench with a brass ruler, graph paper pinned to a cork board, a graphite pencil, and a vintage glass prism catching morning sunlight.. Style: grainy out-of-focus abstract photograph, acid yellow and deep navy and plum gradients, risograph noise, soft blurred forms. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Linear regression",
+     "url": "https://en.wikipedia.org/wiki/Linear_regression",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    }
+   ]
+  },
+  "systems": {
+   "house": "systems",
+   "houseName": "The Systems Forge",
+   "topic": "Virtual memory",
+   "title": "Virtual Memory: The Grand Illusion of Main Memory",
+   "hook": "When your program runs, it operates under a clever lie: that it owns a massive, uninterrupted block of memory all to itself.",
+   "core": "**Virtual memory** is a memory management technique that provides an idealized abstraction of physical storage resources, creating the illusion of a very large main memory to running programs [S1]. Instead of writing directly to physical RAM chips, your program interacts with **virtual addresses**. The hardware **memory management unit** translates these virtual addresses into actual **physical addresses** on demand.\n\nThis abstraction solves two huge problems: memory protection and dynamic allocation. Without it, one buggy program could overwrite another process's data. With it, every process lives in its own isolated address space. A classic beginner bug occurs when dereferencing an unmapped pointer, such as assigning a value to a null pointer. This triggers a **segmentation fault** because the hardware cannot translate the invalid address.\n\nThe main trade-off is performance overhead. Address translation requires lookups in operating system **page tables**, which takes CPU cycles. To keep execution fast, hardware relies on a cache called a **translation lookaside buffer**. If a program jumps unpredictably across memory, frequent cache misses slow down execution.",
+   "context": "Prerequisites include a basic understanding of pointers and physical RAM. Historically, early computers loaded programs directly into fixed physical memory locations, meaning only one program could safely run at a time. In modern computing, virtual memory allows software to execute smoothly even when total memory demands exceed physical capacity. It bridges application code and hardware storage, forming the foundation of multitasking operating systems.",
+   "evidence": [
+    {
+     "claim": "Virtual memory is a memory management technique that provides an idealized abstraction of storage resources.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Virtual memory creates the illusion of a very large main memory to users.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The Memory Management Unit performs hardware address translation from virtual to physical memory.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Dereferencing invalid memory addresses triggers a segmentation fault in modern operating systems.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Virtual Address (Program) -> [ Memory Management Unit ] -> Physical Address (RAM)",
+   "realWorld": "In modern web browsers, each open tab runs as an independent process. Virtual memory ensures that if a single tab crashes due to an illegal memory access, its isolated address space prevents it from corrupting the memory of other tabs or the host operating system.",
+   "exercise": {
+    "prompt": "Write a short C program that prints the memory address of a local variable using printf and sleeps for twenty seconds. Compile and run two instances of the program in separate terminal windows at the same time.",
+    "answerHint": "Both processes may output the exact same virtual memory address, yet their variable values remain isolated."
+   },
+   "quiz": [
+    {
+     "q": "What primary illusion does virtual memory present to running programs?",
+     "options": [
+      "That physical CPU cores are unlimited",
+      "That the process has access to a very large, private main memory",
+      "That network bandwidth is instantaneous",
+      "That storage drives no longer require power"
+     ],
+     "answer": 1,
+     "explanation": "Virtual memory creates the illusion of a very large main memory dedicated to the user or program [S1]."
+    },
+    {
+     "q": "What happens when a program attempts to read or write to an invalid virtual address?",
+     "options": [
+      "The CPU runs faster to compensate",
+      "The operating system reboots immediately",
+      "The hardware triggers a segmentation fault",
+      "The data is written directly to hard disk space"
+     ],
+     "answer": 2,
+     "explanation": "Accessing an unmapped or unauthorized virtual address prevents valid translation, causing the system to raise a segmentation fault."
+    }
+   ],
+   "checklist": [
+    "Distinguish virtual addresses from physical RAM addresses",
+    "Identify why isolated address spaces prevent process memory corruption",
+    "Understand the role of page tables and translation caches"
+   ],
+   "furtherQuestions": [
+    "How does the operating system swap virtual memory pages to disk when physical RAM fills up?",
+    "What is a page fault, and how does the kernel resolve it?"
+   ],
+   "imagePrompt": "A vintage brass optical prism sitting on a dark wooden desk, refracting a single light beam into separated distinct color paths on a linen sheet.",
+   "keyIdea": "Virtual memory abstracts hardware RAM, providing every process with an isolated, secure address space.",
+   "glossary": [
+    {
+     "term": "Virtual memory",
+     "definition": "A technique providing an idealized abstraction of storage resources to create the illusion of large memory."
+    },
+    {
+     "term": "virtual addresses",
+     "definition": "Memory locations used by software that are translated by hardware into physical locations."
+    },
+    {
+     "term": "memory management unit",
+     "definition": "A hardware component that translates virtual memory addresses into physical RAM addresses."
+    },
+    {
+     "term": "segmentation fault",
+     "definition": "An error raised by system hardware when a program tries to access an invalid memory address."
+    },
+    {
+     "term": "page tables",
+     "definition": "Data structures used by the operating system to map virtual addresses to physical RAM."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/systems.jpg",
+    "alt": "Illustration for: Virtual Memory: The Grand Illusion of Main Memory",
+    "prompt": "A vintage brass optical prism sitting on a dark wooden desk, refracting a single light beam into separated distinct color paths on a linen sheet.. Style: tactile still-life photograph on deep blue handmade paper, smooth stones and brass objects, soft studio light, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Virtual memory",
+     "url": "https://en.wikipedia.org/wiki/Virtual_memory",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    },
+    {
+     "id": "S2",
+     "title": "LWN.net headlines: [$] A native API for Linux configuration: varlink + systemd",
+     "url": "https://lwn.net/Articles/1107815/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-08",
+     "date": "Mon, 07 Dec 2026 17:36:05 +0000"
+    },
+    {
+     "id": "S3",
+     "title": "LWN.net headlines: Security updates for Monday",
+     "url": "https://lwn.net/Articles/1112004/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-08",
+     "date": "Mon, 07 Dec 2026 14:27:24 +0000"
+    },
+    {
+     "id": "S4",
+     "title": "LWN.net headlines: Kernel prepatch 7.4-rc6",
+     "url": "https://lwn.net/Articles/1111669/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-08",
+     "date": "Mon, 07 Dec 2026 00:22:57 +0000"
+    },
+    {
+     "id": "S5",
+     "title": "LWN.net headlines: Five more stable kernel updates",
+     "url": "https://lwn.net/Articles/1111654/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-08",
+     "date": "Sun, 06 Dec 2026 15:09:49 +0000"
+    }
+   ]
+  },
+  "design": {
+   "house": "design",
+   "houseName": "The Design Observatory",
+   "topic": "Colour theory",
+   "title": "Colour as a System of Decisions",
+   "hook": "Colour in visual design is not decorative filler—it is a functional language that directs attention and structures information.",
+   "core": "Visual design relies on a structured system of decisions rather than arbitrary intuition. A foundational element of this system is **colour theory**, a historical body of knowledge describing how visual elements interact, mix, and convey meaning.\n\nDesigners balance two complementary perspectives. On one hand, **colour science** provides objective, functional frameworks essential for technical tasks like digital colour reproduction and chemical dye formulation. On the other hand, traditional colour theory offers a more subjective framework focused on artistic expression, emotional symbolism, and visual balance.\n\nBy applying a deliberate **colour scheme**, you establish a clear visual hierarchy before a user reads a single line of text. Strategic contrast draws the eye immediately to primary interactive elements, while subtle **colour harmony** unifies supporting content. When paired with structured grids and calculated typography, colour transforms from a simple aesthetic choice into a functional navigation system.",
+   "context": "Before digital interfaces existed, artists and printing craftspeople developed rules for pigment mixing and spatial contrast through trial and error. Over centuries, this practical artistic knowledge intertwined with scientific discoveries in physics and chemistry. Today, software developers and UI designers inherit this dual legacy: code handles precise color spaces like RGB, while design decisions draw on traditional artistic principles to guide human attention efficiently across screens.",
+   "evidence": [
+    {
+     "claim": "Colour theory is a historical body of knowledge describing color mixing, contrast effects, and visual symbolism.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Traditional colour theory tends to be subjective with artistic applications, while colour science is objective with functional applications.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Colour science and traditional colour theory intertwine throughout history to aid each other's evolution.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Digital interfaces use RGB color spaces to reproduce color on screens.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "+-----------------------------------+\n| [ HIGH CONTRAST HEADER / BUTTON ] | <- Primary Focus\n+-----------------------------------+\n| [ Muted Tone ] [ Muted Tone ]     | <- Secondary Focus\n| Light grey text area for content  |\n+-----------------------------------+",
+   "realWorld": "In modern software development, design systems define explicit colour tokens for interface states like active buttons, warnings, or background panels. Rather than picking arbitrary shades, software engineers and UI designers apply these standardized colour tokens to maintain a clear visual hierarchy across complex web applications, ensuring consistent user navigation.",
+   "exercise": {
+    "prompt": "Open a plain text editor or drawing tool. Create a simple layout using three grey boxes: set one to deep black (primary focus), one to medium grey (secondary element), and one to light grey (background). Rearrange them to see how contrast immediately sets visual priority.",
+    "answerHint": "The deep black box should instantly draw your eyes first, demonstrating contrast hierarchy regardless of box placement."
+   },
+   "quiz": [
+    {
+     "q": "According to traditional colour theory, how does colour science differ from artistic colour theory?",
+     "options": [
+      "Colour science is subjective, while artistic colour theory is strictly mathematical.",
+      "Colour science focuses on functional applications like chemistry and reproduction, while artistic colour theory focuses on subjective applications.",
+      "Artistic colour theory completely replaced colour science in the nineteenth century.",
+      "Colour science only applies to physical paints, whereas artistic colour theory applies only to digital screens."
+     ],
+     "answer": 1,
+     "explanation": "Color science tends to be more objective with functional applications, whereas traditional color theory tends to be more subjective with artistic applications."
+    },
+    {
+     "q": "Why do designers use contrast and colour schemes in visual layouts?",
+     "options": [
+      "To make every element on the screen attract equal visual attention.",
+      "To satisfy regulatory web browser requirements for image rendering.",
+      "To establish a visual hierarchy and guide the viewer's attention intentionally.",
+      "To eliminate the need for typography and structured grids entirely."
+     ],
+     "answer": 2,
+     "explanation": "Using contrast and colour schemes helps establish visual order and hierarchy, directing the viewer's eye to key information."
+    }
+   ],
+   "checklist": [
+    "Identify the primary focal point of the screen before choosing colors.",
+    "Ensure high contrast between text and background for readability.",
+    "Limit active accent colors to one or two key elements."
+   ],
+   "furtherQuestions": [
+    "How do visual accessibility standards (like WCAG contrast ratios) turn colour science into strict design constraints?",
+    "What is the mathematical difference between additive (RGB) and subtractive (CMYK) colour spaces?"
+   ],
+   "imagePrompt": "A wooden designer desk arranged with artist color wheels, glass prisms refracting sunlight, paint swatch cards, and a sleek matte notebook.",
+   "keyIdea": "Colour theory combines historical art principles and objective science to turn aesthetic choices into a functional visual hierarchy.",
+   "glossary": [
+    {
+     "term": "colour theory",
+     "definition": "A historical body of subjective and objective knowledge describing how colors mix, contrast, and interact."
+    },
+    {
+     "term": "colour science",
+     "definition": "The objective study of color applied in fields like chemistry, astronomy, and digital reproduction."
+    },
+    {
+     "term": "colour scheme",
+     "definition": "A deliberate combination of colors used to establish visual order and aesthetic unity in a layout."
+    },
+    {
+     "term": "colour harmony",
+     "definition": "The satisfying arrangement of colors that creates visual balance and cohesion in design."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/design.jpg",
+    "alt": "Illustration for: Colour as a System of Decisions",
+    "prompt": "A wooden designer desk arranged with artist color wheels, glass prisms refracting sunlight, paint swatch cards, and a sleek matte notebook.. Style: editorial still-life photograph, dried leaves and a pear on olive green backdrop, muted earthy tones, soft natural light. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Color theory",
+     "url": "https://en.wikipedia.org/wiki/Color_theory",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    }
+   ]
+  },
+  "frugal": {
+   "house": "frugal",
+   "houseName": "Frugal Chic",
+   "topic": "Leather",
+   "title": "Recognizing Quality and Utility in Leather",
+   "hook": "Durable style is built on material integrity, not high price tags. Understanding leather lets you spot genuine quality in unexpected places.",
+   "core": "True quality in **leather** comes down to material integrity and how the material ages over time. At its foundation, leather is a strong, flexible, and durable material created through **tanning**, which is the chemical treatment of animal skins and hides to prevent biological decay. When raw hide undergoes this treatment, its protein structure stabilizes, turning a perishable organic skin into an enduring material that retains its natural tensile strength.\n\nEvaluating a leather object does not require spending heavily to perform luxury status; it requires recognizing structural quality. Well-made leather develops a rich **patina**, a natural sheen and deepening of color that emerges through routine handling, sun exposure, and age. Synthetic alternatives often crack or peel when worn, whereas authentic hides absorb oils, soften at friction points, and grow more handsome with use.\n\nDeveloping taste frugally means looking past retail display cases. Secondhand markets are filled with forgotten, high-quality leather goods that only need light cleaning and **conditioning** to restore their flexibility. Learning basic maintenance, such as applying a simple leather balm or replacing broken stitching, allows you to acquire durable pieces at a fraction of their original expense. Always check current prices before deciding between restoring an older piece or investing in new construction.",
+   "context": "Prerequisites for understanding leather include a basic grasp of natural materials versus synthetic plastics. Historically, tanning turned perishable agricultural byproducts into essential gear, clothing, and saddlery. Today, mass production often coats inferior materials in plastic to mimic genuine hide. True frugality relies on knowing how raw skins are transformed into lasting goods, allowing you to identify authentic craftsmanship in thrift stores or flea markets rather than relying on brand names. Check current prices across secondhand channels before buying.",
+   "evidence": [
+    {
+     "claim": "Leather is a strong, flexible, and durable material obtained from animal skins and hides.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Tanning is the chemical treatment of animal skins and hides to prevent decay.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Common leathers originate from animals such as cattle, sheep, goats, buffalo, and pigs.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Authentic leather develops a patina over time through routine handling and environmental exposure.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Regular conditioning prevents leather from drying out and cracking.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "[ Raw Hide ] ---> ( Chemical Tanning ) ---> [ Durable Leather ] ---> ( Use & Care ) ---> [ Rich Patina ]",
+   "realWorld": "Outside of luxury fashion, well-cared-for leather appears in work boots, antique furniture, horse tack, and classic car interiors. High-mileage vehicles with leather seats show how proper care prevents drying and cracking over decades. Thrift shops frequently stock vintage leather jackets and bags that require only minor conditioning to look remarkable again.",
+   "exercise": {
+    "prompt": "Inspect a leather item you own or find in a secondhand shop. Determine whether it is genuine hide or synthetic by checking for surface pore variation, unfinished edges, and flexibility. Look up repair guides online to see what tools are needed to recondition it.",
+    "answerHint": "Genuine hide shows organic irregularities and soft flexibility, while synthetic leather usually has uniform plastic backing and sharp peeling edges."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary functional purpose of the tanning process in leather production?",
+     "options": [
+      "To alter animal hides chemically so they do not decay",
+      "To apply a shiny plastic coating to the outer surface",
+      "To stretch the hide so it doubles in total surface area",
+      "To bleach raw skins into a uniform white color"
+     ],
+     "answer": 0,
+     "explanation": "According to source S1, tanning is the chemical treatment of animal skins and hides specifically performed to prevent decay."
+    },
+    {
+     "q": "How can a buyer frugally acquire high-quality leather items without paying luxury retail markups?",
+     "options": [
+      "Purchase synthetic plastic goods that copy leather patterns",
+      "Buy pre-owned leather goods and recondition them with leather balms",
+      "Replace genuine leather items every year to avoid routine maintenance",
+      "Rely exclusively on famous designer labels for quality assurance"
+     ],
+     "answer": 1,
+     "explanation": "Acquiring secondhand leather goods and restoring them with simple conditioning provides durable quality without paying premium retail prices."
+    }
+   ],
+   "checklist": [
+    "Check current prices across new and pre-owned markets before purchasing.",
+    "Inspect seams and stitching for thick, unbroken thread rather than glue.",
+    "Feel the flexibility and check for natural surface variation rather than plastic film.",
+    "Ensure the item can be conditioned or repaired using standard leather balms."
+   ],
+   "furtherQuestions": [
+    "How do chrome tanning and vegetable tanning differ in environmental impact and aging characteristics?",
+    "What simple tools and supplies are required to start a home leather care and repair kit?"
+   ],
+   "imagePrompt": "A worn vintage brown leather satchel resting on a wooden workbench next to a tin of conditioner wax, horsehair brush, and soft cotton cloth in warm natural light.",
+   "keyIdea": "True taste in leather comes from recognizing durable material quality and practicing basic care rather than paying premium prices for brand performance.",
+   "glossary": [
+    {
+     "term": "leather",
+     "definition": "A strong and durable material produced by chemically treating animal skins to prevent natural decay."
+    },
+    {
+     "term": "tanning",
+     "definition": "The chemical process that treats raw animal hides to stop decomposition and make them flexible and durable."
+    },
+    {
+     "term": "patina",
+     "definition": "A soft luster and rich surface sheen that develops naturally on authentic leather over time through handling and wear."
+    },
+    {
+     "term": "conditioning",
+     "definition": "The process of applying moisture-replenishing oils or balms to leather to maintain flexibility and prevent drying."
+    }
+   ],
+   "image": {
+    "src": "data/img/024/frugal.jpg",
+    "alt": "Illustration for: Recognizing Quality and Utility in Leather",
+    "prompt": "A worn vintage brown leather satchel resting on a wooden workbench next to a tin of conditioner wax, horsehair brush, and soft cotton cloth in warm natural light.. Style: warm minimalist interior still-life, travertine, linen, oak and ceramic objects, beige and tan tones, soft daylight, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Leather",
+     "url": "https://en.wikipedia.org/wiki/Leather",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-08"
+    }
+   ]
+  }
+ },
+ "puzzle": {
+  "type": "latin",
+  "title": "Logic day: mini sudoku",
+  "prompt": "Fill the 4x4 grid so every row and every column contains 1, 2, 3 and 4 exactly once.",
+  "grid": [
+   [
+    0,
+    0,
+    2,
+    3
+   ],
+   [
+    0,
+    0,
+    1,
+    4
+   ],
+   [
+    3,
+    0,
+    0,
+    0
+   ],
+   [
+    4,
+    0,
+    3,
+    2
+   ]
+  ],
+  "solution": [
+   [
+    1,
+    4,
+    2,
+    3
+   ],
+   [
+    2,
+    3,
+    1,
+    4
+   ],
+   [
+    3,
+    2,
+    4,
+    1
+   ],
+   [
+    4,
+    1,
+    3,
+    2
+   ]
+  ],
+  "explanation": "Start with the row or column that has the most numbers filled in."
+ },
+ "dispatch": {
+  "headlines": [
+   {
+    "house": "theology",
+    "text": "Conflict at Antioch: Paul, Peter, and Galatians 2"
+   },
+   {
+    "house": "mindcraft",
+    "text": "Understanding Confirmation Bias"
+   },
+   {
+    "house": "soundroom",
+    "text": "Decoding Chord Progressions"
+   },
+   {
+    "house": "aiml",
+    "text": "Linear Regression in Engineering Practice"
+   },
+   {
+    "house": "systems",
+    "text": "Virtual Memory: The Grand Illusion of Main Memory"
+   },
+   {
+    "house": "design",
+    "text": "Colour as a System of Decisions"
+   },
+   {
+    "house": "frugal",
+    "text": "Recognizing Quality and Utility in Leather"
+   }
+  ],
+  "briefing": [
+   {
+    "house": "theology",
+    "title": "Conflict at Antioch: Paul, Peter, and Galatians 2",
+    "text": "A public clash between early leaders revealed a fundamental debate over community identity and boundaries. In his letter written in Koine Greek [S2], Paul recounts a tense confrontation in the ancient city of Antioch [S1].",
+    "sources": [
+     "https://bible-api.com/Galatians%202%3A11-21",
+     "https://en.wikipedia.org/wiki/Epistle_to_the_Galatians"
+    ]
+   },
+   {
+    "house": "mindcraft",
+    "title": "Understanding Confirmation Bias",
+    "text": "We often believe we form opinions by weighing evidence, but our minds naturally hunt for proof that we were already right. Recognizing this cognitive shortcut is the first step toward clearer thinking. When we encounter new information, our minds rarely act like neutral judges.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Confirmation_bias"
+    ]
+   },
+   {
+    "house": "soundroom",
+    "title": "Decoding Chord Progressions",
+    "text": "A single note gives you a pitch, but a moving sequence of stacked notes creates the emotional map of an entire song. A chord progression is a sequence of musical chords played one after another.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chord_progression"
+    ]
+   },
+   {
+    "house": "aiml",
+    "title": "Linear Regression in Engineering Practice",
+    "text": "Before building complex neural networks, software engineers use straight lines to baseline predictions. Linear regression provides the foundational mathematics for estimating numeric outcomes from raw data. In basic data science, linear regression is a statistical approach used to estimate the relationship between a scalar response (the single numeric target outcome you want to predict) and one or more explanatory variables (the input factors expected to influence that outcome) using a straight-line formula, or linear combination [S1].",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Linear_regression"
+    ]
+   },
+   {
+    "house": "systems",
+    "title": "Virtual Memory: The Grand Illusion of Main Memory",
+    "text": "When your program runs, it operates under a clever lie: that it owns a massive, uninterrupted block of memory all to itself. Virtual memory is a memory management technique that provides an idealized abstraction of physical storage resources, creating the illusion of a very large main memory to running programs [S1].",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Virtual_memory",
+     "https://lwn.net/Articles/1107815/"
+    ]
+   },
+   {
+    "house": "design",
+    "title": "Colour as a System of Decisions",
+    "text": "Colour in visual design is not decorative filler—it is a functional language that directs attention and structures information. Visual design relies on a structured system of decisions rather than arbitrary intuition.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Color_theory"
+    ]
+   },
+   {
+    "house": "frugal",
+    "title": "Recognizing Quality and Utility in Leather",
+    "text": "Durable style is built on material integrity, not high price tags. Understanding leather lets you spot genuine quality in unexpected places. True quality in leather comes down to material integrity and how the material ages over time.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Leather"
+    ]
+   }
+  ],
+  "plus": [
+   "Word: judicious",
+   "Puzzle: Logic day: mini sudoku",
+   "AI/ML signal: Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own"
+  ]
+ }
+}

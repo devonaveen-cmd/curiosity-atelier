@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 24,
+   "slug": "024",
+   "publishedAt": "2026-12-08T14:28:18.746Z",
+   "theme": "Galatians 2:11-21 · Confirmation bias · Chord progressions",
+   "failed": [],
+   "cover": "data/img/024/cover.jpg"
+  },
+  {
    "n": 23,
    "slug": "023",
    "publishedAt": "2026-12-06T12:04:33.067Z",
