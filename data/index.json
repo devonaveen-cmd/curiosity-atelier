@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 25,
+   "slug": "025",
+   "publishedAt": "2026-12-10T18:17:30.605Z",
+   "theme": "Galatians 3:23-29 · Emotional intelligence · Microphones",
+   "failed": [],
+   "cover": "data/img/025/cover.jpg"
+  },
+  {
    "n": 24,
    "slug": "024",
    "publishedAt": "2026-12-08T14:28:18.746Z",
