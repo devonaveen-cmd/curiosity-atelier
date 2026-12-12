@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 26,
+   "slug": "026",
+   "publishedAt": "2026-12-12T18:15:25.389Z",
+   "theme": "Galatians 5:1-15 · Procrastination · Delay",
+   "failed": [],
+   "cover": "data/img/026/cover.jpg"
+  },
+  {
    "n": 25,
    "slug": "025",
    "publishedAt": "2026-12-10T18:17:30.605Z",
