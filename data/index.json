@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 27,
+   "slug": "027",
+   "publishedAt": "2026-12-14T19:24:33.950Z",
+   "theme": "1 Thessalonians 1:1-10 · Spaced repetition · Mixing",
+   "failed": [],
+   "cover": "data/img/027/cover.jpg"
+  },
+  {
    "n": 26,
    "slug": "026",
    "publishedAt": "2026-12-12T18:15:25.389Z",
