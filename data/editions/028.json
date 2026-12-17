@@ -1,0 +1,985 @@
+{
+ "n": 28,
+ "slug": "028",
+ "publishedAt": "2026-12-17T09:58:00.159Z",
+ "theme": "1 Thessalonians 2:1-12 · Logical fallacies · Veena",
+ "generator": {
+  "providers": [
+   "gemini/gemini-3.7-flash",
+   "gemini/gemini-3.8-flash",
+   "gemini/gemini-3.1-flash-lite"
+  ],
+  "failed": []
+ },
+ "cover": {
+  "src": "data/img/028/cover.jpg",
+  "alt": "Cover illustration",
+  "prompt": "Smooth stones, a jade massage tool and a polished spiral shell resting on dark blue handmade paper in near darkness. Style: dark moody still-life photograph, soft directional light, deep black shadows, rich cobalt blue paper texture, film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+  "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+  "aiGenerated": true
+ },
+ "capsule": {
+  "word": {
+   "word": "sagacious",
+   "phonetic": "",
+   "pos": "",
+   "definition": "Having or showing keen discernment, sound judgment, and practical wisdom.",
+   "example": "The senior engineer made a sagacious decision to simplify the data pipeline before adding new real-time features.",
+   "exercise": "Write a sentence describing a sagacious decision you made when debugging tricky code or organizing a project.",
+   "dictionary": false,
+   "aiGenerated": true
+  },
+  "colour": {
+   "name": "Parchment & Ink",
+   "hexes": [
+    "#2B2D42",
+    "#D4A373",
+    "#FAEDCD"
+   ],
+   "note": "Deep ink slate provides high-contrast grounding, while warm amber introduces an inviting, intellectual focus against the calm parchment background. Together, they create an environment that feels contemplative, scholarly, and easy on the eyes during prolonged reading.",
+   "application": "A minimalist documentation reader or technical essay platform where eye comfort during sustained study is the top priority.",
+   "accessibility": "Strongest pair: #2B2D42 with #FAEDCD, contrast 11.60:1 (AAA). Computed by code.",
+   "aiGenerated": true
+  },
+  "type": {
+   "font": "Newsreader",
+   "character": "A transitional serif optimized for continuous digital reading. It feels literary, disciplined, and calm, balancing crisp craftsmanship with gentle optical sizing.",
+   "bestUses": "Excels in long-form prose, personal blogs, and academic documentation; unsuitable for dense data tables, micro-labels, or compact button text.",
+   "url": "https://fonts.google.com/specimen/Newsreader",
+   "note": "Google Fonts families are open-licensed; confirm on the specimen page.",
+   "aiGenerated": true
+  },
+  "interfaceStudy": {
+   "pattern": "Command Palette (Cmd+K)",
+   "reasoning": "Software with deep feature sets often overwhelms users when every action is tucked into nested menus. A command palette offers an omnibar pattern that merges navigation, search, and action dispatch into a single keystroke. It respects muscle memory, rewards power users with speed, and lets newcomers explore capabilities by typing plain intent without scanning crowded navigation trees.",
+   "tryIt": "Open your code editor. Press Cmd+Shift+P (or Ctrl+Shift+P) and perform three actions entirely via the keyboard: change the color theme, toggle word wrap, and format the document.",
+   "aiGenerated": true
+  },
+  "challenge": "Sketch a minimal reading interface using the Parchment & Ink palette and Newsreader heading, including a sagacious one-sentence quote about software simplicity.",
+  "aiSignal": {
+   "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+   "url": "https://arxiv.org/abs/2612.27189v1",
+   "date": "2026-12-16T18:51:33Z",
+   "feed": "arXiv cs.LG (newest)",
+   "kind": "research",
+   "whatHappened": "Researchers conducted controlled experiments across 48 model checkpoints to examine what happens to conformal prediction uncertainty estimates when calibration data was already seen during fine-tuning. While the provided summary cuts off mid-sentence, it shows they tested this by systematically altering the calibration data pool.",
+   "whyItMatters": "When models are calibrated using data they have already encountered, their claimed statistical guarantees and reliability scores risk becoming overly optimistic and untrustworthy. Understanding this effect is critical for deploying language models safely where reliable error bounds are required.",
+   "takeaway": "A fundamental rule of computing and machine learning is to strictly isolate your evaluation or calibration data from your training data to prevent deceptive performance caused by data leakage."
+  },
+  "openTab": {
+   "url": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+   "name": "Introduction to Web Accessibility | Web Accessibility Initiative (WAI) | W3C",
+   "what": "This page introduces web accessibility through free online resources provided by the Web Accessibility Initiative (WAI). It comes directly from the W3C, the international standards organization for the web.",
+   "whyBookmark": "Bookmark this page to learn the core fundamentals of web accessibility straight from the official standards organization. It gives you an authoritative, free starting point for understanding how to make the web accessible.",
+   "verified": true,
+   "checkedAt": "2026-12-17"
+  }
+ },
+ "houses": {
+  "theology": {
+   "house": "theology",
+   "houseName": "Scripture in its real world",
+   "topic": "1 Thessalonians 2:1-12",
+   "title": "Reading Paul's Self-Defense in Thessalonica",
+   "hook": "When early religious teachers traveled the Mediterranean, audiences often suspected them of chasing profit or praise. In *First Thessalonians*, the writer defends his integrity by pointing to manual labor and familial affection rather than professional authority.",
+   "core": "In *First Thessalonians*, the author recounts an earlier visit to the community in Thessalonica, modern-day Greece, following mistreatment in **Philippi**. Rather than arriving with demands, the sender insists the missionary team spoke without **flattery**, greed, or deceit.\n\nTo counter suspicions of exploitation, the text avoids relying on the status of an **apostle**. Instead, the letter shifts into intimate domestic metaphors. The writer describes caring for the converts like a nursing mother cherishes her children, offering not just a religious message but personal affection. Alongside this maternal image, the letter invokes paternal guidance, comparing pastoral advice to a father encouraging his household.\n\nEconomic independence forms the foundation of this defense. The author highlights working night and day to avoid placing a financial burden on the community. By working for a living rather than seeking patronage or fees, the missionaries sought to demonstrate that their motives were sincere and that their conduct remained blameless before both the congregation and God.",
+   "context": "*First Thessalonians* is an early Christian letter attributed to Paul the Apostle sent to a fledgling congregation in Thessalonica, in modern-day Greece [S2]. In the Greco-Roman world, traveling orators, philosophers, and religious teachers frequently competed for public acclaim, gifts, and wealthy patrons [background]. Because newcomers were often viewed with skepticism, writers had to establish their credibility, clear themselves of suspected financial opportunism, and reassure local assemblies of their genuine loyalty and care [inference].",
+   "evidence": [
+    {
+     "claim": "The letter states that the missionary team suffered and was shamefully treated at Philippi prior to visiting Thessalonica.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The authors claimed they worked night and day so they would not be a burden to their hearers.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The First Epistle to the Thessalonians is addressed to the church in Thessalonica, located in modern-day Greece.",
+     "label": "established",
+     "source": "S2"
+    },
+    {
+     "claim": "The defense against flattery and greed addresses typical ancient suspicions directed at wandering street teachers.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "[Philippi: Mistreatment] --> [Thessalonica: Labor Night & Day] --> [Pastoral Care: Maternal & Paternal Roles]",
+   "realWorld": "Modern non-profit leaders, community organizers, and ministers face similar questions about ethics, fundraising, and motives. Scrutinizing *First Thessalonians 2:1-12* reveals how credibility in human leadership often depends on transparency, refusal to extract personal gain from followers, and willing self-sacrifice rather than claims to institutional authority.",
+   "exercise": {
+    "prompt": "Read 1 Thessalonians 2:1-12 in two different English translations using a free online Bible tool, and list every metaphor the author uses to describe their relationship to the community.",
+    "answerHint": "Look specifically for verses 7 and 11, noting the distinct familial roles (a nursing mother and a father) used to characterize pastoral care."
+   },
+   "quiz": [
+    {
+     "q": "According to 1 Thessalonians 2:9, why did the missionary team labor night and day?",
+     "options": [
+      "To avoid placing a financial burden on the listeners",
+      "To raise money for an upcoming trip to Rome",
+      "To construct a physical meeting house for converts",
+      "To pay off civic penalties incurred in Philippi"
+     ],
+     "answer": 0,
+     "explanation": "The text in 1 Thessalonians 2:9 explicitly states that they worked night and day so that they might not burden any of the community while preaching."
+    },
+    {
+     "q": "Which city is explicitly named in 1 Thessalonians 2:2 as the location where the authors suffered mistreatment?",
+     "options": [
+      "Corinth",
+      "Athens",
+      "Philippi",
+      "Berea"
+     ],
+     "answer": 2,
+     "explanation": "Source S1 states: 'having suffered before and been shamefully treated, as you know, at Philippi, we grew bold in our God.'"
+    }
+   ],
+   "checklist": [
+    "Verify whether an argument relies on textually stated details or later tradition.",
+    "Identify the specific metaphors an author selects to define authority.",
+    "Check for statements addressing financial support or self-funding."
+   ],
+   "furtherQuestions": [
+    "How do the familial metaphors in this letter compare with models of leadership in Greco-Roman philosophical schools?",
+    "What specific manual trade did early missionaries typically practice to support themselves on their travels?"
+   ],
+   "imagePrompt": "An ancient artisan workshop table with coarse leather cuttings, awls, linen thread, and a plain rolled papyrus scroll under natural raking light.",
+   "keyIdea": "In 1 Thessalonians 2:1-12, the author defends missionary integrity through manual labor, self-reliance, and familial care rather than demanding authority or financial support.",
+   "glossary": [
+    {
+     "term": "Philippi",
+     "definition": "An ancient Macedonian city where the letter states the missionary team suffered prior mistreatment."
+    },
+    {
+     "term": "flattery",
+     "definition": "Insincere or manipulative praise used to win favor, social influence, or material gain from listeners."
+    },
+    {
+     "term": "apostle",
+     "definition": "A designated messenger or emissary sent out with authority in the early Christian movement."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/theology.jpg",
+    "alt": "Illustration for: Reading Paul's Self-Defense in Thessalonica",
+    "prompt": "An ancient artisan workshop table with coarse leather cuttings, awls, linen thread, and a plain rolled papyrus scroll under natural raking light.. Style: macro still-life photograph, aged paper, dried botanicals and clay, deep oxblood red and warm ochre backdrop, soft side light, shallow depth of field, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "1 Thessalonians 2:1-12 (World English Bible)",
+     "url": "https://bible-api.com/1%20Thessalonians%202%3A1-12",
+     "kind": "scripture",
+     "retrievedAt": "2026-12-17"
+    },
+    {
+     "id": "S2",
+     "title": "Wikipedia: First Epistle to the Thessalonians",
+     "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    }
+   ]
+  },
+  "mindcraft": {
+   "house": "mindcraft",
+   "houseName": "IQ, EQ and the art of living well",
+   "topic": "Logical fallacies",
+   "title": "Spotting the Flaw",
+   "hook": "Flawed reasoning often wears the disguise of sound logic. Learning to spot fallacies helps you debug human communication just as cleanly as code.",
+   "core": "A **fallacy** is a flaw in reasoning that makes an argument logically unsound, even when it sounds persuasive on the surface. When debugging code, a program might produce an output without crashing, yet still yield the wrong result because the underlying algorithmic logic is broken. Human arguments function in much the same way.\n\nTo spot bad reasoning, separate **validity** from truth. Truth concerns whether a factual statement matches reality. Validity concerns whether a conclusion logically follows from its given **premise**. An argument can consist of entirely accurate facts and still fail if the structural link between those facts and the final claim is missing.\n\nFlawed reasoning broadly divides into formal and informal errors. In everyday discussion, informal fallacies are the most frequent trap. For example, an **ad hominem** occurs when someone dismisses an otherwise sound point simply by attacking the character of the speaker instead of testing the argument itself. Learning to recognize these patterns keeps debates focused on substance rather than rhetoric.",
+   "context": "The formal study of bad arguments traces back to classical antiquity. Aristotle first systematically catalogued fallacious reasoning in his work *De Sophisticis Elenchis*, laying the groundwork for how Western philosophy evaluates debate [S1]. In contemporary settings, fallacies are not merely academic puzzles. They appear constantly in code reviews, technical roadmaps, and product discussions where emotional persuasion or bad inferences can redirect engineering resources toward flawed solutions. Understanding basic logic equips you with an intellectual filter against bad decisions.",
+   "evidence": [
+    {
+     "claim": "A fallacy is the use of invalid or otherwise faulty reasoning in the construction of an argument that may appear well-reasoned if unnoticed.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The concept of fallacious reasoning was introduced into the Western intellectual tradition by Aristotle's De Sophisticis Elenchis.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Fallacies are commonly divided into formal structural errors and informal substantive errors.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Evaluating an argument requires separating structural validity from the factual truth of premises.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Premises -> [Flawed Link / Fallacy] -> Conclusion\nTruth: Are the premises factual?\nValidity: Does the conclusion actually follow?",
+   "realWorld": "During a code review, an engineer might suggest replacing a library simply because another well-known company uses it, rather than proving it fits the project. This reliance on authority rather than architectural merit is an appeal to authority fallacy. Recognizing it keeps design choices grounded in measurable requirements.",
+   "exercise": {
+    "prompt": "Pick a recent opinion piece, forum thread, or product debate. Identify one conclusion, isolate its supporting premises, and test whether the premises genuinely guarantee the conclusion without relying on attacks, popularity, or irrelevant claims.",
+    "answerHint": "Write down the premises in short statements and check if the conclusion could still be false even if every premise were true."
+   },
+   "quiz": [
+    {
+     "q": "What distinguishes an argument's validity from its truth?",
+     "options": [
+      "Validity concerns structural logic, while truth concerns factual accuracy.",
+      "Validity applies only to numbers, while truth applies to words.",
+      "Truth is subjective, while validity is always objective.",
+      "Validity requires empirical evidence, while truth requires consensus."
+     ],
+     "answer": 0,
+     "explanation": "Validity means the conclusion logically follows from the premises, regardless of whether the factual claims (truth) are accurate."
+    },
+    {
+     "q": "Which historical text introduced the systematic study of fallacies to the Western tradition?",
+     "options": [
+      "Euclid's Elements",
+      "Aristotle's De Sophisticis Elenchis",
+      "Plato's Republic",
+      "Descartes' Meditations"
+     ],
+     "answer": 1,
+     "explanation": "Aristotle categorized fallacious reasoning in his text De Sophisticis Elenchis."
+    }
+   ],
+   "checklist": [
+    "Separate the speaker's identity from the claim being evaluated.",
+    "Identify the core premises supporting the final conclusion.",
+    "Ask whether the conclusion could still be false if all premises are true."
+   ],
+   "furtherQuestions": [
+    "How does a cognitive bias differ from a logical fallacy?",
+    "Why can an argument be completely valid while still leading to an entirely false conclusion?"
+   ],
+   "imagePrompt": "A cracked stone sundial sitting on a wooden workbench surrounded by brass calipers, weathered notebooks, and smooth balancing stones in natural morning light.",
+   "keyIdea": "A fallacy is a breakdown in reasoning that makes an argument invalid even if its underlying facts appear plausible.",
+   "glossary": [
+    {
+     "term": "fallacy",
+     "definition": "A flaw in reasoning that invalidates an argument or renders its logic unsound."
+    },
+    {
+     "term": "validity",
+     "definition": "The property of an argument where the conclusion logically follows from the premises."
+    },
+    {
+     "term": "premise",
+     "definition": "A foundational statement or assumption from which an argument draws a conclusion."
+    },
+    {
+     "term": "ad hominem",
+     "definition": "A rhetorical error that attacks a person rather than addressing their actual argument."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/mindcraft.jpg",
+    "alt": "Illustration for: Spotting the Flaw",
+    "prompt": "A cracked stone sundial sitting on a wooden workbench surrounded by brass calipers, weathered notebooks, and smooth balancing stones in natural morning light.. Style: calm editorial still-life photograph, muted dusty blue backdrop, soft diffuse light, one natural object, minimal composition, subtle film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Fallacy",
+     "url": "https://en.wikipedia.org/wiki/Fallacy",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    }
+   ]
+  },
+  "soundroom": {
+   "house": "soundroom",
+   "houseName": "Music from the inside",
+   "topic": "Veena",
+   "title": "The Resonating Strings of the Veena",
+   "hook": "Long before synthesisers shaped pitch bending, classical Indian musicians used the veena to make plucked strings glide seamlessly like the human voice.",
+   "core": "The veena is a family of Indian **chordophone** instruments capable of fluid expression between fixed notes. On instruments like the Saraswati veena, high brass frets set in wax allow players to push strings sideways across the fingerboard. This mechanical design bends pitch smoothly, creating expressive vocal slides called *gamakas* rather than jumping between discrete keys.\n\nFor a modern music producer, the veena offers an expressive acoustic lead that bridges melody and percussion. Its wide, gently curved bridge creates a subtle buzz that enriches high harmonics, while secondary **drone strings** rhythmicise the performance. Before expressive technique is applied, a standard plucked string sounds dry, pointed, and static. Once the player applies lateral tension and engages the sympathetic resonators, the sound transforms into an elastic, singing contour where **microtones** connect distinct pitches into continuous lines.\n\nIn a production mix, recording a veena with a close condenser microphone captures the click of the plectrum and the scrape of brass, while a room pair catches the deep resonance of the dried gourd chambers. Producers frequently sample or emulate this articulation using software synths with expressive **portamento** to infuse sterile electronic tracks with human nuance.",
+   "context": "According to historical classification, the term *veena* broadly describes plucked strings from the Indian subcontinent, encompassing ancient arched harps, stick zithers like the Rudra veena, and long-necked lutes like the Saraswati veena [S1]. In classical Carnatic and Hindustani traditions, the instrument serves both as a solo concert centerpiece and as an acoustic benchmark for vocal theory. Rather than treating pitch as a sequence of fixed grid steps, traditional performers view notes as dynamic paths. Understanding this mindset helps modern computer musicians break out of rigid piano-roll quantisation.",
+   "evidence": [
+    {
+     "claim": "The veena refers to a diverse family of chordophone instruments originating in the Indian subcontinent.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Regional variations of the veena evolved into distinct physical forms including lutes, zithers, and arched harps.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Specific regional designs include the Rudra veena, Saraswati veena, and Vichitra veena.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "High frets and specialised bridge geometry enable sympathetic harmonic buzzing and wide lateral pitch bending.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Plucked String ---> High Fret Deflection ---> Pitch Glides (Gamaka)\n       |\n       v\n Curved Bridge ---> Rich Harmonic Buzz   ---> Gourd Resonators",
+   "realWorld": "In contemporary media composition and film scoring, veena passages provide emotional intensity without synthetic patchiness. Artists in Indo-jazz fusion and ambient electronic genres blend acoustic veena recordings with tape delay and reverb to build lush soundscapes. In virtual instruments, dedicated sound libraries map multi-velocity veena samples to pitch wheels and ribbon controllers, enabling keyboardists to mimic authentic fingerboard glides inside modern digital audio workstations.",
+   "exercise": {
+    "prompt": "Open any free digital audio workstation or browser synthesiser with a monophonic lead patch. Turn glide or portamento time to roughly 120 milliseconds. Draw a three-note melody across minor intervals, overlapping the note ends slightly to trigger legato slides, mimicking the lateral finger bend of a veena.",
+    "answerHint": "Listen for whether the transitions step abruptly or slide continuously like a bowed or pulled string."
+   },
+   "quiz": [
+    {
+     "q": "Which physical mechanism enables a traditional fretted veena player to bend pitch deeply?",
+     "options": [
+      "Pushing the string sideways over high frets",
+      "Tightening the tuning peg during play",
+      "Sliding a brass ring along smooth wood",
+      "Depressing a spring-loaded foot pedal"
+     ],
+     "answer": 0,
+     "explanation": "Veena frets are raised high above the fingerboard, allowing the player to pull or push strings sideways to alter tension and bend pitch smoothly."
+    },
+    {
+     "q": "What morphological forms did ancient veena variations evolve into across the Indian subcontinent?",
+     "options": [
+      "Free-reed aerophones and double-reed horns",
+      "Lutes, zithers, and arched harps",
+      "Membrane drums and bronze metallophones",
+      "Friction idiophones and mechanical organs"
+     ],
+     "answer": 1,
+     "explanation": "Historical iterations of the veena developed into diverse chordophones, specifically lutes, zithers, and arched harps [S1]."
+    }
+   ],
+   "checklist": [
+    "Verify whether the target sound requires fretted finger bending or a fretless slide bar.",
+    "Position microphones near the bridge to capture harmonic buzz and near the gourd for low body.",
+    "Set digital synth glide times to legato mode so only overlapping notes bend."
+   ],
+   "furtherQuestions": [
+    "How does the physical curvature of the jawari bridge create non-linear overtones?",
+    "How can MIDI polyphonic expression controllers better capture microtonal string bends than standard keyboards?"
+   ],
+   "imagePrompt": "A close macro shot of polished brass frets embedded in dark wax along a carved wood instrument neck, with taut steel strings reflecting warm ambient light.",
+   "keyIdea": "High frets and flat bridges allow the veena to bend strings fluidly, turning plucked notes into continuous, voice-like microtonal melodies.",
+   "glossary": [
+    {
+     "term": "chordophone",
+     "definition": "An instrument that makes sound via vibrating strings stretched between fixed points."
+    },
+    {
+     "term": "drone strings",
+     "definition": "Auxiliary strings tuned to root notes, struck periodically to maintain tonal reference."
+    },
+    {
+     "term": "microtones",
+     "definition": "Musical intervals smaller than a standard Western semitone."
+    },
+    {
+     "term": "portamento",
+     "definition": "A smooth, uninterrupted glide from one musical pitch to another."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/soundroom.jpg",
+    "alt": "Illustration for: The Resonating Strings of the Veena",
+    "prompt": "A close macro shot of polished brass frets embedded in dark wax along a carved wood instrument neck, with taut steel strings reflecting warm ambient light.. Style: motion-blurred analogue 35mm film photograph, warm marigold and deep green, orange light-leak edge, heavy grain, atmospheric. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Veena",
+     "url": "https://en.wikipedia.org/wiki/Veena",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    }
+   ]
+  },
+  "aiml": {
+   "house": "aiml",
+   "houseName": "AI/ML Fieldnotes",
+   "topic": "Transformers",
+   "title": "Understanding Transformers",
+   "hook": "Transformers are the engine behind modern language models like ChatGPT. Understanding them is the difference between treating AI as magic and seeing it as a predictable mathematical process.",
+   "core": "At its heart, a **transformer** is a machine that processes sequences of information by looking at everything at once rather than reading word by word. Imagine reading a sentence where you can instantly draw lines connecting related words, like linking a pronoun to the noun it describes. This is the **multi-head attention mechanism** at work. It allows the model to weigh the importance of different inputs simultaneously, amplifying the signal of key terms while diminishing noise.\n\nTo make this work, the computer first turns your text into **tokens**, which are numerical representations of fragments of words. These are then converted into **vectors**, or lists of numbers that represent the meaning of the token in a high-dimensional space. Because the model processes all tokens at once, it lacks an inherent sense of order. To fix this, it adds **positional encodings**—a set of numbers that tag each token with its specific place in the sequence. \n\nThrough these layers, the transformer builds a rich, contextual understanding of the data. It is not just looking at words; it is calculating the mathematical relationships between them to predict what comes next. This architecture is the foundation for almost every major breakthrough in natural language processing today.",
+   "context": "Prerequisites include a basic grasp of linear algebra, specifically vectors and matrix multiplication, which you likely encounter in your BCA discrete mathematics or calculus modules. You should also understand the concept of functions. In practice, engineers use libraries like PyTorch or TensorFlow to implement these architectures. While you do not need to build one from scratch, knowing how these components fit together helps you debug models when they fail to converge or behave unexpectedly in a production environment.",
+   "evidence": [
+    {
+     "claim": "Transformers are a family of architectures based on multi-head attention.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Tokens are converted into vectors through an embedding layer.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Self-attention is permutation-equivariant, requiring positional encodings to capture order.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Causal masking provides an implicit positional signal.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Transformers process text, images, or audio.",
+     "label": "background",
+     "source": "S1"
+    }
+   ],
+   "visual": "Input Tokens -> [Embedding] -> [Multi-Head Attention] -> [Contextualized Output]",
+   "realWorld": "You encounter transformer technology every time you use predictive text on your phone, translate a document via a web browser, or interact with a coding assistant. Engineers use these tools to automate customer support, summarize lengthy legal documents, and generate synthetic data for testing software systems, moving far beyond simple keyword search.",
+   "exercise": {
+    "prompt": "Use the Hugging Face 'Transformers' library in a Google Colab notebook to load a pre-trained sentiment analysis pipeline. Feed it three different sentences and observe the output labels and confidence scores.",
+    "answerHint": "Check if the model correctly identifies the sentiment of your sentences and note how the confidence score changes based on the sentence complexity."
+   },
+   "quiz": [
+    {
+     "q": "Why do transformers need positional encodings?",
+     "options": [
+      "To increase the speed of the GPU",
+      "Because self-attention treats all tokens as unordered",
+      "To compress the model size",
+      "To allow the model to read backwards"
+     ],
+     "answer": 1,
+     "explanation": "Because the attention mechanism processes all tokens simultaneously, it does not inherently know which token comes first or last."
+    },
+    {
+     "q": "What is a token in the context of a transformer?",
+     "options": [
+      "A physical hardware security key",
+      "A numerical representation of a text fragment",
+      "The final output of the neural network",
+      "A specific type of programming language"
+     ],
+     "answer": 1,
+     "explanation": "Tokens are the numerical representations that allow the model to perform mathematical operations on text data."
+    }
+   ],
+   "checklist": [
+    "Install Python 3.9+",
+    "Install PyTorch",
+    "Sign up for a Hugging Face account",
+    "Review matrix multiplication basics"
+   ],
+   "furtherQuestions": [
+    "How does causal masking differ from standard attention?",
+    "What are the limitations of the transformer context window?"
+   ],
+   "imagePrompt": "A close-up of a clean, modern desk with a high-end mechanical keyboard, a glowing computer screen showing lines of code, and a cup of black coffee.",
+   "keyIdea": "Transformers use multi-head attention to process entire sequences of data simultaneously, using numerical vectors to capture complex contextual relationships.",
+   "glossary": [
+    {
+     "term": "transformer",
+     "definition": "A deep learning architecture that uses attention mechanisms to process sequences of data."
+    },
+    {
+     "term": "multi-head attention mechanism",
+     "definition": "A technique that allows models to focus on different parts of an input sequence simultaneously."
+    },
+    {
+     "term": "tokens",
+     "definition": "Numerical representations of text fragments used as input for neural networks."
+    },
+    {
+     "term": "vectors",
+     "definition": "Lists of numbers representing the meaning and context of data in a mathematical space."
+    },
+    {
+     "term": "positional encodings",
+     "definition": "Numerical tags added to tokens to provide information about their order in a sequence."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/aiml.jpg",
+    "alt": "Illustration for: Understanding Transformers",
+    "prompt": "A close-up of a clean, modern desk with a high-end mechanical keyboard, a glowing computer screen showing lines of code, and a cup of black coffee.. Style: grainy out-of-focus abstract photograph, acid yellow and deep navy and plum gradients, risograph noise, soft blurred forms. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Transformer (deep learning)",
+     "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    }
+   ]
+  },
+  "systems": {
+   "house": "systems",
+   "houseName": "The Systems Forge",
+   "topic": "Git",
+   "title": "The Architecture of Git",
+   "hook": "Ever wonder how software teams collaborate without overwriting each other's work? Git is the engine that makes this possible by tracking every change as a snapshot in time.",
+   "core": "At its heart, **Git** is a **distributed version control** system. Unlike older systems where a single server held the master copy, Git gives every collaborator a full copy of the project history. This structure exists to ensure that developers can work offline and merge their progress later, which is essential for large-scale projects like the Linux kernel (S1).\n\nConsider this Python snippet representing a simple state change:\n\ndef update_code(version_history, new_change):\n    version_history.append(new_change)\n    return version_history\n\nA common bug for beginners is the merge conflict, which happens when two people change the same line of code simultaneously. Git cannot guess which version is correct, so it halts and asks you to choose. The trade-off here is complexity; you gain total control and safety, but you must learn to navigate the graph of commits that represents your project's evolution.\n\nTo debug a challenge, imagine your code worked yesterday but is broken today. You use Git to look back at the previous snapshot to identify exactly when the logic shifted. By comparing two points in time, you isolate the specific lines that caused the regression.",
+   "context": "Git was created by Linus Torvalds for the development of the Linux kernel (S1). It is now the industry standard for managing source code (S1). Prerequisites for understanding Git include a basic familiarity with the command line and how files are stored in a hierarchical directory structure. It is a fundamental tool for any programmer, even those working on complex systems like the Xenomai realtime kernel, which also requires careful version management (S4).",
+   "evidence": [
+    {
+     "claim": "Git is a distributed version control software system.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Git was originally created by Linus Torvalds for the Linux kernel.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Git is used to manage versions of source code.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Git is widely used in software development today.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "A -> B -> C (History Flow)\n[Snapshot 1] -> [Snapshot 2] -> [Snapshot 3]",
+   "realWorld": "In professional environments, Git is the backbone of infrastructure. For example, security updates for systems like AlmaLinux or Debian are managed through versioned repositories, ensuring that developers can track specific patches applied to the Linux kernel or system utilities like shadow-utils (S5). Without this, keeping track of thousands of files across different versions would be impossible.",
+   "exercise": {
+    "prompt": "Initialize a new repository in a folder, create a file, and commit it using 'git init', 'git add', and 'git commit'.",
+    "answerHint": "Run 'git log' to see your commit history entry."
+   },
+   "quiz": [
+    {
+     "q": "What does it mean that Git is 'distributed'?",
+     "options": [
+      "Every user has a full copy of the project history",
+      "It only works when connected to a central server",
+      "It automatically fixes all coding errors",
+      "It is only used for Python development"
+     ],
+     "answer": 0,
+     "explanation": "Distributed means each developer holds the entire history locally, allowing for offline work."
+    },
+    {
+     "q": "Why does a merge conflict occur?",
+     "options": [
+      "The computer has run out of memory",
+      "Two people changed the same line of code",
+      "The internet connection is too slow",
+      "The file format is not supported"
+     ],
+     "answer": 1,
+     "explanation": "Git cannot automatically resolve changes when two different edits affect the same location."
+    }
+   ],
+   "checklist": [
+    "Install Git",
+    "Configure your username",
+    "Create a repository",
+    "Make your first commit"
+   ],
+   "furtherQuestions": [
+    "How does Git handle branching for different features?",
+    "What is the difference between a commit and a branch?"
+   ],
+   "imagePrompt": "A close-up of a vintage mechanical typewriter next to a modern computer monitor, showing the contrast between manual drafting and digital version tracking in a clean, minimalist workspace.",
+   "keyIdea": "Git manages software development by treating every saved change as a unique, traceable snapshot in a distributed history.",
+   "glossary": [
+    {
+     "term": "Git",
+     "definition": "A system for tracking changes in files to coordinate work among programmers."
+    },
+    {
+     "term": "distributed version control",
+     "definition": "A system where every user keeps a complete copy of the project history locally."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/systems.jpg",
+    "alt": "Illustration for: The Architecture of Git",
+    "prompt": "A close-up of a vintage mechanical typewriter next to a modern computer monitor, showing the contrast between manual drafting and digital version tracking in a clean, minimalist workspace.. Style: tactile still-life photograph on deep blue handmade paper, smooth stones and brass objects, soft studio light, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Git",
+     "url": "https://en.wikipedia.org/wiki/Git",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    },
+    {
+     "id": "S2",
+     "title": "LWN.net headlines: [$] LWN.net Weekly Edition for December 17, 2026",
+     "url": "https://lwn.net/Articles/1112856/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-17",
+     "date": "Thu, 17 Dec 2026 00:15:32 +0000"
+    },
+    {
+     "id": "S3",
+     "title": "LWN.net headlines: [$] Late-bound argument defaults for Python",
+     "url": "https://lwn.net/Articles/1112333/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-17",
+     "date": "Wed, 16 Dec 2026 15:53:02 +0000"
+    },
+    {
+     "id": "S4",
+     "title": "LWN.net headlines: A Gentle Introduction to Xenomai (Sigma Star)",
+     "url": "https://lwn.net/Articles/1114418/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-17",
+     "date": "Wed, 16 Dec 2026 15:07:32 +0000"
+    },
+    {
+     "id": "S5",
+     "title": "LWN.net headlines: Security updates for Wednesday",
+     "url": "https://lwn.net/Articles/1114412/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-17",
+     "date": "Wed, 16 Dec 2026 13:59:48 +0000"
+    }
+   ]
+  },
+  "design": {
+   "house": "design",
+   "houseName": "The Design Observatory",
+   "topic": "Kerning",
+   "title": "The Art of Kerning",
+   "hook": "Letters have personalities, and how they stand next to one another changes how they speak to the reader. Mastering the space between them is the secret to professional-looking text.",
+   "core": "In typography, **kerning** is the process of adjusting the space between two specific characters, or letterforms, in a font [S1]. Think of it as a spatial negotiation between neighbors. Unlike **tracking**, which applies a uniform spacing adjustment across an entire block of text, kerning is surgical [S1]. It focuses on the unique contours of individual letters to ensure they feel balanced.\n\nWhy does this matter? Consider the letters A and V. Because of their diagonal shapes, placing them side-by-side at a standard distance creates a gaping, awkward hole. By kerning them closer together, you allow their shapes to overlap or nestle, creating a harmonious visual rhythm. If you ignore these gaps, your text will look patchy and amateurish, with some letters appearing too close and others drifting apart.\n\nVisual literacy is about making these micro-decisions to improve legibility and aesthetic flow. When you adjust kerning, you are essentially managing the 'white space'—the empty areas around characters—to guide the eye smoothly across the page. It is a subtle craft, but once you start noticing the uneven gaps in poorly set signage or menus, you cannot unsee them. It is the difference between text that sits flat on a screen and text that feels intentional and well-designed.",
+   "context": "Prerequisites for this lesson include a basic understanding of digital design software or word processing tools. Historically, kerning was a physical necessity for metal type, where the lead blocks carrying the letters had to be filed down to allow for tighter spacing. Today, digital fonts include 'kerning tables'—pre-programmed instructions that handle these adjustments automatically. However, designers often override these defaults for large-scale work like logos or headlines to achieve a perfect, bespoke look.",
+   "evidence": [
+    {
+     "claim": "Kerning is the process of adjusting space between two specific characters.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Kerning is distinct from tracking, which adjusts spacing uniformly over a range.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Kerning is a form of visual decision-making in typography.",
+     "label": "inference",
+     "source": null
+    },
+    {
+     "claim": "Poor kerning creates visual gaps that disrupt legibility.",
+     "label": "inference",
+     "source": null
+    },
+    {
+     "claim": "Metal type required physical filing for kerning.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "   AV  (Too wide: gap feels awkward)\n   AV  (Kerned: shapes nestle together)",
+   "realWorld": "You encounter kerning every day in high-end brand logos, movie posters, and editorial headlines. If a logo feels 'off' or hard to read, check the space between the letters. Professional designers spend hours manually kerning company names to ensure the balance is perfect, especially when working with wide or irregular letterforms that cause unwanted visual gaps.",
+   "exercise": {
+    "prompt": "Open a word processor or design tool, type the word 'AVENUE' in a large font size, and try to manually adjust the space between the 'A' and the 'V' until it feels tighter and more natural.",
+    "answerHint": "Squint at your screen from a distance; if the 'A' and 'V' no longer look like they are drifting away from the rest of the word, you have succeeded."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary difference between kerning and tracking?",
+     "options": [
+      "Tracking adjusts the entire range, while kerning adjusts specific pairs.",
+      "Kerning is only for digital fonts, while tracking is for print.",
+      "Tracking is used for logos, while kerning is used for body text.",
+      "There is no difference; they are synonymous terms."
+     ],
+     "answer": 0,
+     "explanation": "Kerning is specific to character pairs, whereas tracking is a global adjustment."
+    },
+    {
+     "q": "Why might a designer manually adjust kerning?",
+     "options": [
+      "To make the text take up less memory on the computer.",
+      "To fix awkward gaps created by the shapes of specific adjacent letters.",
+      "To change the font family automatically.",
+      "To increase the weight of the characters."
+     ],
+     "answer": 1,
+     "explanation": "Manual kerning corrects visual imbalances caused by the unique shapes of letters."
+    }
+   ],
+   "checklist": [
+    "Check headlines for uneven gaps",
+    "Ensure diagonal letters are not drifting",
+    "Compare default spacing to manual adjustments",
+    "Verify legibility at small sizes"
+   ],
+   "furtherQuestions": [
+    "How do different font styles change the way we approach kerning?",
+    "What is the relationship between kerning and the overall hierarchy of a page?"
+   ],
+   "imagePrompt": "A close-up of a vintage wooden printing block resting on a clean, grey felt surface, showing the side profile of a carved letter with visible wood grain.",
+   "keyIdea": "Kerning is the deliberate, manual adjustment of space between specific character pairs to create visual balance and smooth rhythm.",
+   "glossary": [
+    {
+     "term": "kerning",
+     "definition": "The process of adjusting the space between two specific characters in a font."
+    },
+    {
+     "term": "tracking",
+     "definition": "The adjustment of spacing uniformly over a range of characters."
+    },
+    {
+     "term": "letterforms",
+     "definition": "The particular shapes and designs of individual letters in a typeface."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/design.jpg",
+    "alt": "Illustration for: The Art of Kerning",
+    "prompt": "A close-up of a vintage wooden printing block resting on a clean, grey felt surface, showing the side profile of a carved letter with visible wood grain.. Style: editorial still-life photograph, dried leaves and a pear on olive green backdrop, muted earthy tones, soft natural light. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Kerning",
+     "url": "https://en.wikipedia.org/wiki/Kerning",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    }
+   ]
+  },
+  "frugal": {
+   "house": "frugal",
+   "houseName": "Frugal Chic",
+   "topic": "Citroën DS",
+   "title": "The Citroën DS: Engineering as Art",
+   "hook": "The Citroën DS proves that true luxury isn't about excess; it is about solving problems with radical, elegant efficiency.",
+   "core": "The Citroën DS, produced between 1955 and 1975, remains a masterclass in **design intent**. Rather than chasing status, its creators focused on the physics of motion, resulting in a **front mid-engined**, **front-wheel drive** layout that prioritized stability and interior space (S1). Its beauty lies in its aerodynamic silhouette, which was not merely for show but was a functional response to reducing drag.\n\nThe engineering story centers on the integration of complex systems into a cohesive, usable whole. Owning one today is an exercise in stewardship. Because the car uses unique hydraulic systems for suspension and braking, it requires a specialized mechanical mindset. The frugal path to ownership involves embracing the DIY spirit; by learning to maintain the car yourself, you bypass the high costs of specialized labor. You are not buying a status symbol, but a complex machine that demands your engagement. If you are willing to learn the mechanics, the DS offers a driving experience that modern, mass-produced vehicles cannot replicate. It is a commitment to a standard of engineering that values longevity over planned obsolescence.",
+   "context": "Before you consider the DS, recognize that it is a vintage machine requiring patience. Prerequisites include a basic understanding of automotive mechanics and access to technical manuals. Historically, the DS represented a massive leap forward in the post-war era, moving away from traditional chassis designs toward a more integrated, aerodynamic approach (S1). It was a bold experiment in how technology could improve the daily commute, setting a benchmark for ride comfort that influenced vehicle design for decades. Expect to spend time sourcing parts and consulting enthusiast forums.",
+   "evidence": [
+    {
+     "claim": "The Citroën DS was manufactured and marketed from 1955 to 1975.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The vehicle utilized a front mid-engined, front-wheel drive layout.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The DS was produced in three body configurations: fastback/sedan, wagon/estate, and convertible.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The DS was built across a single generation comprising three series.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "  __\n /  \\__\n|  DS  |___\n \\____/   \\",
+   "realWorld": "You see this aesthetic philosophy in modern minimalist computing. Just as the DS stripped away unnecessary bulk to favor function, clean software design prioritizes the core task over feature bloat. When you see a well-designed interface that feels intuitive despite performing complex background tasks, you are witnessing the direct descendant of the DS design ethos. It is the art of making the complicated feel effortless.",
+   "exercise": {
+    "prompt": "Find a technical diagram of the Citroën DS hydraulic system online and label the primary pump and the suspension spheres.",
+    "answerHint": "Your labels should match the flow of fluid from the central pump to the individual wheel units."
+   },
+   "quiz": [
+    {
+     "q": "What was the primary production period for the Citroën DS?",
+     "options": [
+      "1945-1965",
+      "1955-1975",
+      "1960-1980",
+      "1950-1970"
+     ],
+     "answer": 1,
+     "explanation": "S1 states the vehicle was manufactured and marketed from 1955 to 1975."
+    },
+    {
+     "q": "Which drivetrain layout does the Citroën DS employ?",
+     "options": [
+      "Rear-engine, rear-wheel drive",
+      "Front-engine, rear-wheel drive",
+      "Front mid-engined, front-wheel drive",
+      "Mid-engine, all-wheel drive"
+     ],
+     "answer": 2,
+     "explanation": "S1 explicitly identifies the car as a front mid-engined, front-wheel drive vehicle."
+    }
+   ],
+   "checklist": [
+    "Check current prices for local examples",
+    "Inspect hydraulic lines for signs of fluid leaks",
+    "Verify the condition of the frame for rust",
+    "Confirm availability of local specialist parts",
+    "Assess your own capacity for long-term DIY maintenance"
+   ],
+   "furtherQuestions": [
+    "How did the hydraulic suspension system influence ride quality?",
+    "What are the common failure points in the three series of the DS?"
+   ],
+   "imagePrompt": "Close-up of a weathered metal hydraulic fluid reservoir in a vintage engine bay, showing brass fittings and aged green paint, under soft, natural afternoon window light.",
+   "keyIdea": "True elegance in engineering is found by prioritizing functional design solutions over superficial trends.",
+   "glossary": [
+    {
+     "term": "design intent",
+     "definition": "The underlying purpose and reasoning behind the visual and structural choices made by a creator."
+    },
+    {
+     "term": "front mid-engined",
+     "definition": "A layout where the engine is located behind the front axle but ahead of the passenger cabin."
+    },
+    {
+     "term": "front-wheel drive",
+     "definition": "A configuration where the engine provides power only to the front wheels of the vehicle."
+    }
+   ],
+   "image": {
+    "src": "data/img/028/frugal.jpg",
+    "alt": "Illustration for: The Citroën DS: Engineering as Art",
+    "prompt": "Close-up of a weathered metal hydraulic fluid reservoir in a vintage engine bay, showing brass fittings and aged green paint, under soft, natural afternoon window light.. Style: warm minimalist interior still-life, travertine, linen, oak and ceramic objects, beige and tan tones, soft daylight, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Citroën DS",
+     "url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-17"
+    }
+   ]
+  }
+ },
+ "puzzle": {
+  "type": "sequence",
+  "title": "Logic day: what comes next?",
+  "prompt": "6, 13, 20, 27, 34, ?",
+  "answer": "41",
+  "explanation": "The rule: add 7 each time."
+ },
+ "dispatch": {
+  "headlines": [
+   {
+    "house": "theology",
+    "text": "Reading Paul's Self-Defense in Thessalonica"
+   },
+   {
+    "house": "mindcraft",
+    "text": "Spotting the Flaw"
+   },
+   {
+    "house": "soundroom",
+    "text": "The Resonating Strings of the Veena"
+   },
+   {
+    "house": "aiml",
+    "text": "Understanding Transformers"
+   },
+   {
+    "house": "systems",
+    "text": "The Architecture of Git"
+   },
+   {
+    "house": "design",
+    "text": "The Art of Kerning"
+   },
+   {
+    "house": "frugal",
+    "text": "The Citroën DS: Engineering as Art"
+   }
+  ],
+  "briefing": [
+   {
+    "house": "theology",
+    "title": "Reading Paul's Self-Defense in Thessalonica",
+    "text": "When early religious teachers traveled the Mediterranean, audiences often suspected them of chasing profit or praise. In *First Thessalonians*, the writer defends his integrity by pointing to manual labor and familial affection rather than professional authority. In *First Thessalonians*, the author recounts an earlier visit to the community in Thessalonica, modern-day Greece, following mistreatment in Philippi.",
+    "sources": [
+     "https://bible-api.com/1%20Thessalonians%202%3A1-12",
+     "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
+    ]
+   },
+   {
+    "house": "mindcraft",
+    "title": "Spotting the Flaw",
+    "text": "Flawed reasoning often wears the disguise of sound logic. Learning to spot fallacies helps you debug human communication just as cleanly as code. A fallacy is a flaw in reasoning that makes an argument logically unsound, even when it sounds persuasive on the surface.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fallacy"
+    ]
+   },
+   {
+    "house": "soundroom",
+    "title": "The Resonating Strings of the Veena",
+    "text": "Long before synthesisers shaped pitch bending, classical Indian musicians used the veena to make plucked strings glide seamlessly like the human voice. The veena is a family of Indian chordophone instruments capable of fluid expression between fixed notes.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Veena"
+    ]
+   },
+   {
+    "house": "aiml",
+    "title": "Understanding Transformers",
+    "text": "Transformers are the engine behind modern language models like ChatGPT. Understanding them is the difference between treating AI as magic and seeing it as a predictable mathematical process. At its heart, a transformer is a machine that processes sequences of information by looking at everything at once rather than reading word by word.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+    ]
+   },
+   {
+    "house": "systems",
+    "title": "The Architecture of Git",
+    "text": "Ever wonder how software teams collaborate without overwriting each other's work? Git is the engine that makes this possible by tracking every change as a snapshot in time. At its heart, Git is a distributed version control system.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Git",
+     "https://lwn.net/Articles/1112856/"
+    ]
+   },
+   {
+    "house": "design",
+    "title": "The Art of Kerning",
+    "text": "Letters have personalities, and how they stand next to one another changes how they speak to the reader. Mastering the space between them is the secret to professional-looking text. In typography, kerning is the process of adjusting the space between two specific characters, or letterforms, in a font [S1].",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Kerning"
+    ]
+   },
+   {
+    "house": "frugal",
+    "title": "The Citroën DS: Engineering as Art",
+    "text": "The Citroën DS proves that true luxury isn't about excess; it is about solving problems with radical, elegant efficiency. The Citroën DS, produced between 1955 and 1975, remains a masterclass in design intent.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Citro%C3%ABn_DS"
+    ]
+   }
+  ],
+  "plus": [
+   "Word: sagacious",
+   "Puzzle: Logic day: what comes next?",
+   "AI/ML signal: Conformal Prediction Under Calibration Data Leakage in Language Models"
+  ]
+ }
+}
