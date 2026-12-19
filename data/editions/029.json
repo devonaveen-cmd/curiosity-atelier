@@ -1,0 +1,983 @@
+{
+ "n": 29,
+ "slug": "029",
+ "publishedAt": "2026-12-19T09:23:04.722Z",
+ "theme": "1 Thessalonians 4:13-18 · Nonviolent communication · Mridangam",
+ "generator": {
+  "providers": [
+   "gemini/gemini-3.8-flash",
+   "gemini/gemini-3.6-flash",
+   "gemini/gemini-3.7-flash",
+   "gemini/gemini-3.5-flash"
+  ],
+  "failed": []
+ },
+ "cover": {
+  "src": "data/img/029/cover.jpg",
+  "alt": "Cover illustration",
+  "prompt": "Smooth stones, a jade massage tool and a polished spiral shell resting on dark blue handmade paper in near darkness. Style: dark moody still-life photograph, soft directional light, deep black shadows, rich cobalt blue paper texture, film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+  "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+  "aiGenerated": true
+ },
+ "capsule": {
+  "word": {
+   "word": "laconic",
+   "phonetic": "",
+   "pos": "",
+   "definition": "Using very few words to express an idea; concise to the point of seeming blunt.",
+   "example": "When asked if the deployment script had succeeded, Ada gave a laconic nod and closed her laptop.",
+   "exercise": "Write a sentence describing an operating system's error message as laconic.",
+   "dictionary": false,
+   "aiGenerated": true
+  },
+  "colour": {
+   "name": "Nordic Slate",
+   "hexes": [
+    "#2B3A42",
+    "#4F6D7A",
+    "#C0D6DF"
+   ],
+   "note": "A deep charcoal-blue anchors the palette with solid weight, while slate blue provides a softened midpoint. The pale ice-blue supplies clear contrast without harshness, creating a quiet, focused environment that reduces visual fatigue during long sessions.",
+   "application": "Documentation sites or IDE themes where high legibility and minimal eye strain are critical.",
+   "accessibility": "Strongest pair: #2B3A42 with #C0D6DF, contrast 7.79:1 (AAA). Computed by code.",
+   "aiGenerated": true
+  },
+  "type": {
+   "font": "Space Mono",
+   "character": "Geometric and austere, with fixed-width mechanical precision softened by slightly quirky headline details.",
+   "bestUses": "Excels in code snippets, technical callouts, and short brutalist headers; fails completely in long-form prose or dense narrative reading.",
+   "url": "https://fonts.google.com/specimen/Space+Mono",
+   "note": "Google Fonts families are open-licensed; confirm on the specimen page.",
+   "aiGenerated": true
+  },
+  "interfaceStudy": {
+   "pattern": "Empty State Call-to-Action",
+   "reasoning": "When a screen has no data yet, a blank void confuses users. Designers place a purposeful illustration, a brief sentence explaining why the space is empty, and a primary button prompting the first action. This transforms a potential dead end into an active onboarding step that guides the user forward.",
+   "tryIt": "Sketch an empty inbox screen on paper. Include an illustration placeholder, one laconic sentence explaining there are no messages, and a single button to compose one.",
+   "aiGenerated": true
+  },
+  "challenge": "Inspect your shell configuration or terminal prompt. Edit one verbose alert or prompt string to make it completely laconic.",
+  "aiSignal": {
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "url": "https://arxiv.org/abs/2612.29415v1",
+   "date": "2026-12-17T18:56:48Z",
+   "feed": "arXiv cs.LG (newest)",
+   "kind": "research",
+   "whatHappened": "The authors examine memory accumulation in full-duplex speech models, where streaming audio from both participants continuously adds states to a key-value cache even during periods of silence. Analyzing models named MiniCPM-o 4.5 and Raon-SpeechChat, they report that token loss impact depends on recency, accumulated attention, content, and speaker ownership (though the provided summary cuts off mid-sentence).",
+   "whyItMatters": "Because physical computer memory is finite, interactive models running over extended sessions will eventually crash or stall if their state size scales endlessly with time. Designing intelligent cache eviction rules allows systems to preserve essential contextual information without exceeding memory limits.",
+   "takeaway": "Real-time computing requires active memory management, meaning programs must carefully decide which stored data can be safely discarded when space runs out."
+  },
+  "openTab": {
+   "url": "https://roadmap.sh",
+   "name": "Developer Roadmaps - roadmap.sh",
+   "what": "Roadmap.sh provides community-driven roadmaps, articles, and guides designed to help developers grow in their careers.",
+   "whyBookmark": "Bookmark this page to reference community roadmaps and guides whenever you need clear guidance on your path as a developer.",
+   "verified": true,
+   "checkedAt": "2026-12-19"
+  }
+ },
+ "houses": {
+  "theology": {
+   "house": "theology",
+   "houseName": "Scripture in its real world",
+   "topic": "1 Thessalonians 4:13-18",
+   "title": "Comfort for the Bereaved in Thessalonica",
+   "hook": "When early believers saw friends and family die before Christ returned, they feared their loved ones had missed out. Paul responded with a message of hope and vivid imagery.",
+   "core": "In 1 Thessalonians 4:13-18, the author addresses community anxiety regarding believers who have died, described euphemistically as those who have fallen asleep. The primary concern is not constructing speculative charts, but offering **consolation** in the face of bereavement. The author grounds this hope in the foundational Christian conviction that Jesus died and experienced **resurrection**.\n\nThe passage utilizes dramatic **apocalyptic imagery** to depict the arrival of the Lord. The description includes a descent from heaven accompanied by a commanding shout, an archangel's voice, and God's trumpet. Addressing the community's fear that deceased companions might miss out on future redemption, the text insists that those who remain alive will not precede those who have died. Instead, the dead in Christ rise first, after which the living are gathered together with them in the clouds to meet the Lord in the air. The passage concludes not with dogmatic speculation, but with a pastoral instruction to comfort one another.",
+   "context": "The *First Epistle to the Thessalonians* is a letter attributed to Paul the Apostle, addressed to an early church gathering in Thessalonica, located in modern-day Greece [S2]. In the Greco-Roman world, death was frequently viewed with grim resignation. Because the earliest Christians anticipated an imminent return of Jesus, the unexpected death of church members prompted acute theological confusion. Surviving believers worried that deceased loved ones would lose their place in the coming kingdom. Paul wrote to clarify the sequence of events and reassure the young community [S1, S2].",
+   "evidence": [
+    {
+     "claim": "The First Epistle to the Thessalonians is addressed to the church in Thessalonica, located in modern-day Greece.",
+     "label": "established",
+     "source": "S2"
+    },
+    {
+     "claim": "The text asserts that surviving believers will not precede deceased believers at the Lord's coming.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The dead in Christ are described as rising before the living are caught up together in the clouds.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The phrase 'fallen asleep' serves as a gentle euphemism for bodily death within the community.",
+     "label": "inference",
+     "source": "S1"
+    },
+    {
+     "claim": "The imagery of meeting the Lord in the air reflects the Hellenistic civic practice of citizens leaving a city to welcome an arriving ruler.",
+     "label": "debate",
+     "source": null
+    }
+   ],
+   "visual": "Descent: Lord descends with shout and trumpet\n  |\nResurrection: Dead in Christ rise first\n  |\nGathering: Living caught up together in clouds\n  |\nReunion: With the Lord forever",
+   "realWorld": "Modern readers frequently encounter this passage within debates over futuristic end-times timelines and the popular concept of the rapture. In contrast, historical-critical scholarship emphasizes the passage as first-century pastoral care intended for bereaved families. This difference illustrates how an ancient community's consoling letter can gradually be reinterpreted into speculative global prophecy.",
+   "exercise": {
+    "prompt": "Look up 1 Thessalonians 4:17 in an interlinear Bible online. Find the Greek verb translated as 'caught up' (*harpagesometha*) and the noun translated as 'to meet' (*apantesin*). Note how classical lexicons describe civic welcomes using that same meeting term.",
+    "answerHint": "Check if the Greek lexicon notes that *apantesis* often described a delegation leaving a city to greet an arriving magistrate."
+   },
+   "quiz": [
+    {
+     "q": "According to 1 Thessalonians 4:15-16, who rises or precedes first at the coming of the Lord?",
+     "options": [
+      "The dead in Christ rise first",
+      "The living believers ascend first",
+      "The archangels descend first to establish an earthly court",
+      "Apostles and church leaders precede all other believers"
+     ],
+     "answer": 0,
+     "explanation": "The text in 1 Thessalonians 4:15-16 explicitly notes that the living will not precede those who have fallen asleep, and that the dead in Christ will rise first [S1]."
+    },
+    {
+     "q": "What explicit pastoral instruction does the author give at the conclusion of 1 Thessalonians 4:13-18?",
+     "options": [
+      "Calculate the exact year and hour of the Lord's return",
+      "Sever relationships with non-believing family members",
+      "Comfort one another with these words",
+      "Prepare defensive fortifications in the city"
+     ],
+     "answer": 2,
+     "explanation": "Verse 18 explicitly concludes the passage with the command: 'Therefore comfort one another with these words' [S1]."
+    }
+   ],
+   "checklist": [],
+   "furtherQuestions": [
+    "How did Greco-Roman funerary inscriptions in Macedonia describe death compared to the outlook expressed in Paul's letter?",
+    "How did the translation of the Greek verb *harpazo* into the Latin Vulgate's *rapiemur* shape later theological concepts of the rapture?"
+   ],
+   "imagePrompt": "Weathered stone ruins of an ancient forum in northern Greece under an overcast sky, with dry grass growing between fallen marble column drums.",
+   "keyIdea": "Paul comforts a grieving community by assuring them that deceased believers will rise first to meet the descending Lord alongside the living.",
+   "glossary": [
+    {
+     "term": "consolation",
+     "definition": "Pastoral comfort offered to alleviate sorrow, grief, or distress."
+    },
+    {
+     "term": "resurrection",
+     "definition": "The act of rising from death to renewed life."
+    },
+    {
+     "term": "apocalyptic imagery",
+     "definition": "Vivid symbolic language evoking divine intervention, cosmic authority, and supernatural events."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/theology.jpg",
+    "alt": "Illustration for: Comfort for the Bereaved in Thessalonica",
+    "prompt": "Weathered stone ruins of an ancient forum in northern Greece under an overcast sky, with dry grass growing between fallen marble column drums.. Style: macro still-life photograph, aged paper, dried botanicals and clay, deep oxblood red and warm ochre backdrop, soft side light, shallow depth of field, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "1 Thessalonians 4:13-18 (World English Bible)",
+     "url": "https://bible-api.com/1%20Thessalonians%204%3A13-18",
+     "kind": "scripture",
+     "retrievedAt": "2026-12-19"
+    },
+    {
+     "id": "S2",
+     "title": "Wikipedia: First Epistle to the Thessalonians",
+     "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    }
+   ]
+  },
+  "mindcraft": {
+   "house": "mindcraft",
+   "houseName": "IQ, EQ and the art of living well",
+   "topic": "Nonviolent communication",
+   "title": "Speaking Without Armor: The Four Steps of Nonviolent Communication",
+   "hook": "Most arguments stall not because people disagree on facts, but because they mix observations with judgments. Learning to separate what happened from how you feel changes how people respond to you.",
+   "core": "Clinical psychologist **Marshall Rosenberg** developed *Nonviolent Communication* (NVC) as a practical framework rooted in humanistic psychology. The system aims to lower conflict and build mutual understanding by changing how we communicate during difficult moments. Rather than assigning blame or diagnosing character flaws, NVC foregrounds sharing internal realities to foster **voluntary cooperation**.\n\nThe framework relies on four distinct components. First, you state a clear **observation** without adding moral judgments or evaluations. Second, you identify your genuine **feelings** regarding the situation. Third, you acknowledge the **fundamental needs**—such as safety, autonomy, or clarity—that drive those emotional responses. Finally, you make specific, positive, and actionable **requests** rather than coercive demands.\n\nBy carefully separating objective facts from emotional interpretations, NVC helps prevent defensive reactions in conversation. When you speak directly about unmet human needs rather than passing judgment on another person's behavior, you build **empathic understanding** even in the middle of severe disagreements.",
+   "context": "NVC emerged from clinical psychology and the broader principles of nonviolence. Marshall Rosenberg structured the system to help people resolve conflict across everyday settings, including organizational mediation, education, and personal relationships. Using NVC requires basic emotional literacy: the ability to notice when you are substituting a judgment for a factual observation. For example, saying \"you left the door unlocked\" is an observation, whereas \"you are careless\" is an evaluation. Mastering this distinction is the primary prerequisite for applying the technique.",
+   "evidence": [
+    {
+     "claim": "Marshall Rosenberg developed Nonviolent Communication based on humanistic psychology and principles of nonviolence.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Nonviolent Communication uses four components: observation, feelings, fundamental needs, and requests.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Expressing observations and needs without judgment fosters voluntary cooperation.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Separating evaluative judgments from observable facts reduces defensive responses in interpersonal conflict.",
+     "label": "inference",
+     "source": "S1"
+    }
+   ],
+   "visual": "[ Observation ] --> [ Feelings ] --> [ Fundamental Needs ] --> [ Request ]",
+   "realWorld": "In software code reviews, critical feedback often triggers defensiveness. Instead of writing \"this code is messy and unreadable,\" a developer using NVC writes: \"I see three nested loops in this function (observation). I feel concerned about performance (feeling), because we need low latency (need). Would you be open to refactoring this into two smaller functions? (request).\" This shifts the discussion from personal performance to collaborative problem-solving.",
+   "exercise": {
+    "prompt": "Think of a minor annoyance from this week. Write a four-sentence statement following the NVC format: 1) 'When I see/hear...', 2) 'I feel...', 3) 'Because I need...', 4) 'Would you be willing to...'. Ensure sentence 1 contains zero evaluation or judgment.",
+    "answerHint": "Examine your first sentence: does it describe a physical fact a video camera could record, or does it include judgment words like 'always', 'lazy', or 'unprofessional'?"
+   },
+   "quiz": [
+    {
+     "q": "Which of the following statements represents a pure observation in the NVC framework?",
+     "options": [
+      "You never listen to me during team meetings.",
+      "You spoke for ten minutes during the meeting today.",
+      "You were being disrespectful to the presenter.",
+      "You are ignoring your responsibilities on this project."
+     ],
+     "answer": 1,
+     "explanation": "An observation states observable facts without evaluation. Stating that someone spoke for ten minutes is a verifiable fact, whereas 'never', 'disrespectful', and 'ignoring' are evaluative interpretations."
+    },
+    {
+     "q": "What are the four components of Nonviolent Communication identified by Marshall Rosenberg?",
+     "options": [
+      "Observation, feelings, fundamental needs, and requests.",
+      "Analysis, argument, negotiation, and agreement.",
+      "Diagnosis, emotion, strategy, and compromise.",
+      "Perception, reflection, boundary, and demand."
+     ],
+     "answer": 0,
+     "explanation": "According to S1, NVC foregrounds four components: observation, feelings, fundamental needs, and requests."
+    }
+   ],
+   "checklist": [
+    "Separate observable facts from personal interpretations",
+    "Identify actual emotions rather than hidden accusations",
+    "Connect feelings to underlying universal needs",
+    "Formulate concrete, actionable requests"
+   ],
+   "furtherQuestions": [
+    "How can NVC principles be applied when communicating with someone who refuses to cooperate?",
+    "What is the psychological distinction between a raw feeling and a pseudo-feeling like 'I feel ignored'?"
+   ],
+   "imagePrompt": "A simple wooden desk with an open paper notebook, a sharpened wooden pencil, and a clear glass jar filled with clean water in warm morning sun.",
+   "keyIdea": "Nonviolent Communication reduces conflict by replacing evaluative judgments with clear observations, honest feelings, underlying needs, and concrete requests.",
+   "glossary": [
+    {
+     "term": "Marshall Rosenberg",
+     "definition": "The clinical psychologist who developed Nonviolent Communication based on humanistic psychology."
+    },
+    {
+     "term": "voluntary cooperation",
+     "definition": "Willing assistance given by others when needs are expressed without judgment or coercion."
+    },
+    {
+     "term": "observation",
+     "definition": "The practice of stating concrete facts and actions without adding evaluations or moralistic judgments."
+    },
+    {
+     "term": "fundamental needs",
+     "definition": "Universal human requirements that drive emotional states and actions when met or unmet."
+    },
+    {
+     "term": "empathic understanding",
+     "definition": "The capacity to perceive another person's feelings and needs without judgment."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/mindcraft.jpg",
+    "alt": "Illustration for: Speaking Without Armor: The Four Steps of Nonviolent Communication",
+    "prompt": "A simple wooden desk with an open paper notebook, a sharpened wooden pencil, and a clear glass jar filled with clean water in warm morning sun.. Style: calm editorial still-life photograph, muted dusty blue backdrop, soft diffuse light, one natural object, minimal composition, subtle film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Nonviolent Communication",
+     "url": "https://en.wikipedia.org/wiki/Nonviolent_Communication",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    }
+   ]
+  },
+  "soundroom": {
+   "house": "soundroom",
+   "houseName": "Music from the inside",
+   "topic": "Mridangam",
+   "title": "The Double-Headed Pulse of Carnatic Music",
+   "hook": "While modern drum kits divide bass and snare across separate instruments, a single barrel drum can produce both a subterranean hum and bright, metallic pitches.",
+   "core": "The **mridangam** is a double-headed barrel drum that provides the rhythmic foundation in South Indian classical performances. Unlike a standard Western snare or kick, it produces definite pitched tones alongside crisp, unpitched **transients**. The two drum heads serve distinct sonic duties: the larger bass head generates a deep, resonant hum, while the smaller treble head produces sharp slaps and clear, harmonic **overtones** due to a layered black tuning paste applied to the leather.\n\nA music producer might reach for the mridangam when a track needs intricate micro-rhythms and melodic percussion that cannot be captured by rigid drum machines. Before processing, an acoustic mridangam sounds intimate and woody in a dry room, alternating between a hollow, warm thud on the left and an articulate, ringing ping on the right. After close-mic recording and light dynamic **compression**, the bass gains rounded weight while the treble transient snaps forward, locking complex mathematical subdivisions into a contemporary mix without cluttering the mid frequencies.",
+   "context": "Originating in the Indian subcontinent and traditionally associated as a royal instrument in Tamil Nadu [S1], the mridangam is the primary rhythmic accompaniment in Carnatic music [S1]. While North Indian classical traditions such as *dhrupad* rely on the related *pakhawaj* drum [S1], South Indian ensembles organize around the mridangam's cycles of time called *tala*. Understanding its role requires seeing rhythm not merely as a background pulse, but as a conversational counterpoint to a lead vocalist or melodic instrument.",
+   "evidence": [
+    {
+     "claim": "The mridangam is an ancient percussion instrument originating from the Indian subcontinent.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The mridangam is a traditional royal instrument originating in Tamil Nadu and serves as the primary rhythmic accompaniment in Carnatic music.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The pakhawaj is a modified version used as the primary percussion in dhrupad.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The kendang is a related instrument played in Maritime Southeast Asia.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Layered paste on the treble head allows the drum to produce harmonic overtones with definite pitch.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "[Bass Head: Low Thud] ===( Hollow Wooden Body )=== [Treble Head: Tuned Ping]",
+   "realWorld": "Beyond classical Indian concert halls, producers blend mridangam patterns into electronic music, film scores, and jazz fusion. Film composers often pair its sharp treble strokes with orchestral strings to drive cinematic tension without introducing heavy drum-kit cymbals that compete with dialogue frequencies.",
+   "exercise": {
+    "prompt": "Open any free audio recording tool or digital audio workstation. Record two separate layers: one low thud made by tapping the heel of your hand on a hollow desk, and one high snap made by tapping a ceramic mug with a pen. Pan the low hit slightly left and the high hit slightly right, then listen back on headphones.",
+    "answerHint": "You should hear two complementary voices: a centered bass warmth and an articulate, directional transient attack that mimic a two-headed drum setup."
+   },
+   "quiz": [
+    {
+     "q": "What primary role does the mridangam hold in a Carnatic music ensemble?",
+     "options": [
+      "Lead melodic drone",
+      "Primary rhythmic accompaniment",
+      "Harmonic chordal support",
+      "Solo wind lead"
+     ],
+     "answer": 1,
+     "explanation": "According to S1, the mridangam serves as the primary rhythmic accompaniment in a Carnatic music ensemble."
+    },
+    {
+     "q": "Which related percussion instrument is played in Maritime Southeast Asia?",
+     "options": [
+      "Kendang",
+      "Pakhawaj",
+      "Tabla",
+      "Dholak"
+     ],
+     "answer": 0,
+     "explanation": "According to S1, the kendang is an instrument related to the mridangam played in Maritime Southeast Asia."
+    }
+   ],
+   "checklist": [
+    "Set up two distinct microphones to capture the bass and treble heads independently",
+    "Check microphone phase alignment to prevent low-end cancellation",
+    "Apply gentle compression to tame sharp slap transients without killing dynamic nuance"
+   ],
+   "furtherQuestions": [
+    "How does the physical composition of the black tuning paste alter acoustic overtones?",
+    "In what ways do Carnatic rhythmic cycles differ mathematically from Western common time?"
+   ],
+   "imagePrompt": "A carved wooden barrel drum resting horizontally on an embroidered cloth, showing the dark circular tuning application on the leather head in warm directional morning light.",
+   "keyIdea": "The mridangam unites tuned melodic overtones and resonant bass into a single drum, anchoring South Indian classical rhythm.",
+   "glossary": [
+    {
+     "term": "mridangam",
+     "definition": "A double-headed South Indian barrel drum used as the primary rhythm in Carnatic music."
+    },
+    {
+     "term": "transients",
+     "definition": "The initial, high-energy burst of sound at the very beginning of a waveform."
+    },
+    {
+     "term": "overtones",
+     "definition": "Higher frequencies produced above a fundamental pitch that create an instrument's unique timbre."
+    },
+    {
+     "term": "compression",
+     "definition": "An audio process that narrows the volume difference between quiet and loud sounds."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/soundroom.jpg",
+    "alt": "Illustration for: The Double-Headed Pulse of Carnatic Music",
+    "prompt": "A carved wooden barrel drum resting horizontally on an embroidered cloth, showing the dark circular tuning application on the leather head in warm directional morning light.. Style: motion-blurred analogue 35mm film photograph, warm marigold and deep green, orange light-leak edge, heavy grain, atmospheric. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Mridangam",
+     "url": "https://en.wikipedia.org/wiki/Mridangam",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    }
+   ]
+  },
+  "aiml": {
+   "house": "aiml",
+   "houseName": "AI/ML Fieldnotes",
+   "topic": "Retrieval-augmented generation",
+   "title": "Grounding the Model",
+   "hook": "Imagine answering a technical exam entirely from memory versus having an open reference book beside you. That operational difference is what makes modern artificial intelligence reliable in engineering practice.",
+   "core": "Think of a **large language model** as an articulate student who memorized a library months ago. It produces fluent code and prose, but it cannot know your private company records or today's database changes.\n\n**Retrieval-augmented generation** solves this by turning text generation into an open-book exam. Instead of relying solely on frozen internal memory, the system first retrieves relevant documents from an external source. It then packages those retrieved texts alongside the user question into a unified **prompt**. The model reads those excerpts and generates a grounded response.\n\nIn your introductory computing coursework, you study basic algorithms like linear search or binary search over arrays. In engineering, retrieval operates on a similar principle: matching an input query against stored documents to select the most relevant entries. Rather than spending weeks retraining billions of parameters, a developer simply manages external files and feeds matching text to the model at runtime.",
+   "context": "Before diving into complex vector databases, first-year students often encounter basic file input/output and string matching in languages like Python or C. Retrieval-augmented generation was introduced in research in 2020 to overcome a fundamental limitation: static training data. When a model finishes training, its knowledge cuts off. In corporate settings, connecting an external search step allows engineering teams to keep systems current and integrate internal handbooks without re-running costly training pipelines.",
+   "evidence": [
+    {
+     "claim": "Retrieval-augmented generation enables models to fetch and incorporate outside documents before responding.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The retrieval-augmented generation technique was first proposed in 2020.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The technique allows models to utilize non-public, domain-specific, or updated information absent from original training data.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Prototype retrieval steps can be constructed using fundamental programming concepts like string searching and basic file operations.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Query -> [ Search External Documents ] -> Matched Excerpts -> [ Combined Prompt ] -> Response",
+   "realWorld": "In workplace development, customer support bots use this design to answer questions from internal product documentation without inventing policies. Rather than fine-tuning a model on every product manual update, engineers write a script that queries a document repository and supplies verified paragraphs to the generation model.",
+   "exercise": {
+    "prompt": "Create a Python dictionary with three short strings representing syllabus topics. Write a function that checks for a keyword in each string, extracts the matching text, and prints it inside a template string simulating a grounded model prompt.",
+    "answerHint": "Run your script in any free Python environment such as IDLE or Google Colab, and verify that typing a keyword returns the exact sentence alongside your question."
+   },
+   "quiz": [
+    {
+     "q": "Why is retrieval-augmented generation commonly preferred over retraining a model with new data?",
+     "options": [
+      "Retraining models is computationally expensive, whereas querying external documents is fast and inexpensive.",
+      "Retrieval eliminates the need for any language model to produce the final answer.",
+      "Retraining is mathematically impossible once a model completes initial pre-training.",
+      "Retrieval allows models to run entirely without memory or disk storage."
+     ],
+     "answer": 0,
+     "explanation": "Updating an external document store is fast and lightweight, avoiding the massive computational cost of retraining model parameters."
+    },
+    {
+     "q": "At what point in the pipeline does document retrieval take place?",
+     "options": [
+      "After the model has generated and displayed its response.",
+      "Before the model generates a response to the user query.",
+      "During the initial architectural training of the foundation model.",
+      "Exclusively when the model encounters an unresolvable execution error."
+     ],
+     "answer": 1,
+     "explanation": "The retrieval step fetches relevant external documents first and includes them in the prompt so the model can generate a grounded answer."
+    }
+   ],
+   "checklist": [
+    "Confirm the document collection contains verified, up-to-date source material.",
+    "Ensure the retrieval logic correctly selects the most relevant text excerpt.",
+    "Inspect the final prompt to verify that user input and source excerpts are clearly separated."
+   ],
+   "furtherQuestions": [
+    "How do vector embeddings improve retrieval beyond basic keyword matching?",
+    "What failure modes occur when the retrieval step passes an irrelevant document to the model?"
+   ],
+   "imagePrompt": "A clean wooden study desk with an open paper notebook, a sharpened wooden pencil, an organized stack of manila folders, and soft morning sunlight.",
+   "keyIdea": "Retrieval-augmented generation grounds language models by fetching fresh, external documents and feeding them into the prompt before generating an answer.",
+   "glossary": [
+    {
+     "term": "large language model",
+     "definition": "A machine learning system trained on extensive text datasets to understand and generate natural language."
+    },
+    {
+     "term": "Retrieval-augmented generation",
+     "definition": "An architecture that retrieves external reference texts to supplement a language model before generating an answer."
+    },
+    {
+     "term": "prompt",
+     "definition": "The input text and contextual instructions supplied to a language model to direct its generated output."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/aiml.jpg",
+    "alt": "Illustration for: Grounding the Model",
+    "prompt": "A clean wooden study desk with an open paper notebook, a sharpened wooden pencil, an organized stack of manila folders, and soft morning sunlight.. Style: grainy out-of-focus abstract photograph, acid yellow and deep navy and plum gradients, risograph noise, soft blurred forms. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Retrieval-augmented generation",
+     "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    }
+   ]
+  },
+  "systems": {
+   "house": "systems",
+   "houseName": "The Systems Forge",
+   "topic": "Big O notation",
+   "title": "Big O Notation and Algorithmic Scaling",
+   "hook": "A program running over ten items feels instant even with sloppy logic, but the exact same code can freeze an entire operating system when handed ten million.",
+   "core": "When you run a program on ten items, almost any algorithm feels instantaneous. Run it on ten million, and poorly chosen logic can freeze your machine. **Big O notation** exists not to measure execution time on a clock, which varies by processor architecture, but to describe **asymptotic growth**: how execution time or memory demands scale as input size increases.\n\nConsider checking if an integer exists in a raw list of length *n*. A naive loop visits every item one by one. This is a **linear search**, which exhibits linear growth, denoted as O(n). If the item sits at the end or is absent, the machine performs *n* checks. We typically measure **worst-case complexity** so we can guarantee an upper boundary on execution. In contrast, retrieving a value from an array using an index takes **constant time**, written as O(1), because the hardware jumps straight to the memory address regardless of total size.\n\nBeginners often assume nested loops are required to produce quadratic O(n^2) execution. A common trap in Python is hiding an O(n) search inside a loop, such as calling an equality check across a raw list on each iteration. That turns an innocent-looking loop into an unintentional quadratic slowdown.",
+   "context": "Prerequisites include basic familiarity with loops and functions. The notation originates in mathematics, introduced by German mathematicians Paul Bachmann and Edmund Landau, where the letter O stands for *Ordnung*, meaning the order of approximation [S1]. Computer scientists later adopted its use in software engineering to analyze algorithm efficiency rigorously [background]. In systems programming, understanding scaling boundaries prevents latency spikes when services experience heavy network traffic or large database requests.",
+   "evidence": [
+    {
+     "claim": "Big O notation belongs to a family of notations developed by Paul Bachmann and Edmund Landau.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The letter O in the notation represents the German word Ordnung, meaning order of approximation.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Computer scientists use asymptotic notation to quantify performance independently of specific hardware clock speeds.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Checking item membership inside an unsorted list inspects elements sequentially in the worst case.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Operations (N) vs Input Size (n)\n\n  ^\n  |      / O(n^2) quadratic\n  |     /  \n  |    / / O(n) linear\n  |   / /\n  |  / / _ O(1) constant\n  +------------------> n",
+   "realWorld": "In production systems handling web traffic, selecting an improper algorithmic structure causes denial of service under peak traffic. A cache look-up using an O(n) list instead of an O(1) hash map functions fine during automated unit tests with twenty items, but collapses into unresponsive lag when queried by thousands of concurrent users.",
+   "exercise": {
+    "prompt": "Take this Python snippet: def has_duplicates(xs): return any(xs.count(x) > 1 for x in xs). Identify its Big O time complexity, then rewrite it to run in linear O(n) time using a Python set.",
+    "answerHint": "Calling count inside the loop searches the list for every element, yielding O(n^2). You can achieve O(n) time by comparing len(xs) directly with len(set(xs))."
+   },
+   "quiz": [
+    {
+     "q": "What does the letter O historically represent in Bachmann–Landau notation?",
+     "options": [
+      "Optimum",
+      "Operation",
+      "Ordnung",
+      "Overwrite"
+     ],
+     "answer": 2,
+     "explanation": "According to source S1, the letter O stands for the German word Ordnung, which denotes the order of approximation."
+    },
+    {
+     "q": "Why does testing membership across an unsorted list inside a loop over that same list produce quadratic time?",
+     "options": [
+      "The CPU must allocate exponential memory buffers for nested loops.",
+      "Searching an unsorted list is an O(n) inspection executed n times, yielding O(n^2).",
+      "List lookups trigger remote operating system system calls on each pass.",
+      "Iterating through lists forces Python to recompile bytecode on every cycle."
+     ],
+     "answer": 1,
+     "explanation": "An unsorted list search scans elements sequentially, so executing that linear operation for every element across the collection produces n multiplied by n checks."
+    }
+   ],
+   "checklist": [],
+   "furtherQuestions": [
+    "When might a simple O(n^2) algorithm outperform an O(n log n) algorithm in practice on modern CPU hardware?",
+    "What is the mathematical difference between Big O (upper bound), Big Omega (lower bound), and Big Theta (tight bound)?"
+   ],
+   "imagePrompt": "A series of clear glass graduated cylinders of increasing heights filled with colored liquids, arranged on a dark slate laboratory workbench under soft ambient light.",
+   "keyIdea": "Big O notation describes how an algorithm's resource demands scale as input size grows, independent of hardware clock speeds.",
+   "glossary": [
+    {
+     "term": "asymptotic growth",
+     "definition": "The behavior of a function's resource consumption as its input size approaches infinity."
+    },
+    {
+     "term": "linear search",
+     "definition": "An algorithm that checks each element of a collection sequentially until finding a target or finishing."
+    },
+    {
+     "term": "worst-case complexity",
+     "definition": "The maximum amount of time or space an algorithm requires for an input of given size."
+    },
+    {
+     "term": "constant time",
+     "definition": "Execution efficiency where the required operations remain identical regardless of input size."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/systems.jpg",
+    "alt": "Illustration for: Big O Notation and Algorithmic Scaling",
+    "prompt": "A series of clear glass graduated cylinders of increasing heights filled with colored liquids, arranged on a dark slate laboratory workbench under soft ambient light.. Style: tactile still-life photograph on deep blue handmade paper, smooth stones and brass objects, soft studio light, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Big O notation",
+     "url": "https://en.wikipedia.org/wiki/Big_O_notation",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    },
+    {
+     "id": "S2",
+     "title": "LWN.net headlines: Nocera: BlueZ news 2026",
+     "url": "https://lwn.net/Articles/1115151/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-19",
+     "date": "Fri, 18 Dec 2026 19:36:24 +0000"
+    },
+    {
+     "id": "S3",
+     "title": "LWN.net headlines: [$] Git prepares for its 3.0 release",
+     "url": "https://lwn.net/Articles/1113183/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-19",
+     "date": "Fri, 18 Dec 2026 14:53:37 +0000"
+    },
+    {
+     "id": "S4",
+     "title": "LWN.net headlines: Linux Mint 27 released",
+     "url": "https://lwn.net/Articles/1115134/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-19",
+     "date": "Fri, 18 Dec 2026 14:35:11 +0000"
+    },
+    {
+     "id": "S5",
+     "title": "LWN.net headlines: Security updates for Friday",
+     "url": "https://lwn.net/Articles/1115133/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-19",
+     "date": "Fri, 18 Dec 2026 14:20:01 +0000"
+    }
+   ]
+  },
+  "design": {
+   "house": "design",
+   "houseName": "The Design Observatory",
+   "topic": "Skeuomorphism",
+   "title": "Designing Familiarity with Skeuomorphism",
+   "hook": "When a digital interface mimics leather stitching or wooden shelves, it relies on your real-world memory to make digital tools immediately intuitive.",
+   "core": "A **skeuomorph** is a visual design element that retains ornamental cues from an original physical object, even when those features serve no structural purpose in the new format [S1]. In interface design, artists manipulate texture, lighting, and shadow to bridge the gap between physical tools and digital software. By retaining these decorative attributes, creators make unfamiliar digital environments feel immediately intuitive to new users [S1].\n\nConsider a software calendar designed with simulated leather trim and paper-like spiral bindings [S1]. The faux binding does not hold the digital application together; its sole function is identification and familiarity [S1]. These visual elements provide clear **affordance**, giving the user instant visual cues about how to interact with the screen based on their prior experience with physical paper desk calendars [S1].\n\nEvery detail in a user interface is a choice involving lighting, grid alignment, and visual weight. While heavy skeuomorphism can introduce unnecessary visual clutter, mastering its principles allows designers to strategically borrow real-world cues to guide a user's attention across the **visual hierarchy**.",
+   "context": "Skeuomorphism long predates computer screens. Ancient pottery was often embellished with imitation rivets to mimic the appearance of riveted metal pots [S1]. In modern computing, early graphical user interfaces relied heavily on realistic textures, bevels, and drop shadows to transition users from physical desktops to digital environments. As digital literacy grew worldwide, software visual language shifted toward minimal, flat design. However, understanding skeuomorphic choices remains essential for evaluating how lighting, depth, and familiar metaphors shape user experience across physical and digital mediums.",
+   "evidence": [
+    {
+     "claim": "A skeuomorph retains ornamental cues from an original structure that serve no pragmatic purpose in the new system except identification.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Skeuomorphic design elements make new objects feel familiar and easier to understand.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Historical examples of skeuomorphs include pottery decorated with fake metal rivets and software calendars displaying paper desk calendar bindings.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Graphical user interfaces shifted from heavy skeuomorphism toward flat design as public digital literacy increased.",
+     "label": "inference",
+     "source": null
+    }
+   ],
+   "visual": "+---------------------------------+---------------------------------+\n| PHYSICAL OBJECT (DESK CALENDAR) | SKEUOMORPHIC UI (SOFTWARE APP)  |\n+---------------------------------+---------------------------------+\n| [=== Spiral Ring Binding ===]   | [=== Simulated Plastic Rings =] |\n| OCTOBER 2024                    | OCTOBER (Faux Leather Trim)     |\n| [1] [2] [3] [4]                 | [1] [2] [3] [4] (Paper Texture) |\n+---------------------------------+---------------------------------+",
+   "realWorld": "You encounter skeuomorphism daily outside software interfaces. Electric cars synthesize artificial engine sounds to notify pedestrians, digital camera apps play a recorded mechanical shutter click when taking a photo, and vinyl flooring is printed with artificial wood grain patterns. Each instance uses a familiar sensory cue from an older technology to comfort, signal, or orient users in a modern context.",
+   "exercise": {
+    "prompt": "Open any basic vector editor or presentation software. Draw a rectangle and give it a gradient fill (darker at bottom, lighter at top) with a subtle drop shadow underneath to create a skeuomorphic raised button. Next, duplicate it and remove the shadow and gradient to create its flat design equivalent.",
+    "answerHint": "Compare both shapes. The skeuomorphic version relies on simulated overhead lighting and shadow to imply clickability, while the flat version relies entirely on solid color and layout boundary."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary function of a skeuomorphic element in visual design?",
+     "options": [
+      "To minimize graphics processing requirements on digital screens",
+      "To make a new design feel familiar and intuitive by imitating an older form",
+      "To provide structural support to digital application files",
+      "To force users to adopt new hardware interaction patterns"
+     ],
+     "answer": 1,
+     "explanation": "Skeuomorphs retain ornamental features from original objects primarily to make new tools feel familiar and easier to understand [S1]."
+    },
+    {
+     "q": "Which option represents a skeuomorphic design choice?",
+     "options": [
+      "A plain, single-color flat icon for a web browser",
+      "A digital camera app playing a recorded mechanical shutter sound",
+      "A line of source code executing a database search",
+      "A high-resolution photograph of an abstract geometric pattern"
+     ],
+     "answer": 1,
+     "explanation": "The recorded mechanical shutter sound in a camera app mimics a physical mechanism that is not functionally required in software, acting solely as a familiar signal [S1]."
+    }
+   ],
+   "checklist": [
+    "Identify if decorative cues mimic real-world materials (leather, paper, metal)",
+    "Evaluate whether the ornamental detail aids user understanding or adds visual clutter",
+    "Check for consistent lighting direction and depth cues across interface elements"
+   ],
+   "furtherQuestions": [
+    "How does subtle micro-skeuomorphism differ from the heavy 3D visual style of early mobile operating systems?",
+    "In what ways might virtual reality interfaces revive skeuomorphic design principles to guide spatial interaction?"
+   ],
+   "imagePrompt": "A close-up studio photograph of an ancient ceramic vessel featuring raised imitation rivets, resting on a rustic wooden table beside a modern frameless glass smartphone screen.",
+   "keyIdea": "Skeuomorphism retains decorative cues from physical objects to make new digital interfaces feel immediately familiar and easy to navigate.",
+   "glossary": [
+    {
+     "term": "skeuomorph",
+     "definition": "An ornamental design feature retained from an original object that serves no functional purpose in the new design."
+    },
+    {
+     "term": "affordance",
+     "definition": "Visual properties of an object that instantly communicate how a person can interact with or use it."
+    },
+    {
+     "term": "visual hierarchy",
+     "definition": "The structural arrangement of design elements to guide the viewer's eye in order of importance."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/design.jpg",
+    "alt": "Illustration for: Designing Familiarity with Skeuomorphism",
+    "prompt": "A close-up studio photograph of an ancient ceramic vessel featuring raised imitation rivets, resting on a rustic wooden table beside a modern frameless glass smartphone screen.. Style: editorial still-life photograph, dried leaves and a pear on olive green backdrop, muted earthy tones, soft natural light. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Skeuomorph",
+     "url": "https://en.wikipedia.org/wiki/Skeuomorph",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    }
+   ]
+  },
+  "frugal": {
+   "house": "frugal",
+   "houseName": "Frugal Chic",
+   "topic": "Interior lighting",
+   "title": "The Art of Interior Lighting",
+   "hook": "Thoughtful lighting shapes how a room feels long before anyone notices the furniture. Mastering it requires an eye for placement and shadow rather than a large budget.",
+   "core": "Interior lighting relies on the deliberate balance between **natural illumination** and **artificial light sources**. Beautiful rooms rarely depend on a single bright ceiling fixture. Instead, they layer light at varying heights to define spaces, enhance task performance, and create warmth.\n\nWhat makes a light fixture well made is not decorative excess, but repairability and thermal control. Sturdy sockets, replaceable cords, and materials like stamped steel, spun brass, or thick glass outlast integrated plastic assemblies. When components can be unscrewed and rewired, a fixture can endure for decades.\n\nThe frugal alternative bypasses luxury showrooms in favor of secondhand hunting and light repair. Vintage desk lamps and discarded brass sconces often only require cleaning and a standard rewire with a fresh plug. Maximizing **daylighting** through smart curtain placement costs nothing, while strategic placement of **light fixtures** creates comfort without high energy use. Before purchasing new hardware, test existing lamps with warmer bulbs or relocate them to corners to diffuse shadows across plain walls.",
+   "context": "Before electrification, domestic life followed the sun, using candles and oil lamps sparingly for focused tasks. The spread of electric grids shifted interior illumination from rare luxury to constant background utility. Today, lighting accounts for a substantial share of household energy demand. Understanding the distinction between ambient wash and focused task lighting lets you illuminate spaces efficiently while cultivating a calm, intentional domestic atmosphere without excessive gear.",
+   "evidence": [
+    {
+     "claim": "Lighting includes artificial sources like lamps alongside natural illumination from daylight.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Capturing daylight can save energy by replacing artificial lighting in buildings.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Proper lighting improves task performance and aesthetic appearance while offering positive psychological effects.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Modular fixtures made of metal and glass are more easily rewired and repaired than sealed plastic units.",
+     "label": "inference",
+     "source": null
+    }
+   ],
+   "visual": "[ Ceiling / Ambient ]  <- diffuse bounce\n         |\n[ Mid-level / Accent ] <- wall sconce / table lamp\n         |\n[ Task / Low Level ]   <- focused desk beam / reading light",
+   "realWorld": "Notice how a hospital waiting room feels compared to a quiet library corner. Commercial offices often flood entire floors with harsh, uniform overhead arrays to maximize utility. In contrast, inviting coffee shops and homes keep ambient levels low and place modest, shaded lamps right where hands and books rest, carving private zones out of shared spaces.",
+   "exercise": {
+    "prompt": "Turn off your overhead ceiling light tonight. Use two existing lamps placed at different heights across the room, angling their shades toward plain walls to bounce indirect light.",
+    "answerHint": "Check whether the room feels softer and whether glare on screens or books is eliminated without creating harsh shadows."
+   },
+   "quiz": [
+    {
+     "q": "What is a primary environmental benefit of incorporating daylighting into a home?",
+     "options": [
+      "It reduces dependence on artificial lighting and lowers building energy consumption.",
+      "It completely eliminates the need for nighttime lamps.",
+      "It keeps indoor temperatures strictly constant throughout the year.",
+      "It prevents any shadow formation inside the room."
+     ],
+     "answer": 0,
+     "explanation": "Capturing daylight reduces energy consumption by substituting natural daylight for artificial electrical fixtures during the day."
+    },
+    {
+     "q": "From a repair and frugality standpoint, why are modular light fixtures preferable to sealed units?",
+     "options": [
+      "They cannot conduct dangerous electrical currents.",
+      "Their sockets, switches, and cords can be easily disassembled, repaired, or replaced.",
+      "They never require periodic cleaning or bulb replacements.",
+      "They produce illumination without drawing power from the wall."
+     ],
+     "answer": 1,
+     "explanation": "Modular fixtures with accessible fasteners and standardized sockets allow simple repairs and rewiring, making them far more durable over time."
+    }
+   ],
+   "checklist": [
+    "Does the fixture accept standard, replaceable bulbs rather than sealed, non-serviceable modules?",
+    "Can the cord, switch, and socket be reached easily for future repair?",
+    "Can repositioning an existing lamp or changing shade opacity solve the room's lighting issue?",
+    "Have you checked current prices across local secondhand shops and classifieds for solid-metal fixtures?"
+   ],
+   "furtherQuestions": [
+    "How do bulb color temperature and color rendering index alter the appearance of domestic surfaces?",
+    "What basic tools and safety precautions are required to rewire a vintage table lamp safely?"
+   ],
+   "imagePrompt": "A warm brass reading lamp resting on a worn wooden side table beside a textured linen curtain, casting a soft pool of warm light across an open notebook.",
+   "keyIdea": "Good lighting comes from layering diffuse, serviceable light sources at varied heights rather than buying costly, unrepairable overhead fixtures.",
+   "glossary": [
+    {
+     "term": "natural illumination",
+     "definition": "Sunlight entering an interior directly or diffused through openings, providing illumination without electrical power."
+    },
+    {
+     "term": "artificial light sources",
+     "definition": "Man-made devices such as lamps and luminaires that emit light through electricity or combustion."
+    },
+    {
+     "term": "daylighting",
+     "definition": "The deliberate practice of using windows and openings to maximize natural daytime light indoors."
+    },
+    {
+     "term": "light fixtures",
+     "definition": "Electrical devices containing a socket, wiring, and shade designed to hold lamps and position light safely."
+    }
+   ],
+   "image": {
+    "src": "data/img/029/frugal.jpg",
+    "alt": "Illustration for: The Art of Interior Lighting",
+    "prompt": "A warm brass reading lamp resting on a worn wooden side table beside a textured linen curtain, casting a soft pool of warm light across an open notebook.. Style: warm minimalist interior still-life, travertine, linen, oak and ceramic objects, beige and tan tones, soft daylight, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Lighting",
+     "url": "https://en.wikipedia.org/wiki/Lighting",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-19"
+    }
+   ]
+  }
+ },
+ "puzzle": {
+  "type": "cipher",
+  "title": "Language day: crack the cipher",
+  "prompt": "Each letter was moved 3 places forward in the alphabet. Decode: FRJHQW",
+  "answer": "cogent",
+  "explanation": "Shift every letter back by 3. The word is \"cogent\"."
+ },
+ "dispatch": {
+  "headlines": [
+   {
+    "house": "theology",
+    "text": "Comfort for the Bereaved in Thessalonica"
+   },
+   {
+    "house": "mindcraft",
+    "text": "Speaking Without Armor: The Four Steps of Nonviolent Communication"
+   },
+   {
+    "house": "soundroom",
+    "text": "The Double-Headed Pulse of Carnatic Music"
+   },
+   {
+    "house": "aiml",
+    "text": "Grounding the Model"
+   },
+   {
+    "house": "systems",
+    "text": "Big O Notation and Algorithmic Scaling"
+   },
+   {
+    "house": "design",
+    "text": "Designing Familiarity with Skeuomorphism"
+   },
+   {
+    "house": "frugal",
+    "text": "The Art of Interior Lighting"
+   }
+  ],
+  "briefing": [
+   {
+    "house": "theology",
+    "title": "Comfort for the Bereaved in Thessalonica",
+    "text": "When early believers saw friends and family die before Christ returned, they feared their loved ones had missed out. Paul responded with a message of hope and vivid imagery. In 1 Thessalonians 4:13-18, the author addresses community anxiety regarding believers who have died, described euphemistically as those who have fallen asleep.",
+    "sources": [
+     "https://bible-api.com/1%20Thessalonians%204%3A13-18",
+     "https://en.wikipedia.org/wiki/First_Epistle_to_the_Thessalonians"
+    ]
+   },
+   {
+    "house": "mindcraft",
+    "title": "Speaking Without Armor: The Four Steps of Nonviolent Communication",
+    "text": "Most arguments stall not because people disagree on facts, but because they mix observations with judgments. Learning to separate what happened from how you feel changes how people respond to you. Clinical psychologist Marshall Rosenberg developed *Nonviolent Communication* (NVC) as a practical framework rooted in humanistic psychology.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Nonviolent_Communication"
+    ]
+   },
+   {
+    "house": "soundroom",
+    "title": "The Double-Headed Pulse of Carnatic Music",
+    "text": "While modern drum kits divide bass and snare across separate instruments, a single barrel drum can produce both a subterranean hum and bright, metallic pitches. The mridangam is a double-headed barrel drum that provides the rhythmic foundation in South Indian classical performances.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mridangam"
+    ]
+   },
+   {
+    "house": "aiml",
+    "title": "Grounding the Model",
+    "text": "Imagine answering a technical exam entirely from memory versus having an open reference book beside you. That operational difference is what makes modern artificial intelligence reliable in engineering practice. Think of a large language model as an articulate student who memorized a library months ago.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+    ]
+   },
+   {
+    "house": "systems",
+    "title": "Big O Notation and Algorithmic Scaling",
+    "text": "A program running over ten items feels instant even with sloppy logic, but the exact same code can freeze an entire operating system when handed ten million. When you run a program on ten items, almost any algorithm feels instantaneous.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Big_O_notation",
+     "https://lwn.net/Articles/1115151/"
+    ]
+   },
+   {
+    "house": "design",
+    "title": "Designing Familiarity with Skeuomorphism",
+    "text": "When a digital interface mimics leather stitching or wooden shelves, it relies on your real-world memory to make digital tools immediately intuitive. A skeuomorph is a visual design element that retains ornamental cues from an original physical object, even when those features serve no structural purpose in the new format [S1].",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Skeuomorph"
+    ]
+   },
+   {
+    "house": "frugal",
+    "title": "The Art of Interior Lighting",
+    "text": "Thoughtful lighting shapes how a room feels long before anyone notices the furniture. Mastering it requires an eye for placement and shadow rather than a large budget. Interior lighting relies on the deliberate balance between natural illumination and artificial light sources.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Lighting"
+    ]
+   }
+  ],
+  "plus": [
+   "Word: laconic",
+   "Puzzle: Language day: crack the cipher",
+   "AI/ML signal: DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models"
+  ]
+ }
+}

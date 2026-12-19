@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 29,
+   "slug": "029",
+   "publishedAt": "2026-12-19T09:23:04.722Z",
+   "theme": "1 Thessalonians 4:13-18 · Nonviolent communication · Mridangam",
+   "failed": [],
+   "cover": "data/img/029/cover.jpg"
+  },
+  {
    "n": 28,
    "slug": "028",
    "publishedAt": "2026-12-17T09:58:00.159Z",
