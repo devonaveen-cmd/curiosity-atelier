@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 30,
+   "slug": "030",
+   "publishedAt": "2026-12-21T10:39:19.653Z",
+   "theme": "Acts 17:16-34, Paul in Athens · Dunning-Kruger effect · Gregorian chant",
+   "failed": [],
+   "cover": "data/img/030/cover.jpg"
+  },
+  {
    "n": 29,
    "slug": "029",
    "publishedAt": "2026-12-19T09:23:04.722Z",
