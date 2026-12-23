@@ -1,0 +1,997 @@
+{
+ "n": 31,
+ "slug": "031",
+ "publishedAt": "2026-12-23T10:02:54.768Z",
+ "theme": "1 Corinthians 1:10-17 · Cognitive bias · Compression",
+ "generator": {
+  "providers": [
+   "gemini/gemini-3.5-flash-lite",
+   "gemini/gemini-3.1-flash-lite"
+  ],
+  "failed": []
+ },
+ "cover": {
+  "src": "data/img/031/cover.jpg",
+  "alt": "Cover illustration",
+  "prompt": "Smooth stones, a jade massage tool and a polished spiral shell resting on dark blue handmade paper in near darkness. Style: dark moody still-life photograph, soft directional light, deep black shadows, rich cobalt blue paper texture, film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+  "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+  "aiGenerated": true
+ },
+ "capsule": {
+  "word": {
+   "word": "verisimilitude",
+   "phonetic": "",
+   "pos": "",
+   "definition": "The appearance of being true, real, or lifelike, even when dealing with something fictional or simulated.",
+   "example": "Adding subtle shadows and varied leaf sizes gives the procedural forest generator a striking sense of verisimilitude.",
+   "exercise": "Write a sentence using the word to describe why a video game's water physics feel convincing.",
+   "dictionary": false,
+   "aiGenerated": true
+  },
+  "colour": {
+   "name": "Terminal Dusk",
+   "hexes": [
+    "#0F172A",
+    "#38BDF8",
+    "#334155"
+   ],
+   "note": "This palette pairs a deep, dark slate background with a high-contrast electric blue for active elements, supported by a mid-tone slate for structural borders. It feels technical yet soft on the eyes for coding environments.",
+   "application": "Use this for a personal developer portfolio or a custom dark-mode dashboard interface.",
+   "accessibility": "Strongest pair: #0F172A with #38BDF8, contrast 8.33:1 (AAA). Computed by code.",
+   "aiGenerated": true
+  },
+  "type": {
+   "font": "JetBrains Mono",
+   "character": "It feels purposeful, balanced, and engineered. The fixed width and distinct characters eliminate ambiguity, making dense code easy to scan without eye strain.",
+   "bestUses": "Works brilliantly for code editors, data tables, and technical documentation. It does not work well for long-form narrative reading or marketing headlines.",
+   "url": "https://fonts.google.com/specimen/JetBrains+Mono",
+   "note": "Google Fonts families are open-licensed; confirm on the specimen page.",
+   "aiGenerated": true
+  },
+  "interfaceStudy": {
+   "pattern": "Command Palette",
+   "reasoning": "Designers use this pattern to give power users fast, keyboard-driven access to every feature in an application without cluttering the visual interface. It concentrates navigation into a single, highly searchable modal that appears instantly upon a keystroke.",
+   "tryIt": "Open VS Code or your favorite text editor, press Ctrl+P (or Cmd+P), and time how long it takes you to open a file compared to clicking through a folder tree.",
+   "aiGenerated": true
+  },
+  "challenge": "Open your current project's code editor, change your font to JetBrains Mono, and write a single comment explaining a complex function in your own words.",
+  "aiSignal": {
+   "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+   "url": "https://arxiv.org/abs/2612.37709v1",
+   "date": "2026-12-22T18:51:19Z",
+   "feed": "arXiv cs.LG (newest)",
+   "kind": "research",
+   "whatHappened": "FuseSpec introduces a method where a single large model performs both 'drafting' and 'verifying' tokens simultaneously. By using a lightweight LoRA adapter, the model can propose future tokens while verifying current ones in one forward pass.",
+   "whyItMatters": "Standard speculative decoding usually requires a separate, smaller model to guess tokens, which adds complexity and potential performance gaps. This approach simplifies the architecture by reusing the main model's existing knowledge for both tasks.",
+   "takeaway": "Efficiency in computing often comes from clever architectural reuse—finding ways to make a single, powerful component perform multiple roles rather than adding more independent parts."
+  },
+  "openTab": {
+   "url": "https://pythontutor.com",
+   "name": "Python Tutor - Python Online Compiler with Visual Debugger",
+   "what": "Python Tutor is an online compiler and visual debugger that lets you visualize code execution step-by-step for Python, Java, C, C++, and JavaScript.",
+   "whyBookmark": "It is trusted by 30 million people and top universities like MIT and Harvard, making it a great free tool for beginners to clearly see how their code runs line by line.",
+   "verified": true,
+   "checkedAt": "2026-12-23"
+  }
+ },
+ "houses": {
+  "theology": {
+   "house": "theology",
+   "houseName": "Scripture in its real world",
+   "topic": "1 Corinthians 1:10-17",
+   "title": "Unity and Factionalism in Corinth",
+   "hook": "The early Christian community in Corinth was fracturing into rival camps based on their favorite leaders. Paul’s response offers a sharp look at how groups navigate internal disagreement.",
+   "core": "In 1 Corinthians 1:10-17, the apostle Paul addresses reports of **contentions** among the believers in Corinth. He writes to urge the group to speak the same thing and maintain a unified judgment. The conflict stemmed from members aligning themselves with specific teachers—Paul, Apollos, or Cephas—or claiming a unique connection to Christ. Paul critiques this behavior by asking rhetorical questions: Was he crucified for them? Were they baptized into his name? \n\nPaul clarifies that his primary mission was to preach the Good News rather than perform baptisms, which he performed for only a few individuals like Crispus and Gaius. He explicitly avoids the wisdom of words, fearing that rhetorical flair might undermine the significance of the cross. By distancing himself from the role of a baptismal founder, he attempts to dismantle the personality-driven factions that threatened the congregation’s cohesion. \n\nThis passage serves as a case study in organizational health. Paul argues that focusing on the message of the cross is more vital than the identity of the human messenger. He positions himself as a servant of the message, not the leader of a competing faction, reminding the group that their identity should not be tied to human teachers.",
+   "context": "Corinth was a prominent city-state located on the Isthmus of Corinth, connecting the Peloponnese to mainland Greece. As a major urban center, it was a hub for trade and diverse social interactions. The First Epistle to the Corinthians was written to address specific problems within the local congregation, including internal divisions, moral concerns, and questions regarding worship practices. Archaeological excavations since 1896 have provided physical insight into the layout and scale of this ancient city, helping scholars understand the environment where these early believers lived and debated.",
+   "evidence": [
+    {
+     "claim": "Paul received reports of divisions from Chloe's household.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The Corinthians were aligning themselves with Paul, Apollos, Cephas, or Christ.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Paul personally baptized Crispus, Gaius, and the household of Stephanas.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Corinth was a city-state on the Isthmus of Corinth.",
+     "label": "established",
+     "source": "S3"
+    },
+    {
+     "claim": "The letter addresses issues like sexual immorality and food sacrificed to idols.",
+     "label": "established",
+     "source": "S2"
+    }
+   ],
+   "visual": "Group A (Paul) <-> Group B (Apollos) <-> Group C (Cephas) | All pointing toward the central Cross",
+   "realWorld": "In modern computing teams, developers often form silos based on their preferred programming languages or frameworks. Just as the Corinthians argued over their favorite teachers, teams can lose sight of the shared project goal when they prioritize their chosen tools over the collective mission. Paul’s approach suggests that focusing on the core objective—the product or the 'Good News'—is essential to prevent fragmentation and maintain team velocity.",
+   "exercise": {
+    "prompt": "Read 1 Corinthians 1:10-17 and list the four groups mentioned. Then, search for a definition of 'factionalism' online and write one sentence explaining how it applies to this group.",
+    "answerHint": "Your list should include Paul, Apollos, Cephas, and Christ. Your sentence should mention how personal loyalty to a leader creates division."
+   },
+   "quiz": [
+    {
+     "q": "Why does Paul say he is thankful he baptized so few people in Corinth?",
+     "options": [
+      "He was too busy traveling",
+      "He wanted to avoid people claiming he was their personal founder",
+      "He did not have the authority to baptize",
+      "He believed baptism was unnecessary"
+     ],
+     "answer": 1,
+     "explanation": "Paul explicitly states he is glad so that no one could say they were baptized into his own name."
+    },
+    {
+     "q": "What is the primary reason Paul avoids the 'wisdom of words'?",
+     "options": [
+      "He was not educated",
+      "He wanted to save money",
+      "He feared it would make the cross of Christ void",
+      "He was told to avoid it by the Corinthian leaders"
+     ],
+     "answer": 2,
+     "explanation": "Paul worries that relying on rhetorical wisdom would distract from the message of the cross."
+    }
+   ],
+   "checklist": [
+    "Identify the source of the conflict",
+    "Recognize the rhetorical questions used to challenge the group",
+    "Evaluate if the goal is unity or uniformity"
+   ],
+   "furtherQuestions": [
+    "How do the roles of Apollos and Cephas differ in the New Testament?",
+    "What are the archaeological implications of the Corinth excavations for understanding daily life in the first century?"
+   ],
+   "imagePrompt": "A weathered stone pillar standing in a field of dry grass under a bright Mediterranean sun, with ancient ruins visible in the soft-focus background.",
+   "keyIdea": "True unity in a group is found by focusing on the shared core mission rather than personal loyalty to individual leaders.",
+   "glossary": [
+    {
+     "term": "contentions",
+     "definition": "Disagreements or arguments between people."
+    },
+    {
+     "term": "Good News",
+     "definition": "The central message or teaching that Paul was sent to preach."
+    },
+    {
+     "term": "wisdom of words",
+     "definition": "The use of sophisticated speech or rhetorical style to persuade others."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/theology.jpg",
+    "alt": "Illustration for: Unity and Factionalism in Corinth",
+    "prompt": "A weathered stone pillar standing in a field of dry grass under a bright Mediterranean sun, with ancient ruins visible in the soft-focus background.. Style: macro still-life photograph, aged paper, dried botanicals and clay, deep oxblood red and warm ochre backdrop, soft side light, shallow depth of field, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "1 Corinthians 1:10-17 (World English Bible)",
+     "url": "https://bible-api.com/1%20Corinthians%201%3A10-17",
+     "kind": "scripture",
+     "retrievedAt": "2026-12-23"
+    },
+    {
+     "id": "S2",
+     "title": "Wikipedia: First Epistle to the Corinthians",
+     "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    },
+    {
+     "id": "S3",
+     "title": "Wikipedia: Ancient Corinth",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Corinth",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    }
+   ]
+  },
+  "mindcraft": {
+   "house": "mindcraft",
+   "houseName": "IQ, EQ and the art of living well",
+   "topic": "Cognitive bias",
+   "title": "The Architecture of Your Subjective Reality",
+   "hook": "Your brain is not a camera recording the world; it is an editor constantly cutting footage to fit a narrative. Understanding these edits is the first step toward clearer thinking.",
+   "core": "A **cognitive bias** is a systematic pattern of deviation from the norm or rationality in judgment (S1). Think of your brain as having a set of mental shortcuts designed for speed rather than total accuracy. While these shortcuts allow you to navigate a complex world quickly, they frequently result in perceptual distortion, inaccurate judgment, or illogical interpretation (S1).\n\nBecause your brain filters sensory input, you create a **subjective reality**—a personal version of the world that feels objectively true to you (S1). This construction of reality, rather than the raw data of the environment, dictates your behavior (S1). When you feel certain about a conclusion, you are often reacting to your brain's internal edit rather than the objective input.\n\nRecognizing that your perception is not a direct reflection of reality is a powerful discipline. It shifts your focus from proving you are right to questioning why you perceive things a certain way. By acknowledging these biases, you stop treating your immediate reactions as absolute facts and start treating them as data points that might be flawed.",
+   "context": "This concept originates from cognitive psychology and is essential for anyone working with data, code, or human relationships. Prerequisites include a willingness to admit that your own perspective is limited. In computing, this is vital: when you debug, you are often fighting your own assumption that the code should work a certain way. Understanding bias helps you step back and look at the actual logic of the machine rather than your biased expectation of it.",
+   "evidence": [
+    {
+     "claim": "A cognitive bias is a systematic pattern of deviation from the norm or rationality in judgment.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Individuals create their own subjective reality from their perception of the input.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Construction of reality, not objective input, may dictate behavior.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Cognitive biases lead to perceptual distortion and irrationality.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "Input Data -> [Filter] -> Subjective Reality",
+   "realWorld": "In software development, this appears as confirmation bias. A developer might look only for evidence that their code is correct, ignoring logs that show an error. In daily life, it appears when you interpret a friend's neutral text message as hostile because you are already feeling anxious. Recognizing the bias prevents unnecessary conflict and helps you approach problems with a more objective, neutral mindset.",
+   "exercise": {
+    "prompt": "Identify one strong opinion you hold today. Write down the evidence supporting it, then write down one piece of evidence that contradicts it.",
+    "answerHint": "If you cannot find any contradictory evidence, you are likely operating under a strong bias; look for a source that challenges your viewpoint."
+   },
+   "quiz": [
+    {
+     "q": "Why does the brain use cognitive biases?",
+     "options": [
+      "To store more memory",
+      "To provide mental shortcuts for speed",
+      "To intentionally deceive others",
+      "To increase IQ scores"
+     ],
+     "answer": 1,
+     "explanation": "Biases are systematic patterns of judgment that allow for faster processing of information, even at the cost of accuracy."
+    },
+    {
+     "q": "What is a subjective reality?",
+     "options": [
+      "The objective truth of the world",
+      "A shared social consensus",
+      "A personal construction of reality based on perception",
+      "The raw data recorded by the senses"
+     ],
+     "answer": 2,
+     "explanation": "Subjective reality refers to the individual's internal construction of the world, which may differ from objective reality."
+    }
+   ],
+   "checklist": [
+    "Pause before reacting to strong emotions",
+    "Ask what evidence contradicts my current belief",
+    "Seek a second opinion from a neutral party"
+   ],
+   "furtherQuestions": [
+    "How do social groups reinforce individual biases?",
+    "Can we ever fully eliminate cognitive bias, or only manage it?"
+   ],
+   "imagePrompt": "A cracked antique mirror leaning against a plain white wall, reflecting a blurred and fragmented view of a simple wooden desk with a single unlit candle.",
+   "keyIdea": "You do not see the world as it is; you see it through a filter of mental shortcuts that prioritize speed over absolute accuracy.",
+   "glossary": [
+    {
+     "term": "cognitive bias",
+     "definition": "A systematic pattern of deviation from rationality in judgment."
+    },
+    {
+     "term": "subjective reality",
+     "definition": "A personal construction of the world created by an individual's perception."
+    },
+    {
+     "term": "perceptual distortion",
+     "definition": "A situation where sensory input is interpreted incorrectly or inaccurately."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/mindcraft.jpg",
+    "alt": "Illustration for: The Architecture of Your Subjective Reality",
+    "prompt": "A cracked antique mirror leaning against a plain white wall, reflecting a blurred and fragmented view of a simple wooden desk with a single unlit candle.. Style: calm editorial still-life photograph, muted dusty blue backdrop, soft diffuse light, one natural object, minimal composition, subtle film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Cognitive bias",
+     "url": "https://en.wikipedia.org/wiki/Cognitive_bias",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    }
+   ]
+  },
+  "soundroom": {
+   "house": "soundroom",
+   "houseName": "Music from the inside",
+   "topic": "Compression",
+   "title": "The Art of Audio Compression",
+   "hook": "Ever notice how some songs sound punchy and consistent while others feel jumpy and uneven? Compression is the secret tool that controls that energy.",
+   "core": "At its simplest, **dynamic range compression** is a tool that narrows the gap between the loudest and quietest parts of an audio signal [S1]. Think of it as an invisible hand that turns down the volume whenever a sound gets too loud, or turns up the quiet details so they do not get lost in the mix. By reducing this range, you create a more stable and dense sound profile.\n\nA producer uses compression to ensure a vocal sits perfectly on top of a track without disappearing during quiet moments or hurting the listener's ears during a shout. Without compression, a recording of a drum kit might have a snare hit that is deafening while the subtle ghost notes are completely inaudible. \n\nBefore compression, a snare drum hit sounds sharp, thin, and potentially jarring against the rest of the music. After applying a compressor, that same hit sounds 'glued' to the mix, feeling thicker, smoother, and more impactful. It brings a sense of professional polish, turning a collection of raw, erratic sounds into a cohesive musical performance that feels intentional and controlled.",
+   "context": "Prerequisites include a basic understanding of audio signal flow and a digital audio workstation (DAW) like Audacity or GarageBand. Historically, compression was achieved using bulky vacuum tube hardware in radio and recording studios to prevent signal distortion. Today, it is an essential step in almost every modern music production pipeline, from broadcasting to live sound reinforcement [S1]. It is the fundamental process that allows music to be heard clearly in noisy environments, like a car or a public space.",
+   "evidence": [
+    {
+     "claim": "Compression reduces the volume of loud sounds or amplifies quiet sounds.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Compression reduces an audio signal's dynamic range.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Compression is used in broadcasting and live sound reinforcement.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Compression is a form of audio signal processing.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "Input Signal (Wide) -> [Compressor] -> Output Signal (Narrow)",
+   "realWorld": "You hear compression every time you listen to a pop song on the radio. Because radio stations want the music to be loud and consistent for listeners in moving cars, they apply heavy compression to the entire broadcast signal. This is why radio music often sounds louder and more 'in your face' than the raw files on your computer.",
+   "exercise": {
+    "prompt": "Open a vocal recording in a free DAW like Audacity. Apply a compressor effect. Set the threshold low and increase the ratio to 4:1.",
+    "answerHint": "Look at the waveform; the peaks should look flatter, and the quiet parts should appear visibly larger."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary function of dynamic range compression?",
+     "options": [
+      "To change the pitch of a sound",
+      "To reduce the gap between loud and quiet sounds",
+      "To add echo to a recording",
+      "To remove background noise completely"
+     ],
+     "answer": 1,
+     "explanation": "Compression specifically targets the dynamic range, which is the difference between the loudest and quietest parts of the audio."
+    },
+    {
+     "q": "Why might a producer use compression on a vocal track?",
+     "options": [
+      "To make the singer sound like a robot",
+      "To ensure the singer is always audible in the mix",
+      "To increase the song's tempo",
+      "To delete the quiet parts of the recording"
+     ],
+     "answer": 1,
+     "explanation": "It helps keep the vocal consistent so it does not get buried by other instruments during quieter passages."
+    }
+   ],
+   "checklist": [
+    "Check your input levels",
+    "Listen for audible pumping",
+    "Compare with the original",
+    "Keep the gain balanced"
+   ],
+   "furtherQuestions": [
+    "How does a high ratio differ from a low ratio?",
+    "What is the difference between a peak compressor and an RMS compressor?"
+   ],
+   "imagePrompt": "Close-up of a vintage analog audio compressor rack unit with glowing orange vacuum tubes, metallic knobs, and a needle-based volume meter, soft studio lighting.",
+   "keyIdea": "Compression acts as an automated volume control to balance the loudest and quietest parts of a sound, creating a more consistent and impactful listening experience.",
+   "glossary": [
+    {
+     "term": "dynamic range",
+     "definition": "The difference in volume between the quietest and loudest parts of an audio signal."
+    },
+    {
+     "term": "audio signal",
+     "definition": "An electrical or digital representation of sound waves."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/soundroom.jpg",
+    "alt": "Illustration for: The Art of Audio Compression",
+    "prompt": "Close-up of a vintage analog audio compressor rack unit with glowing orange vacuum tubes, metallic knobs, and a needle-based volume meter, soft studio lighting.. Style: motion-blurred analogue 35mm film photograph, warm marigold and deep green, orange light-leak edge, heavy grain, atmospheric. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Dynamic range compression",
+     "url": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    }
+   ]
+  },
+  "aiml": {
+   "house": "aiml",
+   "houseName": "AI/ML Fieldnotes",
+   "topic": "Train, validation and test sets",
+   "title": "The Three-Way Data Split",
+   "hook": "To build a model that actually works, you must resist the urge to show it all your answers at once. Splitting your data prevents your code from simply memorizing the past instead of learning to predict the future.",
+   "core": "In machine learning, we build **mathematical models** that learn from input data. To ensure these models perform well on new, unseen information, we divide our data into three distinct buckets: the **training set**, the **validation set**, and the **test set** (S1).\n\nThe training set is the textbook. Your algorithm studies this data to adjust its internal settings. The validation set acts as a practice quiz. You use it to tune the model's parameters—the knobs and dials that control how it learns—without letting the model 'see' the final exam. Finally, the test set is the final exam. It is kept in a locked drawer and only used once the model is fully trained to measure how it will perform in the real world.\n\nIf you skip these divisions, you risk **overfitting**, where the model becomes an expert at reciting your training data but fails completely when presented with a slightly different scenario. By isolating your data, you create a clear boundary between the learning process and the performance evaluation, ensuring your model generalizes rather than just memorizing (S1).",
+   "context": "Prerequisites for this lesson include basic familiarity with Python variables and lists. In your BCA coursework, you likely encounter datasets as spreadsheets or CSV files. In professional engineering, this split is the standard workflow for any predictive system, whether you are building a stock price predictor or a simple image classifier. You will typically use libraries like scikit-learn to automate this partitioning, ensuring your model is evaluated fairly and rigorously.",
+   "evidence": [
+    {
+     "claim": "Machine learning algorithms build mathematical models from input data.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Commonly, three data sets are used in model creation: training, validation, and testing sets.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The training set is used to build the model.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The validation set is used for tuning during the model creation stage.",
+     "label": "inference",
+     "source": "S1"
+    },
+    {
+     "claim": "The test set is used to provide an unbiased evaluation of the final model.",
+     "label": "inference",
+     "source": "S1"
+    }
+   ],
+   "visual": "Data -> [Train (60%)] -> [Validation (20%)] -> [Test (20%)]",
+   "realWorld": "In industry, this is the difference between a model that works in a Jupyter notebook and one that fails in production. If a self-driving car model only 'trained' on sunny days, it would fail the 'test' of a rainy night. Engineers use these splits to catch these blind spots before the software reaches the user.",
+   "exercise": {
+    "prompt": "Using Python and the scikit-learn library, use the train_test_split function to divide a list of 100 numbers into an 80% training set and a 20% test set.",
+    "answerHint": "Check the length of your resulting lists using the len() function; you should have 80 items in the training set and 20 in the test set."
+   },
+   "quiz": [
+    {
+     "q": "Why is the test set kept separate until the very end of the process?",
+     "options": [
+      "To speed up the training process",
+      "To prevent the model from learning from the test data",
+      "To save memory on the hard drive",
+      "To allow the model to practice more"
+     ],
+     "answer": 1,
+     "explanation": "If the model 'sees' the test data during training, it will memorize the answers, leading to an inaccurate evaluation of its performance."
+    },
+    {
+     "q": "What is the primary purpose of the validation set?",
+     "options": [
+      "To store the final model",
+      "To replace the training set",
+      "To tune parameters without using the test set",
+      "To delete noisy data"
+     ],
+     "answer": 2,
+     "explanation": "Validation sets allow you to adjust the model's settings during development while keeping the test set pristine for the final evaluation."
+    }
+   ],
+   "checklist": [
+    "Split data before training",
+    "Keep test data isolated",
+    "Use validation for parameter tuning",
+    "Verify set sizes match expectations"
+   ],
+   "furtherQuestions": [
+    "How do you choose the right percentage for each split?",
+    "What happens if your dataset is too small to split into three parts?"
+   ],
+   "imagePrompt": "A wooden table with three distinct piles of sorted index cards, organized neatly in rows, lit by soft natural light from a nearby window, top-down view.",
+   "keyIdea": "Data splitting creates a firewall between training and evaluation to ensure your model learns patterns rather than memorizing answers.",
+   "glossary": [
+    {
+     "term": "mathematical model",
+     "definition": "A representation of a system using math to predict outcomes based on input data."
+    },
+    {
+     "term": "training set",
+     "definition": "The portion of data used to teach the model patterns and relationships."
+    },
+    {
+     "term": "validation set",
+     "definition": "A subset of data used to tune model settings during the development phase."
+    },
+    {
+     "term": "test set",
+     "definition": "A final, isolated portion of data used to measure how well the model predicts unseen cases."
+    },
+    {
+     "term": "overfitting",
+     "definition": "When a model learns training data too well, failing to generalize to new, unseen information."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/aiml.jpg",
+    "alt": "Illustration for: The Three-Way Data Split",
+    "prompt": "A wooden table with three distinct piles of sorted index cards, organized neatly in rows, lit by soft natural light from a nearby window, top-down view.. Style: grainy out-of-focus abstract photograph, acid yellow and deep navy and plum gradients, risograph noise, soft blurred forms. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Training, validation, and test data sets",
+     "url": "https://en.wikipedia.org/wiki/Training%2C_validation%2C_and_test_data_sets",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    }
+   ]
+  },
+  "systems": {
+   "house": "systems",
+   "houseName": "The Systems Forge",
+   "topic": "Pointers",
+   "title": "The Power of Pointers",
+   "hook": "Pointers are the secret to how your computer manages massive amounts of data without duplicating it. Understanding them is the difference between writing code that crawls and code that flies.",
+   "core": "A **pointer** is a variable that stores a **memory address** rather than a raw value like a number or character (S1). Think of it like a book index: the index doesn't contain the story, but it tells you exactly which page to flip to find it (S1). In C, we declare a pointer with an asterisk, like int *p = &x;. This says, 'p is a pointer that holds the address of x'. To get the actual value stored at that address, we use **dereferencing**—the act of following the pointer to the destination (S1).\n\nThe most common mistake for beginners is the 'null pointer' bug. This happens when you try to dereference a pointer that points to nothing, causing your program to crash. It is like trying to flip to a page number that does not exist in your book. While pointers are powerful, they require careful management; if you lose track of which address a pointer holds, you create memory leaks or security vulnerabilities. Pointers are essential because they allow programs to share large data structures efficiently without copying them, saving precious memory (S1).",
+   "context": "Prerequisites: Basic understanding of variables and computer memory. Historically, pointers were the primary way programmers interacted with hardware. In modern languages like Python, pointers are often hidden behind the scenes to prevent memory errors, but the concept remains fundamental. Understanding them is essential for systems programming, where you must manage hardware resources directly (S1).",
+   "evidence": [
+    {
+     "claim": "A pointer is an object that stores a memory address.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Dereferencing a pointer means obtaining the value stored at the referenced memory location.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Pointers can refer to memory-mapped computer hardware.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The format of a pointer depends on the underlying computer architecture.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "Memory [Addr: 1001] -> Value: 42. Pointer [Variable 'p'] -> Stores: 1001.",
+   "realWorld": "Pointers are everywhere in professional software. When a tool like Zotero handles a library of 20,000 items, it uses pointers to reference those items in memory rather than copying the entire object every time it needs to display a title (S3). This efficiency is critical for performance.",
+   "exercise": {
+    "prompt": "In a C environment, declare an integer, create a pointer to it, and print the value by dereferencing the pointer.",
+    "answerHint": "Use the * operator before your pointer variable name inside the printf function to see the value."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary function of dereferencing a pointer?",
+     "options": [
+      "To change the pointer's own memory address",
+      "To access the value stored at the address the pointer holds",
+      "To delete the variable the pointer points to",
+      "To convert a pointer into an integer"
+     ],
+     "answer": 1,
+     "explanation": "Dereferencing is the act of following the pointer to the memory location it references to retrieve or modify the value found there."
+    },
+    {
+     "q": "Why might a programmer use a pointer instead of a standard variable?",
+     "options": [
+      "To avoid copying large data structures",
+      "To make the code run slower",
+      "To ensure the variable is always zero",
+      "To prevent the computer from using RAM"
+     ],
+     "answer": 0,
+     "explanation": "Pointers allow you to pass references to data, which is much faster and more memory-efficient than duplicating large objects."
+    }
+   ],
+   "checklist": [
+    "Identify target memory",
+    "Assign address to pointer",
+    "Dereference to access data",
+    "Verify pointer is not null"
+   ],
+   "furtherQuestions": [
+    "How do modern languages like Python manage pointers automatically?",
+    "What is the difference between a pointer and a reference?"
+   ],
+   "imagePrompt": "A close-up of a vintage brass library index drawer with handwritten cards, resting on a dark mahogany desk next to a glowing, modern metallic computer component.",
+   "keyIdea": "A pointer is simply a variable that holds the address of another piece of data, allowing you to access it indirectly.",
+   "glossary": [
+    {
+     "term": "pointer",
+     "definition": "An object in programming that stores a specific memory address."
+    },
+    {
+     "term": "memory address",
+     "definition": "A unique identifier for a specific location in computer memory."
+    },
+    {
+     "term": "dereferencing",
+     "definition": "The act of accessing the value stored at the memory address held by a pointer."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/systems.jpg",
+    "alt": "Illustration for: The Power of Pointers",
+    "prompt": "A close-up of a vintage brass library index drawer with handwritten cards, resting on a dark mahogany desk next to a glowing, modern metallic computer component.. Style: tactile still-life photograph on deep blue handmade paper, smooth stones and brass objects, soft studio light, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Pointer (computer programming)",
+     "url": "https://en.wikipedia.org/wiki/Pointer_(computer_programming)",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    },
+    {
+     "id": "S2",
+     "title": "LWN.net headlines: Unpatched vulnerability affecting Forgejo instances",
+     "url": "https://lwn.net/Articles/1115798/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-23",
+     "date": "Tue, 22 Dec 2026 21:55:36 +0000"
+    },
+    {
+     "id": "S3",
+     "title": "LWN.net headlines: Zotero 11 released",
+     "url": "https://lwn.net/Articles/1115788/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-23",
+     "date": "Tue, 22 Dec 2026 16:14:34 +0000"
+    },
+    {
+     "id": "S4",
+     "title": "LWN.net headlines: [$] Finding human contributors in the age of LLMs",
+     "url": "https://lwn.net/Articles/1114205/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-23",
+     "date": "Tue, 22 Dec 2026 14:47:13 +0000"
+    },
+    {
+     "id": "S5",
+     "title": "LWN.net headlines: openSUSE governance referendum 2026 results",
+     "url": "https://lwn.net/Articles/1115784/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-23",
+     "date": "Tue, 22 Dec 2026 14:45:40 +0000"
+    }
+   ]
+  },
+  "design": {
+   "house": "design",
+   "houseName": "The Design Observatory",
+   "topic": "Bauhaus",
+   "title": "The Bauhaus Logic: Design as Function",
+   "hook": "Design is not just decoration; it is a system of choices. By studying the Bauhaus, you learn how to strip away the noise to make your interface truly functional.",
+   "core": "The **Bauhaus** was an influential German school that treated design as a problem-solving process rather than a purely artistic endeavor. Its core philosophy centered on the idea that form follows function. When you look at an interface, imagine the Bauhaus approach: every element exists to serve a specific purpose, and anything that does not contribute to that purpose is a distraction.\n\nTo practice visual literacy, you must view a screen as a structured environment. Start with **typography**, choosing fonts that prioritize legibility over flair. Move to **hierarchy**, using size and weight to tell the user what to look at first. Use a **grid** to align your elements, creating an invisible framework that brings order to chaos. Finally, consider **colour** as a tool for navigation, not just decoration. By applying these constraints, you move from guessing how a design should look to deciding how it should perform.\n\nThis systematic approach ensures your work is predictable and easy to navigate. When you build software, your users do not need artistic flourishes; they need a clear path to their goals. By embracing the Bauhaus mindset, you turn every pixel into a deliberate decision that supports the user experience.",
+   "context": "The Staatliches Bauhaus operated from 1919 to 1933, attempting to bridge the gap between individual craftsmanship and the realities of industrial mass production. As a computing student, you do not need prior design training, but you should understand the basics of HTML and CSS, as these represent the modern digital grid and typography systems. The Bauhaus legacy persists in the clean, minimalist interfaces of modern web applications and mobile operating systems.",
+   "evidence": [
+    {
+     "claim": "The Bauhaus was a German art school that operated from 1919 to 1933.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The school combined crafts and fine arts.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The design approach unified individual vision with mass production principles.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The school placed a heavy emphasis on function in design.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Bauhaus principles are a foundational influence on modern digital interface design.",
+     "label": "inference",
+     "source": null
+    }
+   ],
+   "visual": "1. Define a grid: [ ] [ ] [ ]\n2. Align text: [Title]\n3. Add space: [ ] [Content]\n4. Result: A balanced, readable layout.",
+   "realWorld": "You see this every day in the 'Material Design' language used by Google or the clean, sparse aesthetic of Apple's software. These systems rely on strict grid alignments, limited color palettes, and clear typographic hierarchies to ensure that software feels intuitive. When you find a website easy to use, you are likely benefiting from a design system that values functional clarity over decorative clutter.",
+   "exercise": {
+    "prompt": "Open a blank document or a simple code editor. Create a layout for a contact card using only one font, two font sizes, and a strict 12-pixel margin around all edges.",
+    "answerHint": "Check if every element aligns perfectly with the edge of your margin; if the text feels cluttered, increase the white space rather than shrinking the font."
+   },
+   "quiz": [
+    {
+     "q": "What is the core design philosophy associated with the Bauhaus?",
+     "options": [
+      "Form follows function",
+      "Decoration adds value",
+      "Complexity creates interest",
+      "Art is separate from craft"
+     ],
+     "answer": 0,
+     "explanation": "The Bauhaus is famous for unifying artistic vision with an emphasis on function."
+    },
+    {
+     "q": "Why is a grid useful in interface design?",
+     "options": [
+      "It makes the code run faster",
+      "It provides an invisible framework for order",
+      "It hides poor content",
+      "It is required by browser standards"
+     ],
+     "answer": 1,
+     "explanation": "Grids provide a system of alignment that brings order to the layout."
+    }
+   ],
+   "checklist": [
+    "Remove unnecessary decorative lines",
+    "Align all elements to a common grid",
+    "Limit text to two font sizes",
+    "Ensure high contrast for readability"
+   ],
+   "furtherQuestions": [
+    "How does mass production influence the cost of digital design?",
+    "Can minimalism become a barrier to accessibility?"
+   ],
+   "imagePrompt": "A minimalist workspace featuring a single plain wooden block, a metal ruler, and a stark white sheet of paper on a clean, grey surface, captured in natural, soft light.",
+   "keyIdea": "Design is a system of deliberate choices where every element must serve a clear, functional purpose for the user.",
+   "glossary": [
+    {
+     "term": "Bauhaus",
+     "definition": "A German art school that combined crafts and fine arts, known for its emphasis on functional design."
+    },
+    {
+     "term": "typography",
+     "definition": "The style and appearance of text used in a design."
+    },
+    {
+     "term": "hierarchy",
+     "definition": "The arrangement of elements to imply importance, guiding the user's eye to the most critical information first."
+    },
+    {
+     "term": "grid",
+     "definition": "A structure of intersecting lines used to organize content and align elements systematically."
+    },
+    {
+     "term": "colour",
+     "definition": "The use of hues to create visual interest and facilitate navigation within an interface."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/design.jpg",
+    "alt": "Illustration for: The Bauhaus Logic: Design as Function",
+    "prompt": "A minimalist workspace featuring a single plain wooden block, a metal ruler, and a stark white sheet of paper on a clean, grey surface, captured in natural, soft light.. Style: editorial still-life photograph, dried leaves and a pear on olive green backdrop, muted earthy tones, soft natural light. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Bauhaus",
+     "url": "https://en.wikipedia.org/wiki/Bauhaus",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    }
+   ]
+  },
+  "frugal": {
+   "house": "frugal",
+   "houseName": "Frugal Chic",
+   "topic": "Capsule wardrobe",
+   "title": "The Art of the Capsule Wardrobe",
+   "hook": "Stop chasing trends and start building a collection that works as hard as you do. A capsule wardrobe proves that style is about curation, not consumption.",
+   "core": "A **capsule wardrobe** is a deliberate collection of versatile clothing items that mix and match to create numerous outfits. The beauty of this approach lies in its simplicity; by selecting pieces in coordinating colors, you remove the daily friction of deciding what to wear. Rather than owning excessive items, you focus on high-quality **staple** pieces that suit various occasions.\n\nWell-made clothing is defined by its longevity. Look for sturdy seams, natural fibers, and classic silhouettes that resist the rapid cycle of fashion. To build this frugally, prioritize secondhand shopping, which keeps costs low while offering unique finds. Learning basic repair—like sewing a loose button or patching a small tear—extends the life of your garments significantly. DIY adjustments can also tailor a thrifted piece to your specific fit, making it feel bespoke without the high cost of custom tailoring.\n\nBefore adding anything new, check current prices and evaluate if the item serves a specific purpose in your existing collection. If you cannot style it in at least three different ways using your current clothes, it likely does not belong in your capsule. By shifting from a mindset of accumulation to one of intentional selection, you develop a personal aesthetic that is both functional and enduring.",
+   "context": "The concept of a capsule wardrobe gained prominence through British and American fashion media and television series. It serves as an antidote to the fast-fashion cycle, which prioritizes volume over value. Prerequisites for this approach include a basic understanding of your own lifestyle needs and a willingness to audit your current closet. It is a practical exercise in minimalist design principles, requiring you to view your clothing as a functional system rather than a collection of disparate objects.",
+   "evidence": [
+    {
+     "claim": "A capsule wardrobe is a minimalist collection of clothes that can be put together in different ways.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The aim is to have an outfit suitable for any occasion without owning excessive items.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "This is achieved by buying key or staple items in coordinating colors.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Capsule wardrobes have been the subject of popular television series.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The concept appears widely in British and American fashion media.",
+     "label": "established",
+     "source": "S1"
+    }
+   ],
+   "visual": "Closet Rack:\n[Coat]--[Shirt]--[Trousers]--[Sweater]\n   |       |        |          |\n(Mix and match for 10+ combinations)",
+   "realWorld": "You will notice this approach in professional environments where individuals wear a 'uniform' to save cognitive energy. It also appears in the slow fashion movement, where advocates prioritize garment durability and ethical production over seasonal trends. By focusing on a small, high-quality set of items, you spend less time managing your possessions and more time focusing on your studies or creative pursuits.",
+   "exercise": {
+    "prompt": "Audit your current closet and identify three items that you wear most often. Then, find two other items currently in your closet that can be paired with each of those three pieces.",
+    "answerHint": "If you can create at least six distinct outfits using only these five pieces, you have successfully identified the core of your capsule."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary objective of a capsule wardrobe?",
+     "options": [
+      "To own as many clothes as possible",
+      "To cover various occasions with a minimalist collection",
+      "To follow the latest seasonal trends",
+      "To spend as much money as possible on luxury items"
+     ],
+     "answer": 1,
+     "explanation": "The core goal is to have a versatile collection that covers many needs without excess."
+    },
+    {
+     "q": "Which strategy helps in building a capsule wardrobe frugally?",
+     "options": [
+      "Buying only the most expensive brands",
+      "Purchasing every color available",
+      "Focusing on secondhand items and basic repairs",
+      "Replacing your entire wardrobe every month"
+     ],
+     "answer": 2,
+     "explanation": "Secondhand shopping and repairs are cost-effective methods to maintain a high-quality, long-lasting wardrobe."
+    }
+   ],
+   "checklist": [
+    "Does this item coordinate with at least three other pieces I own?",
+    "Is the fabric quality durable enough for frequent wear?",
+    "Have I checked current prices for similar items?",
+    "Does it fit my lifestyle and daily activities?"
+   ],
+   "furtherQuestions": [
+    "How do you determine which color palette works best for your skin tone and lifestyle?",
+    "What are the most essential repair tools for a beginner to keep at home?"
+   ],
+   "imagePrompt": "A minimalist wooden clothing rack holding five high-quality garments in neutral tones like beige, navy, and charcoal, soft natural light, clean white background, focus on fabric texture.",
+   "keyIdea": "A capsule wardrobe prioritizes versatility and quality over quantity, allowing you to create more outfits with fewer, well-chosen items.",
+   "glossary": [
+    {
+     "term": "capsule wardrobe",
+     "definition": "A minimalist collection of clothes designed to be mixed and matched to cover various outfits and occasions."
+    },
+    {
+     "term": "staple",
+     "definition": "A foundational clothing item that is versatile, essential, and serves as a building block for many outfits."
+    }
+   ],
+   "image": {
+    "src": "data/img/031/frugal.jpg",
+    "alt": "Illustration for: The Art of the Capsule Wardrobe",
+    "prompt": "A minimalist wooden clothing rack holding five high-quality garments in neutral tones like beige, navy, and charcoal, soft natural light, clean white background, focus on fabric texture.. Style: warm minimalist interior still-life, travertine, linen, oak and ceramic objects, beige and tan tones, soft daylight, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Capsule wardrobe",
+     "url": "https://en.wikipedia.org/wiki/Capsule_wardrobe",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-23"
+    }
+   ]
+  }
+ },
+ "puzzle": {
+  "type": "sequence",
+  "title": "Logic day: what comes next?",
+  "prompt": "2, 6, 18, 54, 162, ?",
+  "answer": "486",
+  "explanation": "The rule: multiply by 3 each time."
+ },
+ "dispatch": {
+  "headlines": [
+   {
+    "house": "theology",
+    "text": "Unity and Factionalism in Corinth"
+   },
+   {
+    "house": "mindcraft",
+    "text": "The Architecture of Your Subjective Reality"
+   },
+   {
+    "house": "soundroom",
+    "text": "The Art of Audio Compression"
+   },
+   {
+    "house": "aiml",
+    "text": "The Three-Way Data Split"
+   },
+   {
+    "house": "systems",
+    "text": "The Power of Pointers"
+   },
+   {
+    "house": "design",
+    "text": "The Bauhaus Logic: Design as Function"
+   },
+   {
+    "house": "frugal",
+    "text": "The Art of the Capsule Wardrobe"
+   }
+  ],
+  "briefing": [
+   {
+    "house": "theology",
+    "title": "Unity and Factionalism in Corinth",
+    "text": "The early Christian community in Corinth was fracturing into rival camps based on their favorite leaders. Paul’s response offers a sharp look at how groups navigate internal disagreement. In 1 Corinthians 1:10-17, the apostle Paul addresses reports of contentions among the believers in Corinth.",
+    "sources": [
+     "https://bible-api.com/1%20Corinthians%201%3A10-17",
+     "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians"
+    ]
+   },
+   {
+    "house": "mindcraft",
+    "title": "The Architecture of Your Subjective Reality",
+    "text": "Your brain is not a camera recording the world; it is an editor constantly cutting footage to fit a narrative. Understanding these edits is the first step toward clearer thinking. A cognitive bias is a systematic pattern of deviation from the norm or rationality in judgment (S1).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Cognitive_bias"
+    ]
+   },
+   {
+    "house": "soundroom",
+    "title": "The Art of Audio Compression",
+    "text": "Ever notice how some songs sound punchy and consistent while others feel jumpy and uneven? Compression is the secret tool that controls that energy. At its simplest, dynamic range compression is a tool that narrows the gap between the loudest and quietest parts of an audio signal [S1].",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Dynamic_range_compression"
+    ]
+   },
+   {
+    "house": "aiml",
+    "title": "The Three-Way Data Split",
+    "text": "To build a model that actually works, you must resist the urge to show it all your answers at once. Splitting your data prevents your code from simply memorizing the past instead of learning to predict the future. In machine learning, we build mathematical models that learn from input data.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Training%2C_validation%2C_and_test_data_sets"
+    ]
+   },
+   {
+    "house": "systems",
+    "title": "The Power of Pointers",
+    "text": "Pointers are the secret to how your computer manages massive amounts of data without duplicating it. Understanding them is the difference between writing code that crawls and code that flies. A pointer is a variable that stores a memory address rather than a raw value like a number or character (S1).",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pointer_(computer_programming)",
+     "https://lwn.net/Articles/1115798/"
+    ]
+   },
+   {
+    "house": "design",
+    "title": "The Bauhaus Logic: Design as Function",
+    "text": "Design is not just decoration; it is a system of choices. By studying the Bauhaus, you learn how to strip away the noise to make your interface truly functional. The Bauhaus was an influential German school that treated design as a problem-solving process rather than a purely artistic endeavor.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Bauhaus"
+    ]
+   },
+   {
+    "house": "frugal",
+    "title": "The Art of the Capsule Wardrobe",
+    "text": "Stop chasing trends and start building a collection that works as hard as you do. A capsule wardrobe proves that style is about curation, not consumption. A capsule wardrobe is a deliberate collection of versatile clothing items that mix and match to create numerous outfits.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Capsule_wardrobe"
+    ]
+   }
+  ],
+  "plus": [
+   "Word: verisimilitude",
+   "Puzzle: Logic day: what comes next?",
+   "AI/ML signal: FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding"
+  ]
+ }
+}

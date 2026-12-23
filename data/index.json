@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 31,
+   "slug": "031",
+   "publishedAt": "2026-12-23T10:02:54.768Z",
+   "theme": "1 Corinthians 1:10-17 · Cognitive bias · Compression",
+   "failed": [],
+   "cover": "data/img/031/cover.jpg"
+  },
+  {
    "n": 30,
    "slug": "030",
    "publishedAt": "2026-12-21T10:39:19.653Z",
