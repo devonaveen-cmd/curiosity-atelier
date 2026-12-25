@@ -1,0 +1,1009 @@
+{
+ "n": 32,
+ "slug": "032",
+ "publishedAt": "2026-12-25T10:40:46.444Z",
+ "theme": "1 Corinthians 8:1-13 · Active listening · Equalization",
+ "generator": {
+  "providers": [
+   "gemini/gemini-3.8-flash",
+   "gemini/gemini-3.7-flash",
+   "gemini/gemini-3.6-flash",
+   "gemini/gemini-3.5-flash"
+  ],
+  "failed": []
+ },
+ "cover": {
+  "src": "data/img/032/cover.jpg",
+  "alt": "Cover illustration",
+  "prompt": "Smooth stones, a jade massage tool and a polished spiral shell resting on dark blue handmade paper in near darkness. Style: dark moody still-life photograph, soft directional light, deep black shadows, rich cobalt blue paper texture, film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+  "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+  "aiGenerated": true
+ },
+ "capsule": {
+  "word": {
+   "word": "pellucid",
+   "phonetic": "",
+   "pos": "",
+   "definition": "Extremely clear, easy to understand, or allowing light to pass through without distortion.",
+   "example": "Her explanation of how pointers reference physical memory addresses was so pellucid that the entire lecture hall immediately understood.",
+   "exercise": "Write a sentence using 'pellucid' to describe a remarkably clean piece of documentation or an elegant code refactor.",
+   "dictionary": false,
+   "aiGenerated": true
+  },
+  "colour": {
+   "name": "Glacial Stream",
+   "hexes": [
+    "#0D1B2A",
+    "#778DA9",
+    "#E0E1DD"
+   ],
+   "note": "Deep navy grounds the layout, slate blue provides quiet structural contrast, and soft off-white mimics diffused light. Together, they create an airy, focused hierarchy with high readability and zero visual clutter.",
+   "application": "Technical documentation sidebars, terminal-style dashboards, or code-heavy landing pages where clarity is paramount.",
+   "accessibility": "Strongest pair: #0D1B2A with #E0E1DD, contrast 13.24:1 (AAA). Computed by code.",
+   "aiGenerated": true
+  },
+  "type": {
+   "font": "Space Grotesk",
+   "character": "Crisp and structural with an engineered cadence; its subtle geometric quirks give it a distinct technical voice without feeling sterile.",
+   "bestUses": "Excels in hero titles, section headings, and metadata labels; avoid using it for sustained, dense body paragraphs.",
+   "url": "https://fonts.google.com/specimen/Space+Grotesk",
+   "note": "Google Fonts families are open-licensed; confirm on the specimen page.",
+   "aiGenerated": true
+  },
+  "interfaceStudy": {
+   "pattern": "Breadcrumb Navigation",
+   "reasoning": "Breadcrumbs make information architecture pellucid by exposing an item's exact hierarchical location within an application. Designers rely on them in complex nested directories or e-commerce flows because they eliminate disorientation, allow rapid navigation up parent trees with a single click, and reduce cognitive friction without consuming substantial vertical real estate.",
+   "tryIt": "Inspect the breadcrumb component on MDN or AWS documentation with DevTools, observing how it truncates long paths on narrow viewports.",
+   "aiGenerated": true
+  },
+  "challenge": "Refactor a confusing block of logic in one of your recent programs into a single, pellucid helper function.",
+  "aiSignal": {
+   "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+   "url": "https://arxiv.org/abs/2612.41432v1",
+   "date": "2026-12-24T18:56:31Z",
+   "feed": "arXiv cs.LG (newest)",
+   "kind": "research",
+   "whatHappened": "Researchers introduced 'looped weight-space programming,' a method where an LLM writes the weights for a single algorithmic step into a transformer block that then loops repeatedly over the input. On a benchmark called Maze-Hard, this 20K-weight programmed transformer solved 100% of test mazes, whereas training the exact same architecture with gradient descent achieved 0%.",
+   "whyItMatters": "This highlights a fundamental concept: describing an algorithm's rules is often much easier than executing every repetitive step correctly in raw text. While the summary cuts off before finishing its comparison of a wider variant, it suggests that directly encoding logic into model parameters can succeed where standard training completely stalls.",
+   "takeaway": "Separating the description of a single algorithmic step from its repetitive execution can turn an error-prone model into a perfectly reliable solver."
+  },
+  "openTab": {
+   "url": "https://visualgo.net",
+   "name": "visualising data structures and algorithms through animation - VisuAlgo",
+   "what": "VisuAlgo is a learning tool created by Associate Professor Steven Halim and his students at the National University of Singapore that visualises data structures and algorithms through animation.",
+   "whyBookmark": "It provides a consolidated series of visualisations, starting from simple sorting, allowing you to learn the basics on your own and at your own pace.",
+   "verified": true,
+   "checkedAt": "2026-12-25"
+  }
+ },
+ "houses": {
+  "theology": {
+   "house": "theology",
+   "houseName": "Scripture in its real world",
+   "topic": "1 Corinthians 8:1-13",
+   "title": "Knowledge, Love, and Idol Meat",
+   "hook": "Having the facts on your side does not automatically make your actions harmless. In Corinth, Paul showed that technical rights mean nothing without empathy for those around you.",
+   "core": "In *First Corinthians*, Paul tackles a dispute over food offered to pagan deities. Many believers operated with clear theological **knowledge**: since idols are not real gods and only one God exists, sacrificed meat carries no spiritual contamination. They reasoned that eating such food was completely harmless.\n\nYet Paul argues that knowledge alone merely puffs a person up, whereas **love** builds the community up. Not every member shared that detached perspective. Some new converts still felt the psychological weight of their former worship. For someone with a **weak conscience**, seeing another Christian eating inside an idol temple could coax them into violating their own moral convictions.\n\nPaul warns that wounding another person's conscience is a serious fault. When personal **liberty** causes someone else to stumble, rights must take a back seat to mutual care. If enjoying a meal leads another into spiritual ruin, Paul insists he would renounce eating meat entirely rather than cause harm.",
+   "context": "Corinth was a cosmopolitan Greek port city under Roman rule, filled with diverse temples and civic banquets. The Christian community there wrote to Paul seeking guidance on everyday challenges, including divisions, marriage, spiritual gifts, and eating marketplace food connected to idol sacrifices [S2]. Meat was frequently dedicated to pagan gods before being sold or consumed at temple banquets [background]. Paul's response balances strict monotheistic belief with social sensitivity inside a thoroughly pagan society [S1].",
+   "evidence": [
+    {
+     "claim": "Paul asserts that an idol has no real existence in the world and that there is only one God.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Paul writes that knowledge puffs up, but love builds up.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "First Corinthians addresses multiple communal issues, including food sacrificed to idols, worship, and church divisions.",
+     "label": "established",
+     "source": "S2"
+    },
+    {
+     "claim": "Meat sold in public markets or eaten at civic celebrations in Corinth frequently came from temple sacrifices.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Paul's willingness to abstain from meat shows an ethical framework where community well-being takes precedence over personal rights.",
+     "label": "inference",
+     "source": "S1"
+    }
+   ],
+   "visual": "Knowledge alone  -> Asserts personal liberty   -> Wounds weak conscience\nKnowledge + Love -> Yields personal liberty    -> Builds up community",
+   "realWorld": "This dynamic frequently appears in team environments and technical communities. A senior software engineer may have the technical freedom to adopt complex tools or push aggressive workflows. However, exercising that privilege without considering junior colleagues can alienate teammates and damage project health. Paul's framework shows that competence must be guided by care: empowering others matters far more than proving your own competence or freedom.",
+   "exercise": {
+    "prompt": "Read 1 Corinthians 8:1-13 side by side with a modern ethical code of conduct, such as the ACM Code of Ethics. Identify clauses in both texts where personal technical freedom is limited to protect less experienced or vulnerable peers.",
+    "answerHint": "Look for rules regarding avoiding harm, mentoring peers, and being mindful of how individual actions affect collective trust."
+   },
+   "quiz": [
+    {
+     "q": "According to 1 Corinthians 8, what contrast does Paul draw between knowledge and love?",
+     "options": [
+      "Knowledge puffs up, but love builds up.",
+      "Knowledge is useless, but love requires fasting.",
+      "Knowledge belongs to leaders, but love is for beginners.",
+      "Knowledge forgives sin, but love avoids idols."
+     ],
+     "answer": 0,
+     "explanation": "Paul explicitly states in verse 1 that knowledge puffs up, whereas love builds up."
+    },
+    {
+     "q": "Why does Paul caution knowledgeable believers against dining in an idol's temple?",
+     "options": [
+      "Temple meat was chemically tainted and unfit for consumption.",
+      "Roman authorities would fine anyone caught attending foreign banquets.",
+      "A peer with a weak conscience might be emboldened to act against their conviction.",
+      "It directly violated the ceremonial laws of Corinthian magistrates."
+     ],
+     "answer": 2,
+     "explanation": "Paul warns that a weaker believer seeing someone eat in an idol's temple could be emboldened to eat against their conscience, causing spiritual harm."
+    }
+   ],
+   "checklist": [
+    "Distinguish what is theoretically permissible from what is socially constructive.",
+    "Evaluate how exercising your autonomy affects less experienced peers.",
+    "Choose restraint when self-assertion risks harming someone else."
+   ],
+   "furtherQuestions": [
+    "How did ancient meat markets in Roman Corinth differ from private dining inside temple complexes?",
+    "How does Paul balance individual moral autonomy with group unity across his other letters?"
+   ],
+   "imagePrompt": "A worn limestone table set with coarse ancient terracotta cups, a broken ceramic dish, a cut pomegranate, and rustic stone walls under warm raking sunlight.",
+   "keyIdea": "Personal freedom must yield to community welfare when exercising individual rights would wound or mislead a vulnerable peer.",
+   "glossary": [
+    {
+     "term": "knowledge",
+     "definition": "An intellectual grasp of facts or theological truths that can lead to pride if separated from love."
+    },
+    {
+     "term": "love",
+     "definition": "An active, outward-looking concern that seeks the spiritual well-being and growth of others."
+    },
+    {
+     "term": "weak conscience",
+     "definition": "A moral awareness easily troubled or defiled when participating in practices formerly tied to idol worship."
+    },
+    {
+     "term": "liberty",
+     "definition": "The moral freedom or right of an individual to act according to their own understanding."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/theology.jpg",
+    "alt": "Illustration for: Knowledge, Love, and Idol Meat",
+    "prompt": "A worn limestone table set with coarse ancient terracotta cups, a broken ceramic dish, a cut pomegranate, and rustic stone walls under warm raking sunlight.. Style: macro still-life photograph, aged paper, dried botanicals and clay, deep oxblood red and warm ochre backdrop, soft side light, shallow depth of field, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "1 Corinthians 8:1-13 (World English Bible)",
+     "url": "https://bible-api.com/1%20Corinthians%208%3A1-13",
+     "kind": "scripture",
+     "retrievedAt": "2026-12-25"
+    },
+    {
+     "id": "S2",
+     "title": "Wikipedia: First Epistle to the Corinthians",
+     "url": "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    }
+   ]
+  },
+  "mindcraft": {
+   "house": "mindcraft",
+   "houseName": "IQ, EQ and the art of living well",
+   "topic": "Active listening",
+   "title": "Active Listening in Practice",
+   "hook": "Most communication breakdowns happen not because people speak poorly, but because they listen passively.",
+   "core": "Most conversations fail because passive listening treats sound as background noise. In contrast, **active listening** requires conscious effort to process, verify, and absorb what another person is saying.\n\nThis process relies on **intentional engagement**. By actively attending to spoken words and context, you reduce errors caused by your own internal assumptions. One practical method is paraphrasing: reflecting the speaker's main point back to them in your own words. Doing this gives the speaker immediate confirmation that their idea was received, offering a chance to correct **misunderstandings** on the spot.\n\nOver time, making a habit of active listening builds **interpersonal trust**. When colleagues or friends see that their thoughts are accurately understood, defensive posturing decreases, making collaborative problem-solving much easier.",
+   "context": "Prerequisites for effective listening are straightforward: setting aside your internal monologue and postponing your immediate reply. In technical fields, communication failures often occur during code reviews or project planning. Active listening originated in formal psychological settings to improve therapeutic dialogue, but it has since become a fundamental skill across engineering, management, and personal relationships.",
+   "evidence": [
+    {
+     "claim": "Active listening is the act of intentionally engaging with communication to absorb more information and understanding.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Research demonstrates that active listening promotes trust and reduces misunderstandings.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Paraphrasing a speaker's statement helps verify comprehension before taking action.",
+     "label": "inference",
+     "source": "S1"
+    },
+    {
+     "claim": "Internal distractions frequently prevent listeners from absorbing complex technical details.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Speaker Idea ---> Listener Active Processing ---> Paraphrased Response ---> Speaker Confirmation",
+   "realWorld": "In software team meetings, active listening prevents costly mistakes. When a project lead describes a technical constraint, an active listener responds with, *So if I understand correctly, we need to limit API calls to prevent database bottlenecks?* This brief confirmation catches misinterpretations before any code is written, saving hours of wasted effort.",
+   "exercise": {
+    "prompt": "In your next conversation today, pause for two seconds after the other person finishes speaking. Summarize their main point in your own words before sharing your opinion.",
+    "answerHint": "Notice if the speaker nods or explicitly agrees with your summary before you present your thoughts."
+   },
+   "quiz": [
+    {
+     "q": "What is the primary goal of active listening according to research?",
+     "options": [
+      "To win an argument by spotting flaws in reasoning",
+      "To eliminate misunderstandings and establish clear communication",
+      "To memorize the exact words spoken by the speaker",
+      "To shorten the length of technical meetings"
+     ],
+     "answer": 1,
+     "explanation": "Active listening focuses on eliminating misunderstandings and establishing clear mutual understanding between speaker and listener."
+    },
+    {
+     "q": "How does active listening benefit the speaker in a dialogue?",
+     "options": [
+      "It allows them to avoid answering difficult questions",
+      "It guarantees that everyone agrees with their opinion",
+      "It provides confirmation that their point is coming across clearly",
+      "It replaces the need for non-verbal cues"
+     ],
+     "answer": 2,
+     "explanation": "Speakers receive confirmation that their ideas and perceptions are being understood correctly by the listener."
+    }
+   ],
+   "checklist": [
+    "Pause briefly before formulating your response",
+    "Reflect key points back to the speaker",
+    "Avoid interrupting while the speaker is explaining"
+   ],
+   "furtherQuestions": [
+    "How can active listening techniques be adapted for text-based channels like Slack or email?",
+    "What strategies help maintain active listening when receiving critical feedback?"
+   ],
+   "imagePrompt": "A warm wooden table holding two ceramic coffee mugs, an open blank notebook, and a single wooden pencil illuminated by soft window light.",
+   "keyIdea": "Active listening reduces misunderstandings and builds trust by intentionally processing and confirming a speaker's message before responding.",
+   "glossary": [
+    {
+     "term": "active listening",
+     "definition": "The act of intentionally engaging with communication to improve comprehension and reduce misunderstandings."
+    },
+    {
+     "term": "intentional engagement",
+     "definition": "Consciously focusing mental attention on a speaker rather than passively hearing background sound."
+    },
+    {
+     "term": "misunderstandings",
+     "definition": "Failures in clear communication where the intended message of the speaker is misinterpreted."
+    },
+    {
+     "term": "interpersonal trust",
+     "definition": "Confidence in the reliability and understanding of another person, strengthened through clear dialogue."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/mindcraft.jpg",
+    "alt": "Illustration for: Active Listening in Practice",
+    "prompt": "A warm wooden table holding two ceramic coffee mugs, an open blank notebook, and a single wooden pencil illuminated by soft window light.. Style: calm editorial still-life photograph, muted dusty blue backdrop, soft diffuse light, one natural object, minimal composition, subtle film grain. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Active listening",
+     "url": "https://en.wikipedia.org/wiki/Active_listening",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    }
+   ]
+  },
+  "soundroom": {
+   "house": "soundroom",
+   "houseName": "Music from the inside",
+   "topic": "Equalization",
+   "title": "Shaping Tone with Equalization",
+   "hook": "Imagine adjusting the lighting in a photograph so deep shadows reveal hidden detail while harsh highlights soften; equalization does the exact same thing to sound.",
+   "core": "Every sound you hear is a bundle of vibrations vibrating at different speeds, which we call **frequencies**. Deep bass notes rumble at low frequencies, while crisp cymbals sizzle at high frequencies. **Equalization**, commonly shortened to EQ, is the process of adjusting the volume of specific frequency bands within an audio signal. The hardware circuit or software tool that performs this work is called an **equalizer**.\n\nAudio producers use an equalizer to solve two main problems: correcting flaws and carving out space. In a crowded recording, two instruments often compete for the exact same pitch range. For example, a heavy bass guitar and a low kick drum can easily smear together into muddy thunder. By trimming low tones on one and boosting them on another, both instruments become distinct and audible.\n\nBefore equalization, a raw vocal track might sound boxy, nasal, or overwhelmed by room rumble. After applying a high-pass filter to remove low sub-bass rumble and gently boosting the upper treble, the voice transforms: it suddenly sounds intimate, bright, and clear, sitting comfortably right on top of the accompanying music without fighting the heavier rhythm section.",
+   "context": "Equalization originated in early telephone networks and broadcast systems to correct signal losses over long copper wires, ensuring voices remained intelligible. In modern digital audio workstations, EQ forms the backbone of both recording and mixing. Before tweaking an equalizer, a listener needs basic familiarity with the audio spectrum, typically mapped from 20 hertz up to 20,000 hertz. In practice, modern producers treat EQ not merely as a technical repair device, but as an expressive chisel that sculpts the mood of an entire song.",
+   "evidence": [
+    {
+     "claim": "Equalization is the process of adjusting the volume of different frequency bands within an audio signal.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The circuit or equipment used to achieve equalization is called an equalizer.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Competing instruments in the same frequency band can cause masking or a muddy mix.",
+     "label": "background",
+     "source": null
+    },
+    {
+     "claim": "Early equalization was developed to compensate for frequency-dependent signal loss across telephone transmission lines.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Low (Bass)     Mid (Tone)    High (Air)\n [+3 dB]          [0 dB]       [+2 dB]\n   |                |             |\n --*----------------|-------------*--\n   |                |             |\n   |              --*--           |\n   |                |             |\n100 Hz            1 kHz         10 kHz",
+   "realWorld": "You interact with equalizers constantly outside the studio. Car stereos offer simple bass and treble knobs, while smartphone music apps feature preset graphic equalizers tailored for hip-hop, spoken podcasts, or classical recitals. Public address systems in lecture halls use notch filters to tame screeching acoustic feedback before it hurts ears.",
+   "exercise": {
+    "prompt": "Open your phone or computer media player settings and locate the audio equalizer. Play a song with strong vocals and drag the 1 kilohertz slider all the way down, then boost it to the top.",
+    "answerHint": "When cut, the singer will sound distant and hollow; when boosted, the voice will sound honky and pinched, like talking through a cardboard paper towel tube."
+   },
+   "quiz": [
+    {
+     "q": "What physical property of an audio signal does an equalizer directly modify across different bands?",
+     "options": [
+      "Amplitude (volume)",
+      "Playback speed",
+      "Stereo panning position",
+      "Sample rate"
+     ],
+     "answer": 0,
+     "explanation": "Equalization adjusts the relative volume or amplitude of specific frequency bands without altering pitch, speed, or sample rate."
+    },
+    {
+     "q": "Why might a mix engineer reduce low frequencies on an acoustic guitar track?",
+     "options": [
+      "To clear room in the low end so the kick drum and bass stay clear",
+      "To make the guitar sound much louder than every other instrument",
+      "To shift the guitar pitch up by one octave",
+      "To convert the mono recording into a true stereo signal"
+     ],
+     "answer": 0,
+     "explanation": "Cutting unneeded low frequencies prevents the guitar from clashing with instruments that naturally occupy the bass register."
+    }
+   ],
+   "checklist": [
+    "Listen to the track in the full mix, not in isolation",
+    "Cut unwanted or harsh frequencies before boosting pleasant ones",
+    "Make subtle adjustments of two or three decibels first"
+   ],
+   "furtherQuestions": [
+    "How does a parametric equalizer differ in operation from a graphic equalizer?",
+    "Why does extreme frequency boosting sometimes introduce unwanted phase distortion?"
+   ],
+   "imagePrompt": "An analog mixing console illuminated in a dim control room, showing a neat row of textured rotary knobs and silver vertical fader tracks resting on brushed aluminum.",
+   "keyIdea": "Equalization sculpts an audio signal by selectively boosting or cutting the volume of specific frequency ranges to improve clarity, balance, and separation.",
+   "glossary": [
+    {
+     "term": "frequencies",
+     "definition": "Rates of sound vibration that determine perceived pitch, ranging from deep bass to high treble."
+    },
+    {
+     "term": "Equalization",
+     "definition": "The process of adjusting the balance between different frequency components within an audio signal."
+    },
+    {
+     "term": "equalizer",
+     "definition": "A hardware circuit or software plug-in used to boost or cut specific audio frequency bands."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/soundroom.jpg",
+    "alt": "Illustration for: Shaping Tone with Equalization",
+    "prompt": "An analog mixing console illuminated in a dim control room, showing a neat row of textured rotary knobs and silver vertical fader tracks resting on brushed aluminum.. Style: motion-blurred analogue 35mm film photograph, warm marigold and deep green, orange light-leak edge, heavy grain, atmospheric. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Audio equalization",
+     "url": "https://en.wikipedia.org/wiki/Audio_equalization",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    }
+   ]
+  },
+  "aiml": {
+   "house": "aiml",
+   "houseName": "AI/ML Fieldnotes",
+   "topic": "Overfitting",
+   "title": "Understanding Overfitting in Machine Learning",
+   "hook": "When a machine learning model scores 100 percent accuracy during training but fails completely on new data, it has not learned—it has memorized. Understanding this trap is the first step toward building reliable real-world algorithms.",
+   "core": "In machine learning, **overfitting** occurs when a mathematical model fits a specific dataset too closely or exactly, causing it to fail when predicting future observations. Instead of discovering the true underlying pattern, the algorithm unknowingly extracts the **residual variation**—random noise and tiny quirks unique to that specific training set—and treats it as an absolute rule.\n\nThink of it like studying for an exam by memorizing exact practice questions instead of learning the core principles. When the actual test presents a slightly modified problem, memorization fails. In computational models, this frequently happens when a system contains more **parameters** than can be justified by the available data. For example, in a polynomial regression task, raising the **degree of a polynomial** introduces extra coefficients. These extra knobs allow the function line to bend excessively just to touch every single training point.\n\nTo detect this issue in practical software engineering, developers split incoming data into separate training and testing subsets. If performance on the training set looks flawless while performance on unseen test data drops sharply, your algorithm has simply memorized its inputs.",
+   "context": "Before building machine learning pipelines, first-year computing students learn basic statistics and linear algebra. In software practice, overfitting is not just a theoretical risk; it is a primary reason models fail after deployment. When moving from small classroom datasets in Python using packages like NumPy or scikit-learn to production systems, monitoring model complexity becomes vital. Overfitting serves as the bridge between simple data fitting and true statistical generalization.",
+   "evidence": [
+    {
+     "claim": "Overfitting occurs when a mathematical model corresponds too closely or exactly to a particular set of data and fails to predict future observations reliably.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "An overfitted model contains more parameters than can be justified by the data.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "In polynomial functions, parameters represent the degree of the polynomial.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The essence of overfitting is unknowingly extracting residual variation as if it represents underlying model structure.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Software engineers evaluate model generalization by comparing metrics on separate training and validation data splits.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "High-Degree Polynomial (Overfitted):\nPoints:   *      *      *      *\nPath:   --/ \\----/ \\----/ \\----/ \\--  (Fits noise)\n\nBalanced Model:\nPoints:   *      *      *      *\nPath:   ----------------------------  (Captures trend)",
+   "realWorld": "In industry, an overfitted spam filter might memorize specific email addresses from last week's dataset rather than learning general characteristics of junk email. When a new spam campaign launches using different domain names, the filter lets those messages straight into the inbox. Engineers address this by tracking validation metrics during training runs and keeping models as simple as possible.",
+   "exercise": {
+    "prompt": "Use Python in Google Colab to fit two polynomial models to noisy synthetic data: one with degree 1 (linear) and one with degree 15. Plot both models against a separate test dataset.",
+    "answerHint": "The degree 15 curve will wiggle wildly to touch training points but yield a very high prediction error on the test points."
+   },
+   "quiz": [
+    {
+     "q": "What is the core characteristic of an overfitted model?",
+     "options": [
+      "It contains fewer parameters than the dataset justifies.",
+      "It fits training data closely but fails to reliably predict unseen data.",
+      "It ignores training data completely in favor of randomized outputs.",
+      "It requires zero computational parameters to run predictions."
+     ],
+     "answer": 1,
+     "explanation": "Overfitting means a model matches its training set too closely, capturing noise and failing to generalize to fresh observations."
+    },
+    {
+     "q": "In a polynomial model, what directly increases the number of learnable parameters?",
+     "options": [
+      "Increasing the degree of the polynomial.",
+      "Decreasing the size of the test dataset.",
+      "Converting all data points into integers.",
+      "Removing the residual variation from the sample."
+     ],
+     "answer": 0,
+     "explanation": "In a model consisting of a polynomial function, the parameters represent the degree of the polynomial."
+    }
+   ],
+   "checklist": [
+    "Split data into separate training and validation sets before training.",
+    "Compare performance metrics between training data and unseen test data.",
+    "Reduce model complexity or polynomial degree if validation error increases."
+   ],
+   "furtherQuestions": [
+    "What regularization techniques exist in Python libraries to penalize excessive parameter values?",
+    "How does k-fold cross-validation help assess model generalization on small datasets?"
+   ],
+   "imagePrompt": "A clean wooden desk featuring a printed line graph with smooth curves alongside a chaotic hand-drawn graph with sharp zigzagging spikes, illuminated by a warm desk lamp.",
+   "keyIdea": "Overfitting occurs when a model memorizes random noise in its training data instead of learning the true underlying pattern, causing it to fail on new inputs.",
+   "glossary": [
+    {
+     "term": "overfitting",
+     "definition": "A modeling error where an algorithm fits a training dataset too closely, failing to generalize to new observations."
+    },
+    {
+     "term": "residual variation",
+     "definition": "Random noise or random fluctuation in data that does not represent the underlying system structure."
+    },
+    {
+     "term": "parameters",
+     "definition": "Internal variables or configurable elements within a model that are adjusted during the learning process."
+    },
+    {
+     "term": "degree of a polynomial",
+     "definition": "The highest exponent in a polynomial function, which determines how many curves or bends the function can make."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/aiml.jpg",
+    "alt": "Illustration for: Understanding Overfitting in Machine Learning",
+    "prompt": "A clean wooden desk featuring a printed line graph with smooth curves alongside a chaotic hand-drawn graph with sharp zigzagging spikes, illuminated by a warm desk lamp.. Style: grainy out-of-focus abstract photograph, acid yellow and deep navy and plum gradients, risograph noise, soft blurred forms. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Overfitting",
+     "url": "https://en.wikipedia.org/wiki/Overfitting",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    }
+   ]
+  },
+  "systems": {
+   "house": "systems",
+   "houseName": "The Systems Forge",
+   "topic": "Linked lists",
+   "title": "Understanding Linked Lists",
+   "hook": "Arrays keep data side-by-side in memory, but inserting items in the middle forces heavy shifting. A linked list solves this by letting elements live anywhere, connected by pointers.",
+   "core": "Unlike an array, a **linked list** does not require contiguous block memory. Instead, it consists of individual objects called **nodes**, where each node holds two things: your payload data and a **reference** (or pointer) pointing to the next node in the sequence. To insert a new item between existing nodes, you simply update the references of neighboring nodes—no shuffling required.\n\nThis flexibility comes with significant trade-offs. Finding a specific element requires **linear access**, meaning you must traverse the chain node by node from the beginning. You cannot instantly jump to an index like you can in an array. Furthermore, because nodes are scattered across memory, linked lists suffer from poor **cache locality**, causing modern CPU hardware to wait longer when fetching consecutive elements.\n\nA common bug for beginners occurs when reassigning references during an insertion or deletion. If you overwrite the reference to the next node before storing it elsewhere, you lose the rest of the chain completely, causing a memory leak or crash.",
+   "context": "Standard arrays require contiguous memory slots that might not be available as memory becomes fragmented over time. A linked list allows systems to stitch fragmented memory blocks into ordered sequences without contiguous allocation. Low-level systems like operating system kernels rely on list structures to manage running tasks and device queues dynamically. Understanding linked lists builds intuition for manual memory layout, pointers, and heap allocations.",
+   "evidence": [
+    {
+     "claim": "In a linked list, each element or node contains data and a reference to the next node.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Linked lists allow efficient insertion or removal of elements during iteration.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Accessing nodes in a linked list requires linear time because random access is not possible.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Arrays offer better cache locality compared to linked lists.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Operating systems use dynamic pointer structures to manage fragmented memory.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Head -> [ Data: 10 | Next ] -> [ Data: 20 | Next ] -> [ Data: 30 | Next ] -> NULL",
+   "realWorld": "In systems programming, linked lists manage dynamic buffers, kernel task schedulers, and queue structures where rapid insertions or removals are necessary. Operating system kernels frequently maintain process queues as linked chains. While high-level application code often prefers arrays due to hardware caching benefits, linked lists remain foundational in systems engineering and custom memory allocators.",
+   "exercise": {
+    "prompt": "Write a Python class named Node with val and next attributes. Manually link three nodes together (node1 -> node2 -> node3). Write a while loop starting at node1 that prints each node's val and advances until the current node is None.",
+    "answerHint": "Your loop should print the three values in sequential order and terminate smoothly without raising an AttributeError."
+   },
+   "quiz": [
+    {
+     "q": "Why is accessing an element by index slower in a linked list than in an array?",
+     "options": [
+      "Linked list elements are stored on disk rather than in RAM.",
+      "Arrays calculate physical memory addresses instantly, while linked lists must traverse preceding nodes serially.",
+      "Linked lists automatically compress data, requiring CPU decompression time.",
+      "Array elements are kept in alphabetical order by default."
+     ],
+     "answer": 1,
+     "explanation": "Arrays occupy contiguous memory, allowing constant-time index calculations. Linked lists must be traversed node-by-node starting from the head reference."
+    },
+    {
+     "q": "What risk occurs when updating pointers during node removal in a linked list?",
+     "options": [
+      "The CPU cache automatically duplicates missing nodes.",
+      "Overwriting a node's reference before saving it severs access to the remainder of the list.",
+      "The operating system converts the remaining list into an array.",
+      "The data values stored inside remaining nodes become corrupted."
+     ],
+     "answer": 1,
+     "explanation": "Because nodes are only accessible via the reference stored in the preceding node, overwriting a pointer without saving it causes you to lose the rest of the chain."
+    }
+   ],
+   "checklist": [
+    "Verify whether frequent middle insertions are needed",
+    "Check if instant index lookup is required",
+    "Evaluate CPU cache sensitivity for your workload",
+    "Ensure pointer updates preserve subsequent nodes"
+   ],
+   "furtherQuestions": [
+    "How does a doubly linked list change memory overhead and operational complexity compared to a singly linked list?",
+    "Why do modern high-level languages frequently default to dynamic arrays over linked lists for general data storage?"
+   ],
+   "imagePrompt": "A close-up photograph of heavy brass chain links resting on a dark wooden workspace, with one link disconnected beside a small metal tool.",
+   "keyIdea": "A linked list trades rapid index access and cache locality for fast, flexible node insertions across non-contiguous memory.",
+   "glossary": [
+    {
+     "term": "linked list",
+     "definition": "A linear data structure consisting of nodes where each element points to the next in sequence."
+    },
+    {
+     "term": "nodes",
+     "definition": "Individual data objects within a linked list containing payload values and pointers to neighboring nodes."
+    },
+    {
+     "term": "reference",
+     "definition": "A variable holding the memory location of another data object or node."
+    },
+    {
+     "term": "linear access",
+     "definition": "Sequential access to elements one after another, proportional in time to the number of elements."
+    },
+    {
+     "term": "cache locality",
+     "definition": "The hardware performance benefit gained when related data items are stored in contiguous memory locations."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/systems.jpg",
+    "alt": "Illustration for: Understanding Linked Lists",
+    "prompt": "A close-up photograph of heavy brass chain links resting on a dark wooden workspace, with one link disconnected beside a small metal tool.. Style: tactile still-life photograph on deep blue handmade paper, smooth stones and brass objects, soft studio light, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Linked list",
+     "url": "https://en.wikipedia.org/wiki/Linked_list",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    },
+    {
+     "id": "S2",
+     "title": "LWN.net headlines: Rust version 1.101.0 released",
+     "url": "https://lwn.net/Articles/1116414/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-25",
+     "date": "Thu, 24 Dec 2026 16:03:22 +0000"
+    },
+    {
+     "id": "S3",
+     "title": "LWN.net headlines: [$] The beginning of the 7.5 merge window",
+     "url": "https://lwn.net/Articles/1115624/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-25",
+     "date": "Thu, 24 Dec 2026 14:26:02 +0000"
+    },
+    {
+     "id": "S4",
+     "title": "LWN.net headlines: GNU coreutils 9.13 released",
+     "url": "https://lwn.net/Articles/1116407/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-25",
+     "date": "Thu, 24 Dec 2026 14:25:36 +0000"
+    },
+    {
+     "id": "S5",
+     "title": "LWN.net headlines: Security updates for Thursday",
+     "url": "https://lwn.net/Articles/1116405/",
+     "kind": "feed",
+     "retrievedAt": "2026-12-25",
+     "date": "Thu, 24 Dec 2026 14:03:54 +0000"
+    }
+   ]
+  },
+  "design": {
+   "house": "design",
+   "houseName": "The Design Observatory",
+   "topic": "Swiss style",
+   "title": "The Architecture of the Page: Demystifying Swiss Style",
+   "hook": "Behind every clean mobile interface and modern public transit sign lies a visual system born in mid-century Europe. Learning Swiss style teaches you how to structure information using mathematical clarity rather than visual guesswork.",
+   "core": "Visual layout can be treated as a strict structural system. **Swiss style**, also known as the International Typographic Style, treats visual design as a problem of clarity and order. Instead of placing elements by eye, designers align content to an underlying **grid system**. This invisible framework governs where text blocks sit, how margins extend, and how white space balances dense content.\n\nTypography within this tradition serves as a clear communicative tool rather than decorative ornament. Designers rely heavily on **sans-serif typography** set within a disciplined **typographic hierarchy**. Precise contrast in size and weight guides your eyes across the page, establishing what to read first without needing decorative illustrations.\n\nAn **asymmetrical layout** is another defining decision of this movement. Rather than forcing text into symmetrical, centered blocks, content aligns to off-center structural axes. Combined with a restrained color palette, this creates visual momentum while preserving complete legibility.",
+   "context": "Formed in the 1950s and 1960s, Swiss style grew out of artistic movements including Russian Constructivism, the Bauhaus school, and classical modernism [S1]. While created by Swiss graphic artists, its systematic principles quickly spread into many other countries [S1]. For computing students, understanding this movement provides a foundation for modern screen layout and user interface design.",
+   "evidence": [
+    {
+     "claim": "Swiss style developed as a design trend during the 1950s and 1960s.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "The movement was influenced by Russian Constructivism and the Bauhaus school.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Principles of Swiss style originated with Swiss artists and spread internationally.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Grid systems provide a mathematical framework for aligning page elements.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "+-----------------------+\n| TITLE                 |\n|                       |\n| [Column 1] [Column 2] |\n| Main text  Side text  |\n| Main text  Side text  |\n|                       |\n|            [Detail]   |\n+-----------------------+",
+   "realWorld": "Look at modern mobile operating systems, digital dashboards, or airport directional signs. Their column structures, clean sans-serif text, and generous whitespace directly inherit from Swiss style decisions. Every time a software interface reflows neatly on a phone screen, it relies on grid systems pioneered by mid-century designers.",
+   "exercise": {
+    "prompt": "Open any basic document or slide tool. Create an asymmetrical poster layout using only one sans-serif typeface, two text sizes (large header, small body), and a strict two-column grid alignment.",
+    "answerHint": "Confirm that all text blocks left-align to invisible vertical lines and that your header sits off-center while leaving ample uncluttered space."
+   },
+   "quiz": [
+    {
+     "q": "Which decades saw the initial formation of the Swiss style in graphic design?",
+     "options": [
+      "1920s–1930s",
+      "1950s–1960s",
+      "1980s–1990s",
+      "2000s–2010s"
+     ],
+     "answer": 1,
+     "explanation": "Swiss style formed in the 1950s–1960s under the influence of movements like Constructivism and Bauhaus [S1]."
+    },
+    {
+     "q": "Which of the following historical movements directly influenced the Swiss style?",
+     "options": [
+      "Art Nouveau",
+      "Surrealism",
+      "Russian Constructivism",
+      "Rococo"
+     ],
+     "answer": 2,
+     "explanation": "According to historical records, Swiss style was formed under the influence of Russian Constructivism, Bauhaus, and classical modernism [S1]."
+    }
+   ],
+   "checklist": [
+    "Align all elements to a strict column grid.",
+    "Limit typography to clean sans-serif families.",
+    "Create visual priority through font size and weight.",
+    "Use asymmetrical alignment to build visual rhythm."
+   ],
+   "furtherQuestions": [
+    "How did the transition from printed paper to digital screens adapt mid-century grid systems?",
+    "In what ways does visual hierarchy improve readability in modern user interfaces?"
+   ],
+   "imagePrompt": "A flat wooden desk displaying a silver ruler resting beside a open matte sketchbook with light pencil column lines drawn across white paper.",
+   "keyIdea": "Swiss style organizes visual communication into clear, legibility-first systems using disciplined grid frameworks, sans-serif typography, and asymmetrical layouts.",
+   "glossary": [
+    {
+     "term": "Swiss style",
+     "definition": "A graphic design trend focused on clarity, grid structures, and organized typographic order."
+    },
+    {
+     "term": "grid system",
+     "definition": "An underlying structure of vertical and horizontal lines used to align page elements."
+    },
+    {
+     "term": "sans-serif typography",
+     "definition": "Letterforms created without small decorative strokes at the ends of character lines."
+    },
+    {
+     "term": "typographic hierarchy",
+     "definition": "Organizing text to signal visual importance through variations in size, weight, and placement."
+    },
+    {
+     "term": "asymmetrical layout",
+     "definition": "An off-center arrangement of content that achieves balance without identical side-to-side mirror images."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/design.jpg",
+    "alt": "Illustration for: The Architecture of the Page: Demystifying Swiss Style",
+    "prompt": "A flat wooden desk displaying a silver ruler resting beside a open matte sketchbook with light pencil column lines drawn across white paper.. Style: editorial still-life photograph, dried leaves and a pear on olive green backdrop, muted earthy tones, soft natural light. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Swiss Style (design)",
+     "url": "https://en.wikipedia.org/wiki/Swiss_Style_(design)",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    }
+   ]
+  },
+  "frugal": {
+   "house": "frugal",
+   "houseName": "Frugal Chic",
+   "topic": "Goodyear welted shoes",
+   "title": "Goodyear Welted Shoes",
+   "hook": "True elegance in footwear comes from longevity and repairability, not flashy branding or disposable trends.",
+   "core": "A **Goodyear welt** is a perimeter strip of leather, rubber, or plastic that joins a shoe's **upper** to its **outsole**. Instead of gluing the bottom directly to the top, the maker stitches the welt to both the inner lining and the upper leather, then stitches the outsole to that same welt. This dual-stitching mechanism creates a durable bond while keeping water out.\n\nWhat makes a welted shoe beautiful is structural integrity rather than superficial ornament. The hidden cavity between layers is filled with cork, which slowly molds to your foot over time to create a custom fit. Because the outer stitching attaches to the welt strip rather than piercing the main upper, **resoling** becomes straightforward. A cobbler can remove a worn sole and stitch on a fresh one while keeping the upper intact.\n\nDeveloping taste means valuing craftsmanship that outlasts market cycles. For a frugal enthusiast, buying well-made footwear secondhand or restoring a worn pair is a practical triumph. Rather than buying mass-market shoes that fail when adhesive degrades, look for genuine welt stitching along the sole. Always check current prices for cobbler repairs before buying used shoes to ensure your restoration stays within budget.",
+   "context": "Mechanical sole stitching emerged during the mid-nineteenth century. In 1862, Auguste Destouy designed a machine featuring a curved needle to stitch turned shoes. Mechanic Daniel Mills joined Destouy under the employment of Charles Goodyear Jr. to refine the technology in 1869. Historical records note that Goodyear also visited the shoe factory of William J. Dudley, founder of Johnston & Murphy, where early sole stitching work occurred. Today, this process remains a benchmark for repairable footwear.",
+   "evidence": [
+    {
+     "claim": "Auguste Destouy designed a machine with a curved needle to stitch turned shoes in 1862.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Daniel Mills and Auguste Destouy improved the welt stitching machine while employed by Charles Goodyear Jr.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Charles Goodyear Jr. visited the shoe factory of William J. Dudley, founder of Johnston & Murphy.",
+     "label": "established",
+     "source": "S1"
+    },
+    {
+     "claim": "Internal cork filling in welted footwear molds to the owner's foot shape over time.",
+     "label": "background",
+     "source": null
+    }
+   ],
+   "visual": "Upper Leather ---> [ Welt Strip ] <--- Outer Stitching ---> Outsole",
+   "realWorld": "Outside luxury storefronts, Goodyear welted shoes frequently turn up in thrift shops and online secondhand market sites. Recognizing the characteristic stitched ridge allows you to spot high-grade heritage boots priced low due to minor surface scuffs. By replacing worn soles at a local repair shop, owners transform pre-owned shoes into durable footwear that lasts for years.",
+   "exercise": {
+    "prompt": "Inspect a pair of leather shoes in your closet or a local store. Examine the outer perimeter seam where the upper meets the sole.",
+    "answerHint": "Look for a distinct leather ridge with functional thread passing through it; smooth edges bonded strictly with visible adhesive indicate glued construction rather than a welt."
+   },
+   "quiz": [
+    {
+     "q": "Who designed the original 1862 curved-needle machine that laid the foundation for the Goodyear welt machine?",
+     "options": [
+      "Auguste Destouy",
+      "Daniel Mills",
+      "Charles Goodyear Jr.",
+      "William J. Dudley"
+     ],
+     "answer": 0,
+     "explanation": "Auguste Destouy invented the basic machine mechanism using a curved needle in 1862."
+    },
+    {
+     "q": "What primary practical benefit does a Goodyear welt offer for shoe maintenance?",
+     "options": [
+      "It allows straightforward resoling without damaging the shoe upper",
+      "It completely eliminates the need for leather conditioners",
+      "It reduces total shoe weight by removing internal stitching",
+      "It makes shoes permanently immune to outer leather scuffs"
+     ],
+     "answer": 0,
+     "explanation": "Stitching the outsole to a welt strip rather than directly into the upper permits cobblers to replace worn soles repeatedly."
+    }
+   ],
+   "checklist": [
+    "Is the upper leather free from deep structural cracks and tears?",
+    "Is there a functional stitched welt strip along the perimeter rather than decorative embossing?",
+    "Will the cost of resoling fit your budget? Check current prices at a local cobbler.",
+    "Does the shoe fit comfortably at the heel and arch without relying on thick foam padding?"
+   ],
+   "furtherQuestions": [
+    "How does Blake stitch construction differ from a Goodyear welt in flexibility and water resistance?",
+    "Which leather conditioning routines best preserve uppers so they outlast multiple resoles?"
+   ],
+   "imagePrompt": "A close-up photograph of a vintage leather shoe resting on an antique wooden cobbler workbench, highlighting the detailed perimeter welt stitching and rich patina.",
+   "keyIdea": "Goodyear welted shoes attach the sole via a perimeter strip, enabling straightforward resoling and long-term repairability.",
+   "glossary": [
+    {
+     "term": "Goodyear welt",
+     "definition": "A strip of material running along a shoe perimeter that connects the upper to the outsole via stitching."
+    },
+    {
+     "term": "upper",
+     "definition": "The top section of a shoe that covers the foot above the sole assembly."
+    },
+    {
+     "term": "outsole",
+     "definition": "The bottommost layer of a shoe that comes into direct contact with the ground."
+    },
+    {
+     "term": "resoling",
+     "definition": "The process of removing a worn sole and attaching a new one to extend shoe life."
+    }
+   ],
+   "image": {
+    "src": "data/img/032/frugal.jpg",
+    "alt": "Illustration for: Goodyear Welted Shoes",
+    "prompt": "A close-up photograph of a vintage leather shoe resting on an antique wooden cobbler workbench, highlighting the detailed perimeter welt stitching and rich patina.. Style: warm minimalist interior still-life, travertine, linen, oak and ceramic objects, beige and tan tones, soft daylight, editorial. shared house look: dark moody low-key lighting, deep black shadows and large areas of empty black negative space, subject slightly off-centre, soft motion blur and shallow depth of field, analogue 35mm film look, muted tactile editorial still-life photography. No text, no letters, no logos, no people, no faces. High quality editorial photograph.",
+    "credit": "AI-generated illustration (FLUX.1 schnell, Cloudflare Workers AI). Not a photograph of the real subject.",
+    "aiGenerated": true
+   },
+   "grounded": true,
+   "aiGenerated": true,
+   "status": "unreviewed",
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Wikipedia: Goodyear welt",
+     "url": "https://en.wikipedia.org/wiki/Goodyear_welt",
+     "kind": "wikipedia",
+     "retrievedAt": "2026-12-25"
+    }
+   ]
+  }
+ },
+ "puzzle": {
+  "type": "cipher",
+  "title": "Language day: crack the cipher",
+  "prompt": "Each letter was moved 11 places forward in the alphabet. Decode: LDDTOFZFD",
+  "answer": "assiduous",
+  "explanation": "Shift every letter back by 11. The word is \"assiduous\"."
+ },
+ "dispatch": {
+  "headlines": [
+   {
+    "house": "theology",
+    "text": "Knowledge, Love, and Idol Meat"
+   },
+   {
+    "house": "mindcraft",
+    "text": "Active Listening in Practice"
+   },
+   {
+    "house": "soundroom",
+    "text": "Shaping Tone with Equalization"
+   },
+   {
+    "house": "aiml",
+    "text": "Understanding Overfitting in Machine Learning"
+   },
+   {
+    "house": "systems",
+    "text": "Understanding Linked Lists"
+   },
+   {
+    "house": "design",
+    "text": "The Architecture of the Page: Demystifying Swiss Style"
+   },
+   {
+    "house": "frugal",
+    "text": "Goodyear Welted Shoes"
+   }
+  ],
+  "briefing": [
+   {
+    "house": "theology",
+    "title": "Knowledge, Love, and Idol Meat",
+    "text": "Having the facts on your side does not automatically make your actions harmless. In Corinth, Paul showed that technical rights mean nothing without empathy for those around you. In *First Corinthians*, Paul tackles a dispute over food offered to pagan deities.",
+    "sources": [
+     "https://bible-api.com/1%20Corinthians%208%3A1-13",
+     "https://en.wikipedia.org/wiki/First_Epistle_to_the_Corinthians"
+    ]
+   },
+   {
+    "house": "mindcraft",
+    "title": "Active Listening in Practice",
+    "text": "Most communication breakdowns happen not because people speak poorly, but because they listen passively. Most conversations fail because passive listening treats sound as background noise.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Active_listening"
+    ]
+   },
+   {
+    "house": "soundroom",
+    "title": "Shaping Tone with Equalization",
+    "text": "Imagine adjusting the lighting in a photograph so deep shadows reveal hidden detail while harsh highlights soften; equalization does the exact same thing to sound. Every sound you hear is a bundle of vibrations vibrating at different speeds, which we call frequencies.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Audio_equalization"
+    ]
+   },
+   {
+    "house": "aiml",
+    "title": "Understanding Overfitting in Machine Learning",
+    "text": "When a machine learning model scores 100 percent accuracy during training but fails completely on new data, it has not learned—it has memorized. Understanding this trap is the first step toward building reliable real-world algorithms. In machine learning, overfitting occurs when a mathematical model fits a specific dataset too closely or exactly, causing it to fail when predicting future observations.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Overfitting"
+    ]
+   },
+   {
+    "house": "systems",
+    "title": "Understanding Linked Lists",
+    "text": "Arrays keep data side-by-side in memory, but inserting items in the middle forces heavy shifting. A linked list solves this by letting elements live anywhere, connected by pointers. Unlike an array, a linked list does not require contiguous block memory.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Linked_list",
+     "https://lwn.net/Articles/1116414/"
+    ]
+   },
+   {
+    "house": "design",
+    "title": "The Architecture of the Page: Demystifying Swiss Style",
+    "text": "Behind every clean mobile interface and modern public transit sign lies a visual system born in mid-century Europe. Learning Swiss style teaches you how to structure information using mathematical clarity rather than visual guesswork. Visual layout can be treated as a strict structural system.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Swiss_Style_(design)"
+    ]
+   },
+   {
+    "house": "frugal",
+    "title": "Goodyear Welted Shoes",
+    "text": "True elegance in footwear comes from longevity and repairability, not flashy branding or disposable trends. A Goodyear welt is a perimeter strip of leather, rubber, or plastic that joins a shoe's upper to its outsole.",
+    "sources": [
+     "https://en.wikipedia.org/wiki/Goodyear_welt"
+    ]
+   }
+  ],
+  "plus": [
+   "Word: pellucid",
+   "Puzzle: Language day: crack the cipher",
+   "AI/ML signal: Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+  ]
+ }
+}

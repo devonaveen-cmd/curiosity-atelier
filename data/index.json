@@ -1,6 +1,14 @@
 {
  "editions": [
   {
+   "n": 32,
+   "slug": "032",
+   "publishedAt": "2026-12-25T10:40:46.444Z",
+   "theme": "1 Corinthians 8:1-13 · Active listening · Equalization",
+   "failed": [],
+   "cover": "data/img/032/cover.jpg"
+  },
+  {
    "n": 31,
    "slug": "031",
    "publishedAt": "2026-12-23T10:02:54.768Z",
